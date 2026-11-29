@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-11-28T12:05:53.474Z",
-  "scrapedDate": "Saturday, November 28, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-11-29T12:05:58.421Z",
+  "scrapedDate": "Sunday, November 29, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 940,
-    "sourceCount": 6177,
-    "acceptedCount": 940,
-    "excludedCount": 5237,
+    "count": 1020,
+    "sourceCount": 7251,
+    "acceptedCount": 1020,
+    "excludedCount": 6231,
     "rejectedCount": 0,
-    "publishedCount": 940,
-    "providerFetchedAt": "2026-11-28T12:04:43.195Z",
+    "publishedCount": 1020,
+    "providerFetchedAt": "2026-11-29T12:04:49.420Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Washington Commanders",
-  "totalProps": 48,
+  "totalProps": 53,
   "props": [
     {
       "projectionId": "17570335",
@@ -37,9 +37,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 3990,
+      "rank": 4500,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479016",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Jayden Daniels",
       "stat": "Pass Yards",
-      "line": "224.5",
+      "line": "227.5",
       "sport": "NFL",
       "startTime": "11/29/26 03:25 PM CST",
       "startTimeCST": "11/29/26 03:25 PM CST",
@@ -58,9 +58,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4534,
+      "rank": 5188,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17567986",
@@ -68,7 +68,7 @@
       "status": "pre_game",
       "player": "Jayden Daniels",
       "stat": "Passer Rating",
-      "line": "100.5",
+      "line": "99",
       "sport": "NFL",
       "startTime": "11/29/26 03:25 PM CST",
       "startTimeCST": "11/29/26 03:25 PM CST",
@@ -79,9 +79,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4563,
+      "rank": 5220,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17498155",
@@ -100,9 +100,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4582,
+      "rank": 5237,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479069",
@@ -121,9 +121,30 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4596,
+      "rank": 5256,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17478990",
+      "playerId": "346119",
+      "status": "pre_game",
+      "player": "Antonio Williams",
+      "stat": "Receiving Yards",
+      "line": "45.5",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5276,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478954",
@@ -142,30 +163,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4618,
+      "rank": 5277,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
-    },
-    {
-      "projectionId": "17478990",
-      "playerId": "346119",
-      "status": "pre_game",
-      "player": "Antonio Williams",
-      "stat": "Receiving Yards",
-      "line": "41.5",
-      "sport": "NFL",
-      "startTime": "11/29/26 03:25 PM CST",
-      "startTimeCST": "11/29/26 03:25 PM CST",
-      "startDateCST": "2026-11-29",
-      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Washington Commanders",
-      "teamCode": "WAS",
-      "Opponent": "Arizona Cardinals",
-      "opponentCode": "ARI",
-      "rank": 4621,
-      "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479001",
@@ -184,9 +184,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4648,
+      "rank": 5305,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479028",
@@ -205,9 +205,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4653,
+      "rank": 5310,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479070",
@@ -226,9 +226,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4657,
+      "rank": 5316,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478985",
@@ -247,9 +247,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4696,
+      "rank": 5355,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478859",
@@ -257,7 +257,7 @@
       "status": "pre_game",
       "player": "Treylon Burks",
       "stat": "Receiving Yards",
-      "line": "24.5",
+      "line": "25.5",
       "sport": "NFL",
       "startTime": "11/29/26 03:25 PM CST",
       "startTimeCST": "11/29/26 03:25 PM CST",
@@ -268,9 +268,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4704,
+      "rank": 5362,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479078",
@@ -278,7 +278,7 @@
       "status": "pre_game",
       "player": "Austin Ekeler",
       "stat": "Rush Yards",
-      "line": "22.5",
+      "line": "21.5",
       "sport": "NFL",
       "startTime": "11/29/26 03:25 PM CST",
       "startTimeCST": "11/29/26 03:25 PM CST",
@@ -289,9 +289,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4721,
+      "rank": 5383,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478837",
@@ -310,9 +310,30 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4731,
+      "rank": 5394,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17478947",
+      "playerId": "346119",
+      "status": "pre_game",
+      "player": "Antonio Williams",
+      "stat": "Longest Reception",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5404,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17498440",
@@ -331,30 +352,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4760,
+      "rank": 5421,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
-    },
-    {
-      "projectionId": "17478947",
-      "playerId": "346119",
-      "status": "pre_game",
-      "player": "Antonio Williams",
-      "stat": "Longest Reception",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "11/29/26 03:25 PM CST",
-      "startTimeCST": "11/29/26 03:25 PM CST",
-      "startDateCST": "2026-11-29",
-      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Washington Commanders",
-      "teamCode": "WAS",
-      "Opponent": "Arizona Cardinals",
-      "opponentCode": "ARI",
-      "rank": 4772,
-      "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478996",
@@ -373,9 +373,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4773,
+      "rank": 5435,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479034",
@@ -394,9 +394,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4774,
+      "rank": 5436,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479006",
@@ -415,9 +415,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4782,
+      "rank": 5441,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479041",
@@ -436,30 +436,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4785,
+      "rank": 5446,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
-    },
-    {
-      "projectionId": "17478907",
-      "playerId": "252771",
-      "status": "pre_game",
-      "player": "Jacory Croskey-Merritt",
-      "stat": "Longest Rush",
-      "line": "14.5",
-      "sport": "NFL",
-      "startTime": "11/29/26 03:25 PM CST",
-      "startTimeCST": "11/29/26 03:25 PM CST",
-      "startDateCST": "2026-11-29",
-      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Washington Commanders",
-      "teamCode": "WAS",
-      "Opponent": "Arizona Cardinals",
-      "opponentCode": "ARI",
-      "rank": 4791,
-      "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478869",
@@ -478,9 +457,72 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4812,
+      "rank": 5474,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17478907",
+      "playerId": "252771",
+      "status": "pre_game",
+      "player": "Jacory Croskey-Merritt",
+      "stat": "Longest Rush",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5475,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17479092",
+      "playerId": "336581",
+      "status": "pre_game",
+      "player": "Rachaad White",
+      "stat": "Rush Yards",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5487,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17478972",
+      "playerId": "211074",
+      "status": "pre_game",
+      "player": "Austin Ekeler",
+      "stat": "Receiving Yards",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5507,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17569735",
@@ -499,9 +541,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4870,
+      "rank": 5539,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17569737",
@@ -520,16 +562,16 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4871,
+      "rank": 5540,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
-      "projectionId": "17478972",
+      "projectionId": "17505861",
       "playerId": "211074",
       "status": "pre_game",
       "player": "Austin Ekeler",
-      "stat": "Receiving Yards",
+      "stat": "Longest Rush",
       "line": "8.5",
       "sport": "NFL",
       "startTime": "11/29/26 03:25 PM CST",
@@ -541,9 +583,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4882,
+      "rank": 5555,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17569738",
@@ -562,30 +604,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4887,
+      "rank": 5558,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
-    },
-    {
-      "projectionId": "17478896",
-      "playerId": "336581",
-      "status": "pre_game",
-      "player": "Rachaad White",
-      "stat": "Receiving Yards",
-      "line": "7.5",
-      "sport": "NFL",
-      "startTime": "11/29/26 03:25 PM CST",
-      "startTimeCST": "11/29/26 03:25 PM CST",
-      "startDateCST": "2026-11-29",
-      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Washington Commanders",
-      "teamCode": "WAS",
-      "Opponent": "Arizona Cardinals",
-      "opponentCode": "ARI",
-      "rank": 4889,
-      "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478991",
@@ -604,17 +625,17 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4891,
+      "rank": 5565,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
-      "projectionId": "17478818",
-      "playerId": "211074",
+      "projectionId": "17599866",
+      "playerId": "336584",
       "status": "pre_game",
-      "player": "Austin Ekeler",
-      "stat": "Rush Attempts",
-      "line": "6.5",
+      "player": "Drew Stevens",
+      "stat": "Kicking Points",
+      "line": "7.5",
       "sport": "NFL",
       "startTime": "11/29/26 03:25 PM CST",
       "startTimeCST": "11/29/26 03:25 PM CST",
@@ -625,9 +646,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4901,
+      "rank": 5579,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478882",
@@ -646,16 +667,16 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4902,
+      "rank": 5585,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
-      "projectionId": "17496856",
+      "projectionId": "17478896",
       "playerId": "336581",
       "status": "pre_game",
       "player": "Rachaad White",
-      "stat": "Longest Rush",
+      "stat": "Receiving Yards",
       "line": "6.5",
       "sport": "NFL",
       "startTime": "11/29/26 03:25 PM CST",
@@ -667,9 +688,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4906,
+      "rank": 5586,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17498154",
@@ -688,9 +709,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4907,
+      "rank": 5592,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17565749",
@@ -709,9 +730,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4916,
+      "rank": 5610,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17565751",
@@ -730,9 +751,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4917,
+      "rank": 5611,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478847",
@@ -751,9 +772,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4919,
+      "rank": 5614,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478851",
@@ -772,9 +793,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4920,
+      "rank": 5615,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478936",
@@ -793,9 +814,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4924,
+      "rank": 5619,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478946",
@@ -814,9 +835,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4925,
+      "rank": 5620,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17565750",
@@ -835,9 +856,72 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4937,
+      "rank": 5630,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17588548",
+      "playerId": "346119",
+      "status": "pre_game",
+      "player": "Antonio Williams",
+      "stat": "Receptions",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5670,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17588549",
+      "playerId": "320278",
+      "status": "pre_game",
+      "player": "Chig Okonkwo",
+      "stat": "Receptions",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5671,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17588550",
+      "playerId": "336578",
+      "status": "pre_game",
+      "player": "Stefon Diggs",
+      "stat": "Receptions",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5672,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17498439",
@@ -856,9 +940,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4971,
+      "rank": 5673,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17570302",
@@ -877,9 +961,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4989,
+      "rank": 5690,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17565752",
@@ -898,9 +982,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4993,
+      "rank": 5700,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17568006",
@@ -919,9 +1003,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5010,
+      "rank": 5716,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17565753",
@@ -940,9 +1024,30 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5015,
+      "rank": 5724,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
+    },
+    {
+      "projectionId": "17479048",
+      "playerId": "210778",
+      "status": "pre_game",
+      "player": "Jayden Daniels",
+      "stat": "Pass TDs",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "11/29/26 03:25 PM CST",
+      "startTimeCST": "11/29/26 03:25 PM CST",
+      "startDateCST": "2026-11-29",
+      "startTimeIso": "2026-11-29T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5736,
+      "gameId": "200440",
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17494827",
@@ -961,9 +1066,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5029,
+      "rank": 5741,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17478918",
@@ -982,9 +1087,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5073,
+      "rank": 5785,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479046",
@@ -1003,9 +1108,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5078,
+      "rank": 5790,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     },
     {
       "projectionId": "17479108",
@@ -1024,9 +1129,9 @@
       "teamCode": "WAS",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5080,
+      "rank": 5792,
       "gameId": "200440",
-      "providerFetchedAt": "2026-11-28T12:04:43.195Z"
+      "providerFetchedAt": "2026-11-29T12:04:49.420Z"
     }
   ]
 }
