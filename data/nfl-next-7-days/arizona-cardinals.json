@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-01T12:07:52.420Z",
-  "scrapedDate": "Tuesday, December 1, 2026 at 06:07 AM CST",
+  "scrapedAt": "2026-12-02T12:07:53.292Z",
+  "scrapedDate": "Wednesday, December 2, 2026 at 06:07 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 423,
-    "sourceCount": 2992,
-    "acceptedCount": 423,
-    "excludedCount": 2569,
+    "count": 621,
+    "sourceCount": 4756,
+    "acceptedCount": 621,
+    "excludedCount": 4135,
     "rejectedCount": 0,
-    "publishedCount": 423,
-    "providerFetchedAt": "2026-12-01T12:06:43.064Z",
+    "publishedCount": 621,
+    "providerFetchedAt": "2026-12-02T12:06:42.814Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Arizona Cardinals",
-  "totalProps": 6,
+  "totalProps": 7,
   "props": [
     {
       "projectionId": "17657980",
@@ -37,9 +37,9 @@
       "teamCode": "ARI",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 1850,
+      "rank": 2737,
       "gameId": "202244",
-      "providerFetchedAt": "2026-12-01T12:06:43.064Z"
+      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
     },
     {
       "projectionId": "17683591",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Simi Fehoko",
       "stat": "Receiving Yards",
-      "line": "24.5",
+      "line": "25.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:05 PM CST",
       "startTimeCST": "12/06/26 03:05 PM CST",
@@ -58,9 +58,9 @@
       "teamCode": "ARI",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 1894,
+      "rank": 2781,
       "gameId": "202244",
-      "providerFetchedAt": "2026-12-01T12:06:43.064Z"
+      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
     },
     {
       "projectionId": "17683572",
@@ -79,9 +79,9 @@
       "teamCode": "ARI",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 1906,
+      "rank": 2802,
       "gameId": "202244",
-      "providerFetchedAt": "2026-12-01T12:06:43.064Z"
+      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
     },
     {
       "projectionId": "17683586",
@@ -89,7 +89,7 @@
       "status": "pre_game",
       "player": "Simi Fehoko",
       "stat": "Longest Reception",
-      "line": "14.5",
+      "line": "15.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:05 PM CST",
       "startTimeCST": "12/06/26 03:05 PM CST",
@@ -100,9 +100,9 @@
       "teamCode": "ARI",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 1910,
+      "rank": 2804,
       "gameId": "202244",
-      "providerFetchedAt": "2026-12-01T12:06:43.064Z"
+      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
     },
     {
       "projectionId": "17683573",
@@ -121,9 +121,9 @@
       "teamCode": "ARI",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 1925,
+      "rank": 2819,
       "gameId": "202244",
-      "providerFetchedAt": "2026-12-01T12:06:43.064Z"
+      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
     },
     {
       "projectionId": "17683706",
@@ -142,9 +142,30 @@
       "teamCode": "ARI",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 1928,
+      "rank": 2823,
       "gameId": "202244",
-      "providerFetchedAt": "2026-12-01T12:06:43.064Z"
+      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+    },
+    {
+      "projectionId": "17731847",
+      "playerId": "215459",
+      "status": "pre_game",
+      "player": "Chad Ryland",
+      "stat": "FG Made",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 03:05 PM CST",
+      "startTimeCST": "12/06/26 03:05 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 2853,
+      "gameId": "202244",
+      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
     }
   ]
 }

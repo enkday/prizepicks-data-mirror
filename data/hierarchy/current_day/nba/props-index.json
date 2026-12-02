@@ -1,125 +1,164 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "a82916f6ee99e27f746186b783d5245b70d71674fcfdfb95ed69ecbb816f65a0",
-  "sourceScrapedAt": "2026-12-01T12:07:52.420Z",
-  "sourceScrapedDate": "Tuesday, December 1, 2026 at 06:07 AM CST",
-  "observedDate": "2026-12-01",
+  "sourcePayloadHash": "6351d02cb8618241b7f2ae2e78ca69a3276c27758880a5ea107746565a8f4aa0",
+  "sourceScrapedAt": "2026-12-02T12:07:53.292Z",
+  "sourceScrapedDate": "Wednesday, December 2, 2026 at 06:07 AM CST",
+  "observedDate": "2026-12-02",
   "completeness": "reported",
   "sport": "NBA",
   "sportSlug": "nba",
   "dayBranch": "current_day",
-  "gameCount": 8,
-  "propCount": 587,
+  "gameCount": 11,
+  "propCount": 857,
   "games": [
     {
-      "gameId": "201008",
+      "gameId": "201194",
       "slate": "Late",
-      "startTime": "12/01/26 06:00 PM CST",
-      "startTimeIso": "2026-12-01T18:00:00-06:00",
+      "startTime": "12/02/26 06:00 PM CST",
+      "startTimeIso": "2026-12-02T18:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Memphis Grizzlies",
+        "Detroit Pistons",
+        "Memphis Grizzlies"
+      ],
+      "propCount": 69,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201194.json"
+    },
+    {
+      "gameId": "201195",
+      "slate": "Late",
+      "startTime": "12/02/26 06:00 PM CST",
+      "startTimeIso": "2026-12-02T18:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Denver Nuggets",
         "Philadelphia 76ers"
       ],
-      "propCount": 72,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201008.json"
+      "propCount": 60,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201195.json"
     },
     {
-      "gameId": "201009",
+      "gameId": "201451",
       "slate": "Late",
-      "startTime": "12/01/26 06:00 PM CST",
-      "startTimeIso": "2026-12-01T18:00:00-06:00",
+      "startTime": "12/02/26 06:30 PM CST",
+      "startTimeIso": "2026-12-02T18:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Cleveland Cavaliers",
-        "Indiana Pacers"
+        "Boston Celtics",
+        "Charlotte Hornets"
       ],
-      "propCount": 92,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201009.json"
+      "propCount": 80,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201451.json"
     },
     {
-      "gameId": "201188",
+      "gameId": "201452",
       "slate": "Late",
-      "startTime": "12/01/26 06:30 PM CST",
-      "startTimeIso": "2026-12-01T18:30:00-06:00",
+      "startTime": "12/02/26 07:00 PM CST",
+      "startTimeIso": "2026-12-02T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Brooklyn Nets",
+        "Oklahoma City Thunder"
+      ],
+      "propCount": 110,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201452.json"
+    },
+    {
+      "gameId": "201453",
+      "slate": "Late",
+      "startTime": "12/02/26 07:00 PM CST",
+      "startTimeIso": "2026-12-02T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Los Angeles Lakers",
+        "New Orleans Pelicans"
+      ],
+      "propCount": 96,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201453.json"
+    },
+    {
+      "gameId": "201454",
+      "slate": "Late",
+      "startTime": "12/02/26 07:00 PM CST",
+      "startTimeIso": "2026-12-02T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Dallas Mavericks",
+        "Orlando Magic"
+      ],
+      "propCount": 82,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201454.json"
+    },
+    {
+      "gameId": "201455",
+      "slate": "Late",
+      "startTime": "12/02/26 07:00 PM CST",
+      "startTimeIso": "2026-12-02T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Milwaukee Bucks",
+        "New York Knicks"
+      ],
+      "propCount": 64,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201455.json"
+    },
+    {
+      "gameId": "201458",
+      "slate": "Late",
+      "startTime": "12/02/26 07:00 PM CST",
+      "startTimeIso": "2026-12-02T19:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
         "Atlanta Hawks",
-        "Miami Heat"
+        "Indiana Pacers"
       ],
-      "propCount": 86,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201188.json"
+      "propCount": 72,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201458.json"
     },
     {
-      "gameId": "201189",
+      "gameId": "201713",
       "slate": "Late",
-      "startTime": "12/01/26 07:00 PM CST",
-      "startTimeIso": "2026-12-01T19:00:00-06:00",
+      "startTime": "12/02/26 07:00 PM CST",
+      "startTimeIso": "2026-12-02T19:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Chicago Bulls",
-        "New York Knicks"
-      ],
-      "propCount": 62,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201189.json"
-    },
-    {
-      "gameId": "201190",
-      "slate": "Late",
-      "startTime": "12/01/26 07:30 PM CST",
-      "startTimeIso": "2026-12-01T19:30:00-06:00",
-      "eventTimeVerified": true,
-      "teams": [
-        "Houston Rockets",
+        "San Antonio Spurs",
         "Toronto Raptors"
       ],
-      "propCount": 28,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201190.json"
+      "propCount": 78,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201713.json"
     },
     {
-      "gameId": "201191",
+      "gameId": "201456",
       "slate": "Late",
-      "startTime": "12/01/26 08:00 PM CST",
-      "startTimeIso": "2026-12-01T20:00:00-06:00",
+      "startTime": "12/02/26 08:00 PM CST",
+      "startTimeIso": "2026-12-02T20:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Phoenix Suns",
+        "Sacramento Kings"
+      ],
+      "propCount": 63,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201456.json"
+    },
+    {
+      "gameId": "201457",
+      "slate": "Late",
+      "startTime": "12/02/26 09:30 PM CST",
+      "startTimeIso": "2026-12-02T21:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
         "LA Clippers",
-        "Phoenix Suns"
+        "Minnesota Timberwolves"
       ],
-      "propCount": 53,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201191.json"
-    },
-    {
-      "gameId": "201193",
-      "slate": "Late",
-      "startTime": "12/01/26 09:00 PM CST",
-      "startTimeIso": "2026-12-01T21:00:00-06:00",
-      "eventTimeVerified": true,
-      "teams": [
-        "Golden State Warriors",
-        "Utah Jazz"
-      ],
-      "propCount": 74,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201193.json"
-    },
-    {
-      "gameId": "201192",
-      "slate": "Late",
-      "startTime": "12/01/26 10:00 PM CST",
-      "startTimeIso": "2026-12-01T22:00:00-06:00",
-      "eventTimeVerified": true,
-      "teams": [
-        "Minnesota Timberwolves",
-        "Portland Trail Blazers"
-      ],
-      "propCount": 120,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/201192.json"
+      "propCount": 83,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/201457.json"
     }
   ],
   "slates": [
     {
       "slate": "late",
-      "propCount": 587,
+      "propCount": 857,
       "path": "/data/hierarchy/current_day/nba/props-by-slate/late.json"
     }
   ]
