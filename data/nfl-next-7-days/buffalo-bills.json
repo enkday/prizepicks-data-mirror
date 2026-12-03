@@ -1,32 +1,32 @@
 {
-  "scrapedAt": "2026-12-02T12:07:53.292Z",
-  "scrapedDate": "Wednesday, December 2, 2026 at 06:07 AM CST",
+  "scrapedAt": "2026-12-03T12:08:01.492Z",
+  "scrapedDate": "Thursday, December 3, 2026 at 06:08 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 621,
-    "sourceCount": 4756,
-    "acceptedCount": 621,
-    "excludedCount": 4135,
+    "count": 721,
+    "sourceCount": 5839,
+    "acceptedCount": 721,
+    "excludedCount": 5118,
     "rejectedCount": 0,
-    "publishedCount": 621,
-    "providerFetchedAt": "2026-12-02T12:06:42.814Z",
+    "publishedCount": 721,
+    "providerFetchedAt": "2026-12-03T12:06:52.096Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Buffalo Bills",
-  "totalProps": 28,
+  "totalProps": 30,
   "props": [
     {
-      "projectionId": "17656711",
+      "projectionId": "17656894",
       "playerId": "205163",
       "status": "pre_game",
       "player": "Josh Allen",
       "stat": "Pass Yards",
-      "line": "224.5",
+      "line": "228.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3588,
+      "rank": 4459,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656692",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "James Cook III",
       "stat": "Rush Yards",
-      "line": "91.5",
+      "line": "90.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -58,9 +58,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3622,
+      "rank": 4497,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656629",
@@ -68,7 +68,7 @@
       "status": "pre_game",
       "player": "DJ Moore",
       "stat": "Receiving Yards",
-      "line": "50.5",
+      "line": "51.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -79,30 +79,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3653,
+      "rank": 4528,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
-    },
-    {
-      "projectionId": "17656738",
-      "playerId": "205163",
-      "status": "pre_game",
-      "player": "Josh Allen",
-      "stat": "Longest Completion",
-      "line": "38.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 03:25 PM CST",
-      "startTimeCST": "12/06/26 03:25 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 3682,
-      "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656723",
@@ -110,7 +89,7 @@
       "status": "pre_game",
       "player": "Khalil Shakir",
       "stat": "Receiving Yards",
-      "line": "34.5",
+      "line": "37.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -121,9 +100,30 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3683,
+      "rank": 4556,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
+    },
+    {
+      "projectionId": "17656738",
+      "playerId": "205163",
+      "status": "pre_game",
+      "player": "Josh Allen",
+      "stat": "Longest Completion",
+      "line": "36.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 03:25 PM CST",
+      "startTimeCST": "12/06/26 03:25 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 4557,
+      "gameId": "202247",
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656729",
@@ -142,9 +142,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3684,
+      "rank": 4560,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656768",
@@ -163,9 +163,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3718,
+      "rank": 4595,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656873",
@@ -184,9 +184,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3720,
+      "rank": 4597,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656782",
@@ -194,7 +194,7 @@
       "status": "pre_game",
       "player": "DJ Moore",
       "stat": "Longest Reception",
-      "line": "23.5",
+      "line": "22.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -205,9 +205,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3734,
+      "rank": 4618,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656575",
@@ -226,9 +226,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3744,
+      "rank": 4624,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656627",
@@ -247,9 +247,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3767,
+      "rank": 4654,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656688",
@@ -268,9 +268,30 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3768,
+      "rank": 4655,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
+    },
+    {
+      "projectionId": "17656800",
+      "playerId": "211112",
+      "status": "pre_game",
+      "player": "Khalil Shakir",
+      "stat": "Longest Reception",
+      "line": "18.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 03:25 PM CST",
+      "startTimeCST": "12/06/26 03:25 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 4656,
+      "gameId": "202247",
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656679",
@@ -289,30 +310,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3770,
+      "rank": 4658,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
-    },
-    {
-      "projectionId": "17656800",
-      "playerId": "211112",
-      "status": "pre_game",
-      "player": "Khalil Shakir",
-      "stat": "Longest Reception",
-      "line": "17.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 03:25 PM CST",
-      "startTimeCST": "12/06/26 03:25 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 3772,
-      "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656573",
@@ -331,9 +331,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3776,
+      "rank": 4663,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656650",
@@ -341,7 +341,7 @@
       "status": "pre_game",
       "player": "Ty Johnson",
       "stat": "Receiving Yards",
-      "line": "14.5",
+      "line": "16.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -352,9 +352,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3782,
+      "rank": 4664,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656726",
@@ -362,7 +362,7 @@
       "status": "pre_game",
       "player": "Keon Coleman",
       "stat": "Longest Reception",
-      "line": "14.5",
+      "line": "13.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -373,9 +373,30 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3785,
+      "rank": 4697,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
+    },
+    {
+      "projectionId": "17722588",
+      "playerId": "205163",
+      "status": "pre_game",
+      "player": "Josh Allen",
+      "stat": "Longest Rush",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 03:25 PM CST",
+      "startTimeCST": "12/06/26 03:25 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 4707,
+      "gameId": "202247",
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656799",
@@ -394,9 +415,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3811,
+      "rank": 4713,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656583",
@@ -415,30 +436,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3813,
+      "rank": 4718,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
-    },
-    {
-      "projectionId": "17657016",
-      "playerId": "210711",
-      "status": "pre_game",
-      "player": "James Cook III",
-      "stat": "Receiving Yards",
-      "line": "9.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 03:25 PM CST",
-      "startTimeCST": "12/06/26 03:25 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 3817,
-      "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656685",
@@ -457,9 +457,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3833,
+      "rank": 4745,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17687087",
@@ -478,9 +478,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3835,
+      "rank": 4751,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656803",
@@ -499,9 +499,51 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3839,
+      "rank": 4757,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
+    },
+    {
+      "projectionId": "17656849",
+      "playerId": "205163",
+      "status": "pre_game",
+      "player": "Josh Allen",
+      "stat": "Rush Attempts",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 03:25 PM CST",
+      "startTimeCST": "12/06/26 03:25 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 4758,
+      "gameId": "202247",
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
+    },
+    {
+      "projectionId": "17657016",
+      "playerId": "210711",
+      "status": "pre_game",
+      "player": "James Cook III",
+      "stat": "Receiving Yards",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 03:25 PM CST",
+      "startTimeCST": "12/06/26 03:25 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 4760,
+      "gameId": "202247",
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656560",
@@ -520,9 +562,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3860,
+      "rank": 4793,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656643",
@@ -541,9 +583,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3864,
+      "rank": 4797,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17656733",
@@ -562,17 +604,17 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3868,
+      "rank": 4799,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
-      "projectionId": "17738711",
-      "playerId": "212045",
+      "projectionId": "17770836",
+      "playerId": "211112",
       "status": "pre_game",
-      "player": "Keon Coleman",
+      "player": "Khalil Shakir",
       "stat": "Receptions",
-      "line": "1.5",
+      "line": "3.5",
       "sport": "NFL",
       "startTime": "12/06/26 03:25 PM CST",
       "startTimeCST": "12/06/26 03:25 PM CST",
@@ -583,9 +625,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3907,
+      "rank": 4808,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     },
     {
       "projectionId": "17657007",
@@ -604,9 +646,9 @@
       "teamCode": "BUF",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 3935,
+      "rank": 4871,
       "gameId": "202247",
-      "providerFetchedAt": "2026-12-02T12:06:42.814Z"
+      "providerFetchedAt": "2026-12-03T12:06:52.096Z"
     }
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "fc52f1ccf5f939cc987213929e9dee8d77fbf75167883e385ae1214d84e580c4",
+  "sourceScrapedAt": "2026-12-03T12:08:01.492Z",
+  "sourceScrapedDate": "Thursday, December 3, 2026 at 06:08 AM CST",
+  "observedDate": "2026-12-04",
+  "completeness": "reported",
+  "sport": "NCAAF",
+  "sportSlug": "ncaaf",
+  "dayBranch": "tomorrow",
+  "gameCount": 5,
+  "propCount": 143,
+  "games": [
+    {
+      "gameId": "207844",
+      "slate": "Late",
+      "startTime": "12/04/26 05:00 PM CST",
+      "startTimeIso": "2026-12-04T17:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Jacksonville State Gamecocks",
+        "Liberty Flames"
+      ],
+      "propCount": 20,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207844.json"
+    },
+    {
+      "gameId": "207845",
+      "slate": "Late",
+      "startTime": "12/04/26 06:00 PM CST",
+      "startTimeIso": "2026-12-04T18:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Georgia Southern Eagles",
+        "Louisiana Tech Bulldogs"
+      ],
+      "propCount": 26,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207845.json"
+    },
+    {
+      "gameId": "207836",
+      "slate": "Late",
+      "startTime": "12/04/26 07:00 PM CST",
+      "startTimeIso": "2026-12-04T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Texas Tech Red Raiders",
+        "Utah Utes"
+      ],
+      "propCount": 41,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207836.json"
+    },
+    {
+      "gameId": "207846",
+      "slate": "Late",
+      "startTime": "12/04/26 07:00 PM CST",
+      "startTimeIso": "2026-12-04T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Boise State Broncos",
+        "San Diego State Aztecs"
+      ],
+      "propCount": 29,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207846.json"
+    },
+    {
+      "gameId": "201949",
+      "slate": "Late",
+      "startTime": "12/04/26 08:00 PM CST",
+      "startTimeIso": "2026-12-04T20:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "New Mexico Lobos",
+        "North Dakota State Bison"
+      ],
+      "propCount": 27,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/201949.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "late",
+      "propCount": 143,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/late.json"
+    }
+  ]
+}

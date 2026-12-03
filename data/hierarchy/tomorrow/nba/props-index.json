@@ -1,0 +1,48 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "fc52f1ccf5f939cc987213929e9dee8d77fbf75167883e385ae1214d84e580c4",
+  "sourceScrapedAt": "2026-12-03T12:08:01.492Z",
+  "sourceScrapedDate": "Thursday, December 3, 2026 at 06:08 AM CST",
+  "observedDate": "2026-12-04",
+  "completeness": "reported",
+  "sport": "NBA",
+  "sportSlug": "nba",
+  "dayBranch": "tomorrow",
+  "gameCount": 2,
+  "propCount": 45,
+  "games": [
+    {
+      "gameId": "207290",
+      "slate": "Late",
+      "startTime": "12/04/26 06:00 PM CST",
+      "startTimeIso": "2026-12-04T18:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Atlanta Hawks",
+        "Philadelphia 76ers"
+      ],
+      "propCount": 26,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-game/207290.json"
+    },
+    {
+      "gameId": "207291",
+      "slate": "Late",
+      "startTime": "12/04/26 08:30 PM CST",
+      "startTimeIso": "2026-12-04T20:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Dallas Mavericks",
+        "San Antonio Spurs"
+      ],
+      "propCount": 19,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-game/207291.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "late",
+      "propCount": 45,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-slate/late.json"
+    }
+  ]
+}
