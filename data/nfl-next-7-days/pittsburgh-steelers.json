@@ -1,32 +1,32 @@
 {
-  "scrapedAt": "2026-12-04T12:07:06.492Z",
-  "scrapedDate": "Friday, December 4, 2026 at 06:07 AM CST",
+  "scrapedAt": "2026-12-05T12:06:36.232Z",
+  "scrapedDate": "Saturday, December 5, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 917,
-    "sourceCount": 6062,
-    "acceptedCount": 917,
-    "excludedCount": 5145,
+    "count": 1129,
+    "sourceCount": 7497,
+    "acceptedCount": 1129,
+    "excludedCount": 6368,
     "rejectedCount": 0,
-    "publishedCount": 917,
-    "providerFetchedAt": "2026-12-04T12:05:05.489Z",
+    "publishedCount": 1129,
+    "providerFetchedAt": "2026-12-05T12:04:58.508Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Pittsburgh Steelers",
-  "totalProps": 45,
+  "totalProps": 47,
   "props": [
     {
-      "projectionId": "17656897",
-      "playerId": "281739",
+      "projectionId": "17825140",
+      "playerId": "320306",
       "status": "pre_game",
-      "player": "Mason Rudolph",
-      "stat": "Pass Yards",
-      "line": "159.5",
+      "player": "Rico Dowdle",
+      "stat": "Yards on First Rush Attempt",
+      "line": "3.5",
       "sport": "NFL",
       "startTime": "12/06/26 07:20 PM CST",
       "startTimeCST": "12/06/26 07:20 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5013,
+      "rank": 6391,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
+    },
+    {
+      "projectionId": "17656897",
+      "playerId": "281739",
+      "status": "pre_game",
+      "player": "Mason Rudolph",
+      "stat": "Pass Yards",
+      "line": "158.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 07:20 PM CST",
+      "startTimeCST": "12/06/26 07:20 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Houston Texans",
+      "opponentCode": "HOU",
+      "rank": 6418,
+      "gameId": "202519",
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17812119",
@@ -58,9 +79,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5051,
+      "rank": 6453,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17657008",
@@ -79,9 +100,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5063,
+      "rank": 6465,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17683440",
@@ -100,9 +121,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5075,
+      "rank": 6477,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676445",
@@ -121,9 +142,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5100,
+      "rank": 6506,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676340",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Mason Rudolph",
       "stat": "Longest Completion",
-      "line": "33.5",
+      "line": "32.5",
       "sport": "NFL",
       "startTime": "12/06/26 07:20 PM CST",
       "startTimeCST": "12/06/26 07:20 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5120,
+      "rank": 6526,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17657987",
@@ -163,9 +184,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5123,
+      "rank": 6529,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676371",
@@ -184,9 +205,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5157,
+      "rank": 6563,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17725081",
@@ -205,9 +226,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5179,
+      "rank": 6581,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17684581",
@@ -226,9 +247,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5221,
+      "rank": 6622,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17725205",
@@ -247,9 +268,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5223,
+      "rank": 6623,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676391",
@@ -268,9 +289,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5230,
+      "rank": 6629,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17657988",
@@ -289,9 +310,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5232,
+      "rank": 6632,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676409",
@@ -310,30 +331,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5233,
+      "rank": 6633,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17725153",
-      "playerId": "320280",
-      "status": "pre_game",
-      "player": "Michael Pittman Jr.",
-      "stat": "Receiving Yards",
-      "line": "15.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 07:20 PM CST",
-      "startTimeCST": "12/06/26 07:20 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Houston Texans",
-      "opponentCode": "HOU",
-      "rank": 5239,
-      "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17731837",
@@ -352,9 +352,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5240,
+      "rank": 6639,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676388",
@@ -373,9 +373,30 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5245,
+      "rank": 6643,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
+    },
+    {
+      "projectionId": "17725153",
+      "playerId": "320280",
+      "status": "pre_game",
+      "player": "Michael Pittman Jr.",
+      "stat": "Receiving Yards",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 07:20 PM CST",
+      "startTimeCST": "12/06/26 07:20 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Houston Texans",
+      "opponentCode": "HOU",
+      "rank": 6649,
+      "gameId": "202519",
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17725223",
@@ -383,7 +404,7 @@
       "status": "pre_game",
       "player": "Germie Bernard",
       "stat": "Longest Reception",
-      "line": "13.5",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "12/06/26 07:20 PM CST",
       "startTimeCST": "12/06/26 07:20 PM CST",
@@ -394,9 +415,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5275,
+      "rank": 6680,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17780160",
@@ -404,7 +425,7 @@
       "status": "pre_game",
       "player": "Darnell Washington",
       "stat": "Receiving Yards",
-      "line": "13.5",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "12/06/26 07:20 PM CST",
       "startTimeCST": "12/06/26 07:20 PM CST",
@@ -415,9 +436,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5277,
+      "rank": 6684,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17725199",
@@ -436,9 +457,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5292,
+      "rank": 6691,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17768681",
@@ -457,9 +478,30 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5293,
+      "rank": 6693,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
+    },
+    {
+      "projectionId": "17725214",
+      "playerId": "210642",
+      "status": "pre_game",
+      "player": "Pat Freiermuth",
+      "stat": "Longest Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 07:20 PM CST",
+      "startTimeCST": "12/06/26 07:20 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Houston Texans",
+      "opponentCode": "HOU",
+      "rank": 6700,
+      "gameId": "202519",
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17780413",
@@ -478,9 +520,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5300,
+      "rank": 6701,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17798554",
@@ -499,30 +541,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5303,
+      "rank": 6704,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17676265",
-      "playerId": "211933",
-      "status": "pre_game",
-      "player": "Jaylen Warren",
-      "stat": "Longest Reception",
-      "line": "9.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 07:20 PM CST",
-      "startTimeCST": "12/06/26 07:20 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Houston Texans",
-      "opponentCode": "HOU",
-      "rank": 5307,
-      "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17687086",
@@ -541,17 +562,17 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5318,
+      "rank": 6718,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
-      "projectionId": "17725214",
-      "playerId": "210642",
+      "projectionId": "17676265",
+      "playerId": "211933",
       "status": "pre_game",
-      "player": "Pat Freiermuth",
+      "player": "Jaylen Warren",
       "stat": "Longest Reception",
-      "line": "9.5",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "12/06/26 07:20 PM CST",
       "startTimeCST": "12/06/26 07:20 PM CST",
@@ -562,9 +583,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5328,
+      "rank": 6757,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676398",
@@ -583,9 +604,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5357,
+      "rank": 6760,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676413",
@@ -604,9 +625,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5368,
+      "rank": 6771,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17700856",
@@ -625,9 +646,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5379,
+      "rank": 6782,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676418",
@@ -646,9 +667,30 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5396,
+      "rank": 6801,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
+    },
+    {
+      "projectionId": "17683441",
+      "playerId": "281739",
+      "status": "pre_game",
+      "player": "Mason Rudolph",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 07:20 PM CST",
+      "startTimeCST": "12/06/26 07:20 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Houston Texans",
+      "opponentCode": "HOU",
+      "rank": 6802,
+      "gameId": "202519",
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17794921",
@@ -667,9 +709,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5410,
+      "rank": 6814,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17812282",
@@ -688,9 +730,30 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5411,
+      "rank": 6817,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
+    },
+    {
+      "projectionId": "17722239",
+      "playerId": "281739",
+      "status": "pre_game",
+      "player": "Mason Rudolph",
+      "stat": "Longest Rush",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/06/26 07:20 PM CST",
+      "startTimeCST": "12/06/26 07:20 PM CST",
+      "startDateCST": "2026-12-06",
+      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Houston Texans",
+      "opponentCode": "HOU",
+      "rank": 6823,
+      "gameId": "202519",
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796571",
@@ -709,9 +772,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5428,
+      "rank": 6836,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796573",
@@ -730,9 +793,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5429,
+      "rank": 6837,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17798555",
@@ -751,9 +814,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5436,
+      "rank": 6844,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17684580",
@@ -761,7 +824,7 @@
       "status": "pre_game",
       "player": "Jaylen Warren",
       "stat": "Rush Yards Per Carry",
-      "line": "3.8",
+      "line": "3.7",
       "sport": "NFL",
       "startTime": "12/06/26 07:20 PM CST",
       "startTimeCST": "12/06/26 07:20 PM CST",
@@ -772,9 +835,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5441,
+      "rank": 6851,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796574",
@@ -793,30 +856,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5469,
+      "rank": 6888,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17676308",
-      "playerId": "281739",
-      "status": "pre_game",
-      "player": "Mason Rudolph",
-      "stat": "Rush Attempts",
-      "line": "2.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 07:20 PM CST",
-      "startTimeCST": "12/06/26 07:20 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Houston Texans",
-      "opponentCode": "HOU",
-      "rank": 5473,
-      "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17676309",
@@ -835,9 +877,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5474,
+      "rank": 6892,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17725210",
@@ -856,9 +898,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5486,
+      "rank": 6903,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17794818",
@@ -877,9 +919,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5489,
+      "rank": 6905,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796572",
@@ -898,9 +940,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5492,
+      "rank": 6907,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796575",
@@ -919,9 +961,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5493,
+      "rank": 6908,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796576",
@@ -940,9 +982,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5494,
+      "rank": 6909,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17812142",
@@ -961,9 +1003,9 @@
       "teamCode": "PIT",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 5500,
+      "rank": 6916,
       "gameId": "202519",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     }
   ]
 }

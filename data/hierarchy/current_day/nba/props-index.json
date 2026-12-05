@@ -1,47 +1,47 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "bd84874ed4bcd4edc1d7020a78ad1c366a39839098fc998f437465d90385d665",
-  "sourceScrapedAt": "2026-12-04T12:07:06.492Z",
-  "sourceScrapedDate": "Friday, December 4, 2026 at 06:07 AM CST",
-  "observedDate": "2026-12-04",
+  "sourcePayloadHash": "75c3fb7724a10c3ec85efd2a424c1850b92459c6d4c2f3923a1713bc58c45c03",
+  "sourceScrapedAt": "2026-12-05T12:06:36.232Z",
+  "sourceScrapedDate": "Saturday, December 5, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-05",
   "completeness": "reported",
   "sport": "NBA",
   "sportSlug": "nba",
   "dayBranch": "current_day",
   "gameCount": 2,
-  "propCount": 180,
+  "propCount": 150,
   "games": [
     {
-      "gameId": "207290",
+      "gameId": "207292",
       "slate": "Late",
-      "startTime": "12/04/26 06:00 PM CST",
-      "startTimeIso": "2026-12-04T18:00:00-06:00",
+      "startTime": "12/05/26 06:30 PM CST",
+      "startTimeIso": "2026-12-05T18:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Atlanta Hawks",
-        "Philadelphia 76ers"
+        "Boston Celtics",
+        "Detroit Pistons"
       ],
-      "propCount": 98,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/207290.json"
+      "propCount": 48,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/207292.json"
     },
     {
-      "gameId": "207291",
+      "gameId": "207293",
       "slate": "Late",
-      "startTime": "12/04/26 08:30 PM CST",
-      "startTimeIso": "2026-12-04T20:30:00-06:00",
+      "startTime": "12/05/26 09:00 PM CST",
+      "startTimeIso": "2026-12-05T21:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Dallas Mavericks",
-        "San Antonio Spurs"
+        "Memphis Grizzlies",
+        "Portland Trail Blazers"
       ],
-      "propCount": 82,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/207291.json"
+      "propCount": 102,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/207293.json"
     }
   ],
   "slates": [
     {
       "slate": "late",
-      "propCount": 180,
+      "propCount": 150,
       "path": "/data/hierarchy/current_day/nba/props-by-slate/late.json"
     }
   ]

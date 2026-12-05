@@ -1,67 +1,25 @@
 {
-  "scrapedAt": "2026-12-04T12:07:06.492Z",
-  "scrapedDate": "Friday, December 4, 2026 at 06:07 AM CST",
+  "scrapedAt": "2026-12-05T12:06:36.232Z",
+  "scrapedDate": "Saturday, December 5, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 917,
-    "sourceCount": 6062,
-    "acceptedCount": 917,
-    "excludedCount": 5145,
+    "count": 1129,
+    "sourceCount": 7497,
+    "acceptedCount": 1129,
+    "excludedCount": 6368,
     "rejectedCount": 0,
-    "publishedCount": 917,
-    "providerFetchedAt": "2026-12-04T12:05:05.489Z",
+    "publishedCount": 1129,
+    "providerFetchedAt": "2026-12-05T12:04:58.508Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Atlanta Falcons",
-  "totalProps": 35,
+  "totalProps": 22,
   "props": [
-    {
-      "projectionId": "17656889",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Pass Yards",
-      "line": "232.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2707,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17812102",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Passer Rating",
-      "line": "93.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2756,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
     {
       "projectionId": "17657003",
       "playerId": "206319",
@@ -79,9 +37,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2757,
+      "rank": 3682,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17657977",
@@ -89,7 +47,7 @@
       "status": "pre_game",
       "player": "Drake London",
       "stat": "Receiving Yards",
-      "line": "86.5",
+      "line": "77.5",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -100,30 +58,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2761,
+      "rank": 3691,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17682321",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Completion Percentage",
-      "line": "65.1",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2777,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17657978",
@@ -142,51 +79,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2818,
+      "rank": 3736,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17673960",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Longest Completion",
-      "line": "37.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2819,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17673848",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Pass Attempts",
-      "line": "31.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2829,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17657015",
@@ -205,9 +100,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2833,
+      "rank": 3748,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17674032",
@@ -215,7 +110,7 @@
       "status": "pre_game",
       "player": "Drake London",
       "stat": "Longest Reception",
-      "line": "28.5",
+      "line": "26.5",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -226,9 +121,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2854,
+      "rank": 3768,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17682324",
@@ -236,7 +131,7 @@
       "status": "pre_game",
       "player": "Bijan Robinson",
       "stat": "Rush Yards in First 5 Attempts",
-      "line": "23.5",
+      "line": "22.5",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -247,30 +142,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2873,
+      "rank": 3789,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17673961",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Pass Completions",
-      "line": "20.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2883,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17673855",
@@ -278,7 +152,7 @@
       "status": "pre_game",
       "player": "Bijan Robinson",
       "stat": "Rush Attempts",
-      "line": "19.5",
+      "line": "19",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -289,9 +163,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2890,
+      "rank": 3815,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17673881",
@@ -310,9 +184,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2911,
+      "rank": 3819,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17691344",
@@ -320,7 +194,7 @@
       "status": "pre_game",
       "player": "Kyle Pitts Sr.",
       "stat": "Longest Reception",
-      "line": "17.5",
+      "line": "16.5",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -331,9 +205,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2915,
+      "rank": 3823,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17674006",
@@ -341,7 +215,7 @@
       "status": "pre_game",
       "player": "Bijan Robinson",
       "stat": "Longest Reception",
-      "line": "14.5",
+      "line": "15.5",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -352,9 +226,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2927,
+      "rank": 3826,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17798533",
@@ -373,30 +247,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2953,
+      "rank": 3856,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17656868",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Rush Yards",
-      "line": "9.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2954,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796344",
@@ -404,7 +257,7 @@
       "status": "pre_game",
       "player": "Drake London",
       "stat": "Rec Targets",
-      "line": "9.5",
+      "line": "9",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -415,9 +268,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2964,
+      "rank": 3872,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17798534",
@@ -436,9 +289,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2973,
+      "rank": 3879,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17700897",
@@ -457,9 +310,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2985,
+      "rank": 3894,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17673880",
@@ -467,27 +320,6 @@
       "status": "pre_game",
       "player": "Drake London",
       "stat": "Receptions",
-      "line": "6",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 2986,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17720023",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Longest Rush",
       "line": "5.5",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
@@ -499,9 +331,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2996,
+      "rank": 3900,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796345",
@@ -520,30 +352,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 2999,
+      "rank": 3905,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17682329",
-      "playerId": "206319",
-      "status": "pre_game",
-      "player": "Bijan Robinson",
-      "stat": "Rush Yards Per Carry",
-      "line": "4.6",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 3002,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17796343",
@@ -562,9 +373,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 3012,
+      "rank": 3920,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17798535",
@@ -583,17 +394,17 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 3014,
+      "rank": 3922,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
-      "projectionId": "17681060",
+      "projectionId": "17682329",
       "playerId": "206319",
       "status": "pre_game",
       "player": "Bijan Robinson",
-      "stat": "Receptions",
-      "line": "3.5",
+      "stat": "Rush Yards Per Carry",
+      "line": "4.4",
       "sport": "NFL",
       "startTime": "12/06/26 12:00 PM CST",
       "startTimeCST": "12/06/26 12:00 PM CST",
@@ -604,9 +415,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 3019,
+      "rank": 3930,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17681114",
@@ -625,30 +436,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 3020,
+      "rank": 3937,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17771881",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Rush Attempts",
-      "line": "3.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 3025,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17812273",
@@ -667,30 +457,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 3036,
+      "rank": 3955,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17679588",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Pass TDs",
-      "line": "1.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 3062,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     },
     {
       "projectionId": "17700893",
@@ -709,51 +478,9 @@
       "teamCode": "ATL",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 3066,
+      "rank": 3985,
       "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17812126",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "Sacks Taken",
-      "line": "1.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 3078,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
-    },
-    {
-      "projectionId": "17721846",
-      "playerId": "216845",
-      "status": "pre_game",
-      "player": "Michael Penix Jr.",
-      "stat": "INT",
-      "line": "0.5",
-      "sport": "NFL",
-      "startTime": "12/06/26 12:00 PM CST",
-      "startTimeCST": "12/06/26 12:00 PM CST",
-      "startDateCST": "2026-12-06",
-      "startTimeIso": "2026-12-06T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Atlanta Falcons",
-      "teamCode": "ATL",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 3112,
-      "gameId": "202243",
-      "providerFetchedAt": "2026-12-04T12:05:05.489Z"
+      "providerFetchedAt": "2026-12-05T12:04:58.508Z"
     }
   ]
 }
