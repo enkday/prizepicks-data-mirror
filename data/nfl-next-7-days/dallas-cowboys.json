@@ -1,32 +1,32 @@
 {
-  "scrapedAt": "2026-12-06T12:05:52.755Z",
-  "scrapedDate": "Sunday, December 6, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-07T12:06:03.214Z",
+  "scrapedDate": "Monday, December 7, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1170,
-    "sourceCount": 8139,
-    "acceptedCount": 1170,
-    "excludedCount": 6969,
+    "count": 126,
+    "sourceCount": 1026,
+    "acceptedCount": 126,
+    "excludedCount": 900,
     "rejectedCount": 0,
-    "publishedCount": 1170,
-    "providerFetchedAt": "2026-12-06T12:04:43.396Z",
+    "publishedCount": 126,
+    "providerFetchedAt": "2026-12-07T12:04:54.812Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Dallas Cowboys",
-  "totalProps": 41,
+  "totalProps": 45,
   "props": [
     {
-      "projectionId": "17656898",
-      "playerId": "211072",
+      "projectionId": "17666470",
+      "playerId": "211139",
       "status": "pre_game",
-      "player": "Dak Prescott",
-      "stat": "Pass Yards",
-      "line": "255.5",
+      "player": "CeeDee Lamb",
+      "stat": "Anytime TDs",
+      "line": "0.5",
       "sport": "NFL",
       "startTime": "12/07/26 07:15 PM CST",
       "startTimeCST": "12/07/26 07:15 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7639,
+      "rank": 4,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
+    },
+    {
+      "projectionId": "17656898",
+      "playerId": "211072",
+      "status": "pre_game",
+      "player": "Dak Prescott",
+      "stat": "Pass Yards",
+      "line": "257.5",
+      "sport": "NFL",
+      "startTime": "12/07/26 07:15 PM CST",
+      "startTimeCST": "12/07/26 07:15 PM CST",
+      "startDateCST": "2026-12-07",
+      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Dallas Cowboys",
+      "teamCode": "DAL",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 21,
+      "gameId": "202720",
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17812186",
@@ -58,9 +79,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7686,
+      "rank": 70,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17657989",
@@ -79,9 +100,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7687,
+      "rank": 71,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17657990",
@@ -100,9 +121,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7711,
+      "rank": 96,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17673224",
@@ -121,9 +142,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7712,
+      "rank": 97,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17657009",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Javonte Williams",
       "stat": "Rush Yards",
-      "line": "58.5",
+      "line": "59.5",
       "sport": "NFL",
       "startTime": "12/07/26 07:15 PM CST",
       "startTimeCST": "12/07/26 07:15 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7721,
+      "rank": 98,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17673177",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Dak Prescott",
       "stat": "Pass Attempts",
-      "line": "37.5",
+      "line": "37",
       "sport": "NFL",
       "startTime": "12/07/26 07:15 PM CST",
       "startTimeCST": "12/07/26 07:15 PM CST",
@@ -163,9 +184,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7753,
+      "rank": 139,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17702790",
@@ -184,9 +205,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7757,
+      "rank": 143,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17659472",
@@ -205,9 +226,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7797,
+      "rank": 183,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17682353",
@@ -226,9 +247,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7801,
+      "rank": 186,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17682358",
@@ -247,9 +268,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7811,
+      "rank": 198,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17673133",
@@ -268,9 +289,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7813,
+      "rank": 199,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17673157",
@@ -289,9 +310,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7856,
+      "rank": 248,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17673127",
@@ -310,9 +331,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7862,
+      "rank": 254,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17682361",
@@ -331,9 +352,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7870,
+      "rank": 260,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17856034",
@@ -341,7 +362,7 @@
       "status": "pre_game",
       "player": "Brevyn Spann-Ford",
       "stat": "Receiving Yards",
-      "line": "13.5",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "12/07/26 07:15 PM CST",
       "startTimeCST": "12/07/26 07:15 PM CST",
@@ -352,9 +373,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7890,
+      "rank": 287,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17702713",
@@ -373,9 +394,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7899,
+      "rank": 290,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17798557",
@@ -394,9 +415,30 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7900,
+      "rank": 291,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
+    },
+    {
+      "projectionId": "17894777",
+      "playerId": "367970",
+      "status": "pre_game",
+      "player": "Jashaun Corbin",
+      "stat": "Rush Yards",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/07/26 07:15 PM CST",
+      "startTimeCST": "12/07/26 07:15 PM CST",
+      "startDateCST": "2026-12-07",
+      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Dallas Cowboys",
+      "teamCode": "DAL",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 293,
+      "gameId": "202720",
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17796367",
@@ -415,9 +457,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7903,
+      "rank": 296,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17657017",
@@ -436,9 +478,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7905,
+      "rank": 298,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17798556",
@@ -457,9 +499,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7908,
+      "rank": 301,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17702792",
@@ -478,9 +520,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7944,
+      "rank": 349,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17856425",
@@ -499,9 +541,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7947,
+      "rank": 352,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17796368",
@@ -520,9 +562,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7949,
+      "rank": 356,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17656875",
@@ -541,9 +583,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7950,
+      "rank": 357,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17702738",
@@ -562,9 +604,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7956,
+      "rank": 360,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17762012",
@@ -572,7 +614,7 @@
       "status": "pre_game",
       "player": "CeeDee Lamb",
       "stat": "Receptions",
-      "line": "7",
+      "line": "7.5",
       "sport": "NFL",
       "startTime": "12/07/26 07:15 PM CST",
       "startTimeCST": "12/07/26 07:15 PM CST",
@@ -583,9 +625,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7958,
+      "rank": 361,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17673225",
@@ -604,9 +646,51 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7965,
+      "rank": 374,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
+    },
+    {
+      "projectionId": "17702732",
+      "playerId": "211072",
+      "status": "pre_game",
+      "player": "Dak Prescott",
+      "stat": "Longest Rush",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/07/26 07:15 PM CST",
+      "startTimeCST": "12/07/26 07:15 PM CST",
+      "startDateCST": "2026-12-07",
+      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Dallas Cowboys",
+      "teamCode": "DAL",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 376,
+      "gameId": "202720",
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
+    },
+    {
+      "projectionId": "17894782",
+      "playerId": "367970",
+      "status": "pre_game",
+      "player": "Jashaun Corbin",
+      "stat": "Longest Rush",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/07/26 07:15 PM CST",
+      "startTimeCST": "12/07/26 07:15 PM CST",
+      "startDateCST": "2026-12-07",
+      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Dallas Cowboys",
+      "teamCode": "DAL",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 378,
+      "gameId": "202720",
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17794922",
@@ -625,30 +709,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7971,
+      "rank": 391,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
-    },
-    {
-      "projectionId": "17702732",
-      "playerId": "211072",
-      "status": "pre_game",
-      "player": "Dak Prescott",
-      "stat": "Longest Rush",
-      "line": "5.5",
-      "sport": "NFL",
-      "startTime": "12/07/26 07:15 PM CST",
-      "startTimeCST": "12/07/26 07:15 PM CST",
-      "startDateCST": "2026-12-07",
-      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Dallas Cowboys",
-      "teamCode": "DAL",
-      "Opponent": "Seattle Seahawks",
-      "opponentCode": "SEA",
-      "rank": 7978,
-      "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17762011",
@@ -667,9 +730,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 7985,
+      "rank": 417,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17673189",
@@ -688,9 +751,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8009,
+      "rank": 455,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17796370",
@@ -709,9 +772,30 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8023,
+      "rank": 469,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
+    },
+    {
+      "projectionId": "17812193",
+      "playerId": "215261",
+      "status": "pre_game",
+      "player": "Bryan Anger",
+      "stat": "Punts",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/07/26 07:15 PM CST",
+      "startTimeCST": "12/07/26 07:15 PM CST",
+      "startDateCST": "2026-12-07",
+      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Dallas Cowboys",
+      "teamCode": "DAL",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 472,
+      "gameId": "202720",
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17824822",
@@ -730,9 +814,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8027,
+      "rank": 474,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17796369",
@@ -751,51 +835,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8031,
+      "rank": 489,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
-    },
-    {
-      "projectionId": "17812193",
-      "playerId": "215261",
-      "status": "pre_game",
-      "player": "Bryan Anger",
-      "stat": "Punts",
-      "line": "3",
-      "sport": "NFL",
-      "startTime": "12/07/26 07:15 PM CST",
-      "startTimeCST": "12/07/26 07:15 PM CST",
-      "startDateCST": "2026-12-07",
-      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Dallas Cowboys",
-      "teamCode": "DAL",
-      "Opponent": "Seattle Seahawks",
-      "opponentCode": "SEA",
-      "rank": 8033,
-      "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
-    },
-    {
-      "projectionId": "17702721",
-      "playerId": "211072",
-      "status": "pre_game",
-      "player": "Dak Prescott",
-      "stat": "Rush Attempts",
-      "line": "2.5",
-      "sport": "NFL",
-      "startTime": "12/07/26 07:15 PM CST",
-      "startTimeCST": "12/07/26 07:15 PM CST",
-      "startDateCST": "2026-12-07",
-      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Dallas Cowboys",
-      "teamCode": "DAL",
-      "Opponent": "Seattle Seahawks",
-      "opponentCode": "SEA",
-      "rank": 8044,
-      "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17874566",
@@ -814,9 +856,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8053,
+      "rank": 509,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17812188",
@@ -835,9 +877,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8055,
+      "rank": 517,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17658909",
@@ -856,9 +898,9 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8064,
+      "rank": 529,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     },
     {
       "projectionId": "17702743",
@@ -877,9 +919,51 @@
       "teamCode": "DAL",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 8112,
+      "rank": 584,
       "gameId": "202720",
-      "providerFetchedAt": "2026-12-06T12:04:43.396Z"
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
+    },
+    {
+      "projectionId": "17894779",
+      "playerId": "367970",
+      "status": "pre_game",
+      "player": "Jashaun Corbin",
+      "stat": "Receiving Yards",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/07/26 07:15 PM CST",
+      "startTimeCST": "12/07/26 07:15 PM CST",
+      "startDateCST": "2026-12-07",
+      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Dallas Cowboys",
+      "teamCode": "DAL",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 609,
+      "gameId": "202720",
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
+    },
+    {
+      "projectionId": "17894784",
+      "playerId": "367970",
+      "status": "pre_game",
+      "player": "Jashaun Corbin",
+      "stat": "Longest Reception",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/07/26 07:15 PM CST",
+      "startTimeCST": "12/07/26 07:15 PM CST",
+      "startDateCST": "2026-12-07",
+      "startTimeIso": "2026-12-07T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Dallas Cowboys",
+      "teamCode": "DAL",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 610,
+      "gameId": "202720",
+      "providerFetchedAt": "2026-12-07T12:04:54.812Z"
     }
   ]
 }
