@@ -1,0 +1,45 @@
+{
+  "scrapedAt": "2026-12-08T12:07:12.097Z",
+  "scrapedDate": "Tuesday, December 8, 2026 at 06:07 AM CST",
+  "source": "PrizePicks API",
+  "collectionStatus": {
+    "leagueName": "NFL",
+    "ok": true,
+    "status": 200,
+    "count": 271,
+    "sourceCount": 1853,
+    "acceptedCount": 271,
+    "excludedCount": 1582,
+    "rejectedCount": 0,
+    "publishedCount": 271,
+    "providerFetchedAt": "2026-12-08T12:05:04.030Z",
+    "endpoint": "https://partner-api.prizepicks.com/projections"
+  },
+  "sport": "NFL",
+  "day": "next-7-days",
+  "team": "Miami Dolphins",
+  "totalProps": 1,
+  "props": [
+    {
+      "projectionId": "17920955",
+      "playerId": "336594",
+      "status": "pre_game",
+      "player": "Caleb Douglas",
+      "stat": "Receiving Yards",
+      "line": "46.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 602,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+    }
+  ]
+}
