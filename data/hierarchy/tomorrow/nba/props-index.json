@@ -1,0 +1,87 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "5395dc345450debbf31581a04c3c168855d94425aa9e92c2edffc5cc2e0f041a",
+  "sourceScrapedAt": "2026-12-09T12:06:55.522Z",
+  "sourceScrapedDate": "Wednesday, December 9, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-10",
+  "completeness": "reported",
+  "sport": "NBA",
+  "sportSlug": "nba",
+  "dayBranch": "tomorrow",
+  "gameCount": 5,
+  "propCount": 139,
+  "games": [
+    {
+      "gameId": "207306",
+      "slate": "Late",
+      "startTime": "12/10/26 06:00 PM CST",
+      "startTimeIso": "2026-12-10T18:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Chicago Bulls",
+        "Orlando Magic"
+      ],
+      "propCount": 29,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-game/207306.json"
+    },
+    {
+      "gameId": "207307",
+      "slate": "Late",
+      "startTime": "12/10/26 06:00 PM CST",
+      "startTimeIso": "2026-12-10T18:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Charlotte Hornets",
+        "New York Knicks"
+      ],
+      "propCount": 35,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-game/207307.json"
+    },
+    {
+      "gameId": "207308",
+      "slate": "Late",
+      "startTime": "12/10/26 06:30 PM CST",
+      "startTimeIso": "2026-12-10T18:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Brooklyn Nets",
+        "New Orleans Pelicans"
+      ],
+      "propCount": 25,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-game/207308.json"
+    },
+    {
+      "gameId": "207309",
+      "slate": "Late",
+      "startTime": "12/10/26 06:30 PM CST",
+      "startTimeIso": "2026-12-10T18:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Cleveland Cavaliers",
+        "Miami Heat"
+      ],
+      "propCount": 28,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-game/207309.json"
+    },
+    {
+      "gameId": "207314",
+      "slate": "Late",
+      "startTime": "12/10/26 09:00 PM CST",
+      "startTimeIso": "2026-12-10T21:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Los Angeles Lakers",
+        "Utah Jazz"
+      ],
+      "propCount": 22,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-game/207314.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "late",
+      "propCount": 139,
+      "path": "/data/hierarchy/tomorrow/nba/props-by-slate/late.json"
+    }
+  ]
+}

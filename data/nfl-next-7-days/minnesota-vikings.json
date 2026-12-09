@@ -1,32 +1,32 @@
 {
-  "scrapedAt": "2026-12-08T12:07:12.097Z",
-  "scrapedDate": "Tuesday, December 8, 2026 at 06:07 AM CST",
+  "scrapedAt": "2026-12-09T12:06:55.522Z",
+  "scrapedDate": "Wednesday, December 9, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 271,
-    "sourceCount": 1853,
-    "acceptedCount": 271,
-    "excludedCount": 1582,
+    "count": 745,
+    "sourceCount": 5478,
+    "acceptedCount": 745,
+    "excludedCount": 4733,
     "rejectedCount": 0,
-    "publishedCount": 271,
-    "providerFetchedAt": "2026-12-08T12:05:04.030Z",
+    "publishedCount": 745,
+    "providerFetchedAt": "2026-12-09T12:05:46.992Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Minnesota Vikings",
-  "totalProps": 32,
+  "totalProps": 43,
   "props": [
     {
-      "projectionId": "17897720",
-      "playerId": "363337",
+      "projectionId": "17959409",
+      "playerId": "211229",
       "status": "pre_game",
-      "player": "Kirk Cousins",
-      "stat": "Pass Yards",
-      "line": "235.5",
+      "player": "Justin Jefferson",
+      "stat": "Receiving Yards",
+      "line": "81.5",
       "sport": "NFL",
       "startTime": "12/10/26 07:15 PM CST",
       "startTimeCST": "12/10/26 07:15 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 11,
+      "rank": 1,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17897720",
+      "playerId": "363337",
+      "status": "pre_game",
+      "player": "Kirk Cousins",
+      "stat": "Pass Yards",
+      "line": "234.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 15,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17924123",
@@ -58,9 +79,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 48,
+      "rank": 58,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898174",
@@ -79,9 +100,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 49,
+      "rank": 59,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898941",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Kirk Cousins",
       "stat": "Completion Percentage",
-      "line": "66.2",
+      "line": "64.2",
       "sport": "NFL",
       "startTime": "12/10/26 07:15 PM CST",
       "startTimeCST": "12/10/26 07:15 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 63,
+      "rank": 72,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17897793",
@@ -121,9 +142,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 90,
+      "rank": 102,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898176",
@@ -142,30 +163,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 91,
+      "rank": 104,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
-    },
-    {
-      "projectionId": "17897791",
-      "playerId": "210958",
-      "status": "pre_game",
-      "player": "Aaron Jones Sr.",
-      "stat": "Rush Yards",
-      "line": "35.5",
-      "sport": "NFL",
-      "startTime": "12/10/26 07:15 PM CST",
-      "startTimeCST": "12/10/26 07:15 PM CST",
-      "startDateCST": "2026-12-10",
-      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Minnesota Vikings",
-      "teamCode": "MIN",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 117,
-      "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898175",
@@ -173,7 +173,7 @@
       "status": "pre_game",
       "player": "Jordan Addison",
       "stat": "Receiving Yards",
-      "line": "34.5",
+      "line": "37.5",
       "sport": "NFL",
       "startTime": "12/10/26 07:15 PM CST",
       "startTimeCST": "12/10/26 07:15 PM CST",
@@ -184,9 +184,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 118,
+      "rank": 134,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17914351",
@@ -205,9 +205,30 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 121,
+      "rank": 138,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17897791",
+      "playerId": "210958",
+      "status": "pre_game",
+      "player": "Aaron Jones Sr.",
+      "stat": "Rush Yards",
+      "line": "33.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 140,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898943",
@@ -215,7 +236,7 @@
       "status": "pre_game",
       "player": "Kirk Cousins",
       "stat": "Pass Attempts",
-      "line": "32.5",
+      "line": "33.5",
       "sport": "NFL",
       "startTime": "12/10/26 07:15 PM CST",
       "startTimeCST": "12/10/26 07:15 PM CST",
@@ -226,9 +247,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 125,
+      "rank": 141,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17899104",
@@ -236,7 +257,7 @@
       "status": "pre_game",
       "player": "Justin Jefferson",
       "stat": "Longest Reception",
-      "line": "25.5",
+      "line": "24.5",
       "sport": "NFL",
       "startTime": "12/10/26 07:15 PM CST",
       "startTimeCST": "12/10/26 07:15 PM CST",
@@ -247,9 +268,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 155,
+      "rank": 192,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898931",
@@ -268,9 +289,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 183,
+      "rank": 208,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898980",
@@ -289,9 +310,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 197,
+      "rank": 222,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17899102",
@@ -310,9 +331,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 199,
+      "rank": 224,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17899098",
@@ -331,9 +352,30 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 217,
+      "rank": 250,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17960846",
+      "playerId": "246528",
+      "status": "pre_game",
+      "player": "Tai Felton",
+      "stat": "Receiving Yards",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 259,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17899393",
@@ -352,9 +394,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 260,
+      "rank": 296,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17934497",
@@ -373,9 +415,30 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 262,
+      "rank": 299,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17960845",
+      "playerId": "246528",
+      "status": "pre_game",
+      "player": "Tai Felton",
+      "stat": "Longest Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 308,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17921953",
@@ -394,9 +457,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 275,
+      "rank": 314,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17923009",
@@ -404,7 +467,7 @@
       "status": "pre_game",
       "player": "Justin Jefferson",
       "stat": "Rec Targets",
-      "line": "10",
+      "line": "10.5",
       "sport": "NFL",
       "startTime": "12/10/26 07:15 PM CST",
       "startTimeCST": "12/10/26 07:15 PM CST",
@@ -415,9 +478,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 276,
+      "rank": 315,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898971",
@@ -436,9 +499,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 286,
+      "rank": 326,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898171",
@@ -457,9 +520,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 305,
+      "rank": 348,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17899111",
@@ -478,9 +541,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 316,
+      "rank": 361,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17917698",
@@ -499,9 +562,30 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 317,
+      "rank": 362,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17949577",
+      "playerId": "211229",
+      "status": "pre_game",
+      "player": "Justin Jefferson",
+      "stat": "Receptions",
+      "line": "7",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 365,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17923010",
@@ -520,9 +604,30 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 326,
+      "rank": 372,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17923008",
+      "playerId": "210852",
+      "status": "pre_game",
+      "player": "Jordan Addison",
+      "stat": "Rec Targets",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 381,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17924127",
@@ -541,9 +646,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 334,
+      "rank": 383,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898170",
@@ -562,30 +667,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 338,
+      "rank": 389,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
-    },
-    {
-      "projectionId": "17923008",
-      "playerId": "210852",
-      "status": "pre_game",
-      "player": "Jordan Addison",
-      "stat": "Rec Targets",
-      "line": "4.5",
-      "sport": "NFL",
-      "startTime": "12/10/26 07:15 PM CST",
-      "startTimeCST": "12/10/26 07:15 PM CST",
-      "startDateCST": "2026-12-10",
-      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Minnesota Vikings",
-      "teamCode": "MIN",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 347,
-      "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17924030",
@@ -604,9 +688,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 350,
+      "rank": 400,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898982",
@@ -625,9 +709,72 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 356,
+      "rank": 410,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17949576",
+      "playerId": "210852",
+      "status": "pre_game",
+      "player": "Jordan Addison",
+      "stat": "Receptions",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 438,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17914340",
+      "playerId": "246524",
+      "status": "pre_game",
+      "player": "Jordan Mason",
+      "stat": "Receiving Yards",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 451,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17914346",
+      "playerId": "246524",
+      "status": "pre_game",
+      "player": "Jordan Mason",
+      "stat": "Longest Reception",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 452,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17923007",
@@ -646,9 +793,9 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 389,
+      "rank": 459,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17924125",
@@ -667,9 +814,72 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 390,
+      "rank": 460,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17914280",
+      "playerId": "363337",
+      "status": "pre_game",
+      "player": "Kirk Cousins",
+      "stat": "Longest Rush",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 476,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17914303",
+      "playerId": "363337",
+      "status": "pre_game",
+      "player": "Kirk Cousins",
+      "stat": "Rush Attempts",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 477,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17960848",
+      "playerId": "246528",
+      "status": "pre_game",
+      "player": "Tai Felton",
+      "stat": "Receptions",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 485,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     },
     {
       "projectionId": "17898929",
@@ -688,9 +898,30 @@
       "teamCode": "MIN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 433,
+      "rank": 516,
       "gameId": "203407",
-      "providerFetchedAt": "2026-12-08T12:05:04.030Z"
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+    },
+    {
+      "projectionId": "17914322",
+      "playerId": "363337",
+      "status": "pre_game",
+      "player": "Kirk Cousins",
+      "stat": "Rush Yards",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/10/26 07:15 PM CST",
+      "startTimeCST": "12/10/26 07:15 PM CST",
+      "startDateCST": "2026-12-10",
+      "startTimeIso": "2026-12-10T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Minnesota Vikings",
+      "teamCode": "MIN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 526,
+      "gameId": "203407",
+      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
     }
   ]
 }
