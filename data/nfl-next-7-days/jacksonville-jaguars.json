@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-09T12:06:55.522Z",
-  "scrapedDate": "Wednesday, December 9, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-10T12:08:06.474Z",
+  "scrapedDate": "Thursday, December 10, 2026 at 06:08 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 745,
-    "sourceCount": 5478,
-    "acceptedCount": 745,
-    "excludedCount": 4733,
+    "count": 1046,
+    "sourceCount": 7092,
+    "acceptedCount": 1046,
+    "excludedCount": 6046,
     "rejectedCount": 0,
-    "publishedCount": 745,
-    "providerFetchedAt": "2026-12-09T12:05:46.992Z",
+    "publishedCount": 1046,
+    "providerFetchedAt": "2026-12-10T12:06:15.914Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Jacksonville Jaguars",
-  "totalProps": 8,
+  "totalProps": 7,
   "props": [
     {
       "projectionId": "17920168",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Trevor Lawrence",
       "stat": "Pass Yards",
-      "line": "224.5",
+      "line": "227.5",
       "sport": "NFL",
       "startTime": "12/14/26 07:15 PM CST",
       "startTimeCST": "12/14/26 07:15 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "JAC",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 5269,
+      "rank": 6863,
       "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17958420",
+      "playerId": "210950",
+      "status": "pre_game",
+      "player": "Trevor Lawrence",
+      "stat": "Completion Percentage",
+      "line": "62.4",
+      "sport": "NFL",
+      "startTime": "12/14/26 07:15 PM CST",
+      "startTimeCST": "12/14/26 07:15 PM CST",
+      "startDateCST": "2026-12-14",
+      "startTimeIso": "2026-12-14T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 6888,
+      "gameId": "204537",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17960503",
@@ -58,9 +79,9 @@
       "teamCode": "JAC",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 5320,
+      "rank": 6910,
       "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17958411",
@@ -79,30 +100,9 @@
       "teamCode": "JAC",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 5322,
+      "rank": 6913,
       "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
-    },
-    {
-      "projectionId": "17958413",
-      "playerId": "210950",
-      "status": "pre_game",
-      "player": "Trevor Lawrence",
-      "stat": "Pass Completions",
-      "line": "20.5",
-      "sport": "NFL",
-      "startTime": "12/14/26 07:15 PM CST",
-      "startTimeCST": "12/14/26 07:15 PM CST",
-      "startDateCST": "2026-12-14",
-      "startTimeIso": "2026-12-14T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Jacksonville Jaguars",
-      "teamCode": "JAC",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 5352,
-      "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17920145",
@@ -121,30 +121,9 @@
       "teamCode": "JAC",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 5378,
+      "rank": 6978,
       "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
-    },
-    {
-      "projectionId": "17944021",
-      "playerId": "372352",
-      "status": "pre_game",
-      "player": "J.K. Dobbins",
-      "stat": "Rush Yards",
-      "line": "7.5",
-      "sport": "NFL",
-      "startTime": "12/14/26 07:15 PM CST",
-      "startTimeCST": "12/14/26 07:15 PM CST",
-      "startDateCST": "2026-12-14",
-      "startTimeIso": "2026-12-14T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Jacksonville Jaguars",
-      "teamCode": "JAC",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 5390,
-      "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17960499",
@@ -163,17 +142,17 @@
       "teamCode": "JAC",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 5393,
+      "rank": 7000,
       "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
-      "projectionId": "17960504",
+      "projectionId": "17958421",
       "playerId": "210950",
       "status": "pre_game",
       "player": "Trevor Lawrence",
-      "stat": "Rush Attempts",
-      "line": "3.5",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "6.5",
       "sport": "NFL",
       "startTime": "12/14/26 07:15 PM CST",
       "startTimeCST": "12/14/26 07:15 PM CST",
@@ -184,9 +163,9 @@
       "teamCode": "JAC",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 5417,
+      "rank": 7003,
       "gameId": "204537",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-09T12:06:55.522Z",
-  "scrapedDate": "Wednesday, December 9, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-10T12:08:06.474Z",
+  "scrapedDate": "Thursday, December 10, 2026 at 06:08 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 745,
-    "sourceCount": 5478,
-    "acceptedCount": 745,
-    "excludedCount": 4733,
+    "count": 1046,
+    "sourceCount": 7092,
+    "acceptedCount": 1046,
+    "excludedCount": 6046,
     "rejectedCount": 0,
-    "publishedCount": 745,
-    "providerFetchedAt": "2026-12-09T12:05:46.992Z",
+    "publishedCount": 1046,
+    "providerFetchedAt": "2026-12-10T12:06:15.914Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Indianapolis Colts",
-  "totalProps": 20,
+  "totalProps": 28,
   "props": [
     {
       "projectionId": "17920151",
@@ -37,9 +37,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 571,
+      "rank": 729,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17920768",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Jonathan Taylor",
       "stat": "Rush Yards",
-      "line": "73.5",
+      "line": "72.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 602,
+      "rank": 764,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17968026",
+      "playerId": "210836",
+      "status": "pre_game",
+      "player": "Anthony Richardson Sr.",
+      "stat": "Completion Percentage",
+      "line": "56.1",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 788,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17920131",
@@ -79,9 +100,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 640,
+      "rank": 805,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17920960",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Tyler Warren",
       "stat": "Receiving Yards",
-      "line": "35.5",
+      "line": "40.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 664,
+      "rank": 807,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929344",
@@ -121,9 +142,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 669,
+      "rank": 834,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929311",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Anthony Richardson Sr.",
       "stat": "Pass Attempts",
-      "line": "27.5",
+      "line": "27",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -142,30 +163,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 693,
+      "rank": 861,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
-    },
-    {
-      "projectionId": "17920783",
-      "playerId": "206321",
-      "status": "pre_game",
-      "player": "Jonathan Taylor",
-      "stat": "Receiving Yards",
-      "line": "19.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Philadelphia Eagles",
-      "opponentCode": "PHI",
-      "rank": 711,
-      "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929435",
@@ -184,9 +184,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 728,
+      "rank": 897,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929414",
@@ -205,9 +205,30 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 732,
+      "rank": 905,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17920783",
+      "playerId": "206321",
+      "status": "pre_game",
+      "player": "Jonathan Taylor",
+      "stat": "Receiving Yards",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 908,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929478",
@@ -226,9 +247,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 735,
+      "rank": 911,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929359",
@@ -247,9 +268,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 737,
+      "rank": 913,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929409",
@@ -268,9 +289,30 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 738,
+      "rank": 914,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17929417",
+      "playerId": "210836",
+      "status": "pre_game",
+      "player": "Anthony Richardson Sr.",
+      "stat": "Pass Completions",
+      "line": "15",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 924,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929304",
@@ -289,9 +331,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 745,
+      "rank": 926,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929351",
@@ -310,9 +352,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 755,
+      "rank": 942,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929477",
@@ -331,9 +373,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 756,
+      "rank": 943,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929381",
@@ -352,9 +394,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 760,
+      "rank": 947,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929353",
@@ -373,17 +415,17 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 765,
+      "rank": 959,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
-      "projectionId": "17929408",
+      "projectionId": "17978113",
       "playerId": "206321",
       "status": "pre_game",
       "player": "Jonathan Taylor",
       "stat": "Longest Reception",
-      "line": "9.5",
+      "line": "10.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -394,9 +436,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 769,
+      "rank": 962,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17938684",
@@ -415,9 +457,9 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 773,
+      "rank": 969,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     },
     {
       "projectionId": "17929467",
@@ -436,9 +478,135 @@
       "teamCode": "IND",
       "Opponent": "Philadelphia Eagles",
       "opponentCode": "PHI",
-      "rank": 787,
+      "rank": 995,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-09T12:05:46.992Z"
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17996274",
+      "playerId": "246563",
+      "status": "pre_game",
+      "player": "Tyler Warren",
+      "stat": "Rec Targets",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 1000,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17968034",
+      "playerId": "210836",
+      "status": "pre_game",
+      "player": "Anthony Richardson Sr.",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 1009,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17968053",
+      "playerId": "206321",
+      "status": "pre_game",
+      "player": "Jonathan Taylor",
+      "stat": "Rush Yards Per Carry",
+      "line": "4.1",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 1022,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17929357",
+      "playerId": "246563",
+      "status": "pre_game",
+      "player": "Tyler Warren",
+      "stat": "Receptions",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 1023,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17996272",
+      "playerId": "206321",
+      "status": "pre_game",
+      "player": "Jonathan Taylor",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 1036,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+    },
+    {
+      "projectionId": "17996273",
+      "playerId": "247909",
+      "status": "pre_game",
+      "player": "Laquon Treadwell",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Philadelphia Eagles",
+      "opponentCode": "PHI",
+      "rank": 1052,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
     }
   ]
 }
