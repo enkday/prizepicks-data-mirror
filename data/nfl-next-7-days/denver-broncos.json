@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-10T12:08:06.474Z",
-  "scrapedDate": "Thursday, December 10, 2026 at 06:08 AM CST",
+  "scrapedAt": "2026-12-11T12:06:45.020Z",
+  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1046,
-    "sourceCount": 7092,
-    "acceptedCount": 1046,
-    "excludedCount": 6046,
+    "count": 1127,
+    "sourceCount": 7067,
+    "acceptedCount": 1127,
+    "excludedCount": 5940,
     "rejectedCount": 0,
-    "publishedCount": 1046,
-    "providerFetchedAt": "2026-12-10T12:06:15.914Z",
+    "publishedCount": 1127,
+    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Denver Broncos",
-  "totalProps": 38,
+  "totalProps": 42,
   "props": [
     {
       "projectionId": "17920148",
@@ -37,17 +37,17 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 3816,
+      "rank": 3448,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17920765",
-      "playerId": "338940",
+      "projectionId": "18040852",
+      "playerId": "211036",
       "status": "pre_game",
-      "player": "Jonah Coleman",
-      "stat": "Rush Yards",
-      "line": "71.5",
+      "player": "Bo Nix",
+      "stat": "Passer Rating",
+      "line": "87.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 3863,
+      "rank": 3488,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17920765",
+      "playerId": "338940",
+      "status": "pre_game",
+      "player": "Jonah Coleman",
+      "stat": "Rush Yards",
+      "line": "69.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3501,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17965995",
@@ -79,9 +100,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 3876,
+      "rank": 3511,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920956",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Jaylen Waddle",
       "stat": "Receiving Yards",
-      "line": "39.5",
+      "line": "40.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 3914,
+      "rank": 3552,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932518",
@@ -121,9 +142,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 3942,
+      "rank": 3581,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17969044",
+      "playerId": "246566",
+      "status": "pre_game",
+      "player": "Pat Bryant",
+      "stat": "Receiving Yards",
+      "line": "33.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3585,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932512",
@@ -142,36 +184,15 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 3946,
+      "rank": 3588,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17969044",
-      "playerId": "246566",
+      "projectionId": "17932578",
+      "playerId": "246567",
       "status": "pre_game",
-      "player": "Pat Bryant",
-      "stat": "Receiving Yards",
-      "line": "31.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "New York Jets",
-      "opponentCode": "NYJ",
-      "rank": 3947,
-      "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17969050",
-      "playerId": "211246",
-      "status": "pre_game",
-      "player": "Courtland Sutton",
+      "player": "RJ Harvey",
       "stat": "Receiving Yards",
       "line": "23.5",
       "sport": "NFL",
@@ -184,17 +205,17 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4007,
+      "rank": 3641,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17932578",
-      "playerId": "246567",
+      "projectionId": "17969050",
+      "playerId": "211246",
       "status": "pre_game",
-      "player": "RJ Harvey",
+      "player": "Courtland Sutton",
       "stat": "Receiving Yards",
-      "line": "22.5",
+      "line": "21.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -205,9 +226,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4008,
+      "rank": 3647,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932474",
@@ -226,9 +247,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4014,
+      "rank": 3650,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17966051",
+      "playerId": "338940",
+      "status": "pre_game",
+      "player": "Jonah Coleman",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3668,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932490",
@@ -247,9 +289,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4047,
+      "rank": 3685,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17969054",
@@ -268,9 +310,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4048,
+      "rank": 3689,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932579",
@@ -289,9 +331,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4054,
+      "rank": 3696,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17971301",
+      "playerId": "246566",
+      "status": "pre_game",
+      "player": "Pat Bryant",
+      "stat": "Longest Reception",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3699,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932466",
@@ -310,30 +373,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4057,
+      "rank": 3701,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17971301",
-      "playerId": "246566",
-      "status": "pre_game",
-      "player": "Pat Bryant",
-      "stat": "Longest Reception",
-      "line": "16.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "New York Jets",
-      "opponentCode": "NYJ",
-      "rank": 4060,
-      "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932494",
@@ -352,9 +394,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4070,
+      "rank": 3711,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932609",
@@ -362,7 +404,7 @@
       "status": "pre_game",
       "player": "Jonah Coleman",
       "stat": "Receiving Yards",
-      "line": "14.5",
+      "line": "13.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -373,9 +415,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4071,
+      "rank": 3735,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17971306",
@@ -383,7 +425,7 @@
       "status": "pre_game",
       "player": "Courtland Sutton",
       "stat": "Longest Reception",
-      "line": "14.5",
+      "line": "13.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -394,9 +436,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4084,
+      "rank": 3740,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18009085",
+      "playerId": "246567",
+      "status": "pre_game",
+      "player": "RJ Harvey",
+      "stat": "Longest Reception",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3741,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17971307",
@@ -415,30 +478,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4113,
+      "rank": 3755,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "18009085",
-      "playerId": "246567",
-      "status": "pre_game",
-      "player": "RJ Harvey",
-      "stat": "Longest Reception",
-      "line": "11.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "New York Jets",
-      "opponentCode": "NYJ",
-      "rank": 4115,
-      "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932414",
@@ -457,9 +499,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4163,
+      "rank": 3802,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932535",
@@ -478,9 +520,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4164,
+      "rank": 3803,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932375",
@@ -499,9 +541,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4171,
+      "rank": 3813,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932607",
@@ -520,9 +562,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4172,
+      "rank": 3815,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17932488",
@@ -541,9 +583,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4183,
+      "rank": 3830,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17965993",
@@ -562,9 +604,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4187,
+      "rank": 3832,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996261",
@@ -583,30 +625,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4208,
+      "rank": 3853,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17996259",
-      "playerId": "211246",
-      "status": "pre_game",
-      "player": "Courtland Sutton",
-      "stat": "Rec Targets",
-      "line": "4.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "New York Jets",
-      "opponentCode": "NYJ",
-      "rank": 4222,
-      "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996264",
@@ -625,9 +646,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4223,
+      "rank": 3872,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17966055",
@@ -646,9 +667,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4229,
+      "rank": 3876,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17966048",
@@ -667,9 +688,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4230,
+      "rank": 3877,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17996259",
+      "playerId": "211246",
+      "status": "pre_game",
+      "player": "Courtland Sutton",
+      "stat": "Rec Targets",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3878,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996263",
@@ -688,9 +730,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4232,
+      "rank": 3879,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18041016",
+      "playerId": "260650",
+      "status": "pre_game",
+      "player": "Jeremy Crawshaw",
+      "stat": "Punts",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3882,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17971284",
@@ -709,9 +772,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4250,
+      "rank": 3900,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996260",
@@ -730,30 +793,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4252,
+      "rank": 3902,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17932392",
-      "playerId": "246567",
-      "status": "pre_game",
-      "player": "RJ Harvey",
-      "stat": "Receptions",
-      "line": "3",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "New York Jets",
-      "opponentCode": "NYJ",
-      "rank": 4260,
-      "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17943361",
@@ -772,9 +814,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4261,
+      "rank": 3917,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17969052",
+      "playerId": "246566",
+      "status": "pre_game",
+      "player": "Pat Bryant",
+      "stat": "Receptions",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3919,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996262",
@@ -793,9 +856,9 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4265,
+      "rank": 3921,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17969047",
@@ -814,9 +877,30 @@
       "teamCode": "DEN",
       "Opponent": "New York Jets",
       "opponentCode": "NYJ",
-      "rank": 4288,
+      "rank": 3947,
       "gameId": "204070",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18041037",
+      "playerId": "260650",
+      "status": "pre_game",
+      "player": "Jeremy Crawshaw",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New York Jets",
+      "opponentCode": "NYJ",
+      "rank": 3978,
+      "gameId": "204070",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "scrapedAt": "2026-12-10T12:08:06.474Z",
-  "scrapedDate": "Thursday, December 10, 2026 at 06:08 AM CST",
+  "scrapedAt": "2026-12-11T12:06:45.020Z",
+  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1046,
-    "sourceCount": 7092,
-    "acceptedCount": 1046,
-    "excludedCount": 6046,
+    "count": 1127,
+    "sourceCount": 7067,
+    "acceptedCount": 1127,
+    "excludedCount": 5940,
     "rejectedCount": 0,
-    "publishedCount": 1046,
-    "providerFetchedAt": "2026-12-10T12:06:15.914Z",
+    "publishedCount": 1127,
+    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Jordan Love",
       "stat": "Pass Yards",
-      "line": "259.5",
+      "line": "263.5",
       "sport": "NFL",
       "startTime": "12/13/26 07:20 PM CST",
       "startTimeCST": "12/13/26 07:20 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6325,
+      "rank": 6090,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18040863",
+      "playerId": "206301",
+      "status": "pre_game",
+      "player": "Jordan Love",
+      "stat": "Passer Rating",
+      "line": "90.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 07:20 PM CST",
+      "startTimeCST": "12/13/26 07:20 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Buffalo Bills",
+      "opponentCode": "BUF",
+      "rank": 6136,
+      "gameId": "204342",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920990",
@@ -58,9 +79,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6382,
+      "rank": 6151,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920989",
@@ -79,9 +100,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6383,
+      "rank": 6154,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17939004",
@@ -100,9 +121,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6397,
+      "rank": 6169,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920780",
@@ -121,9 +142,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6411,
+      "rank": 6179,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17934478",
@@ -142,9 +163,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6433,
+      "rank": 6205,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920991",
@@ -163,9 +184,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6459,
+      "rank": 6229,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17934457",
@@ -184,9 +205,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6460,
+      "rank": 6230,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922247",
@@ -194,7 +215,7 @@
       "status": "pre_game",
       "player": "Christian Watson",
       "stat": "Longest Reception",
-      "line": "28.5",
+      "line": "29.5",
       "sport": "NFL",
       "startTime": "12/13/26 07:20 PM CST",
       "startTimeCST": "12/13/26 07:20 PM CST",
@@ -205,9 +226,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6503,
+      "rank": 6260,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922170",
@@ -226,9 +247,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6507,
+      "rank": 6279,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17943319",
@@ -247,9 +268,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6526,
+      "rank": 6300,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922158",
@@ -257,7 +278,7 @@
       "status": "pre_game",
       "player": "Josh Jacobs",
       "stat": "Receiving Yards",
-      "line": "17.5",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "12/13/26 07:20 PM CST",
       "startTimeCST": "12/13/26 07:20 PM CST",
@@ -268,16 +289,16 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6572,
+      "rank": 6347,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17922025",
+      "projectionId": "17942191",
       "playerId": "206303",
       "status": "pre_game",
       "player": "Josh Jacobs",
-      "stat": "Rush Attempts",
+      "stat": "Rush Yards in First 5 Attempts",
       "line": "16.5",
       "sport": "NFL",
       "startTime": "12/13/26 07:20 PM CST",
@@ -289,17 +310,17 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6577,
+      "rank": 6353,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17922064",
-      "playerId": "212129",
+      "projectionId": "17922025",
+      "playerId": "206303",
       "status": "pre_game",
-      "player": "Tucker Kraft",
-      "stat": "Longest Reception",
-      "line": "15.5",
+      "player": "Josh Jacobs",
+      "stat": "Rush Attempts",
+      "line": "16",
       "sport": "NFL",
       "startTime": "12/13/26 07:20 PM CST",
       "startTimeCST": "12/13/26 07:20 PM CST",
@@ -310,9 +331,51 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6584,
+      "rank": 6356,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17922064",
+      "playerId": "212129",
+      "status": "pre_game",
+      "player": "Tucker Kraft",
+      "stat": "Longest Reception",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 07:20 PM CST",
+      "startTimeCST": "12/13/26 07:20 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Buffalo Bills",
+      "opponentCode": "BUF",
+      "rank": 6365,
+      "gameId": "204342",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17922105",
+      "playerId": "246578",
+      "status": "pre_game",
+      "player": "Savion Williams",
+      "stat": "Receiving Yards",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 07:20 PM CST",
+      "startTimeCST": "12/13/26 07:20 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Buffalo Bills",
+      "opponentCode": "BUF",
+      "rank": 6394,
+      "gameId": "204342",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922787",
@@ -331,30 +394,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6623,
+      "rank": 6395,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17922105",
-      "playerId": "246578",
-      "status": "pre_game",
-      "player": "Savion Williams",
-      "stat": "Receiving Yards",
-      "line": "11.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 07:20 PM CST",
-      "startTimeCST": "12/13/26 07:20 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Buffalo Bills",
-      "opponentCode": "BUF",
-      "rank": 6629,
-      "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922079",
@@ -362,7 +404,7 @@
       "status": "pre_game",
       "player": "Josh Jacobs",
       "stat": "Longest Reception",
-      "line": "8.5",
+      "line": "9.5",
       "sport": "NFL",
       "startTime": "12/13/26 07:20 PM CST",
       "startTimeCST": "12/13/26 07:20 PM CST",
@@ -373,30 +415,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6666,
+      "rank": 6414,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17922262",
-      "playerId": "216879",
-      "status": "pre_game",
-      "player": "Chris Brooks",
-      "stat": "Receiving Yards",
-      "line": "8.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 07:20 PM CST",
-      "startTimeCST": "12/13/26 07:20 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Buffalo Bills",
-      "opponentCode": "BUF",
-      "rank": 6667,
-      "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922269",
@@ -415,9 +436,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6668,
+      "rank": 6447,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009305",
@@ -436,9 +457,30 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6672,
+      "rank": 6450,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17922262",
+      "playerId": "216879",
+      "status": "pre_game",
+      "player": "Chris Brooks",
+      "stat": "Receiving Yards",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 07:20 PM CST",
+      "startTimeCST": "12/13/26 07:20 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Buffalo Bills",
+      "opponentCode": "BUF",
+      "rank": 6455,
+      "gameId": "204342",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17986241",
@@ -457,9 +499,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6678,
+      "rank": 6457,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922175",
@@ -478,9 +520,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6683,
+      "rank": 6462,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009304",
@@ -499,9 +541,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6684,
+      "rank": 6464,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922110",
@@ -520,30 +562,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6686,
+      "rank": 6466,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17922159",
-      "playerId": "216879",
-      "status": "pre_game",
-      "player": "Chris Brooks",
-      "stat": "Rush Yards",
-      "line": "6.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 07:20 PM CST",
-      "startTimeCST": "12/13/26 07:20 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Buffalo Bills",
-      "opponentCode": "BUF",
-      "rank": 6687,
-      "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17939006",
@@ -562,15 +583,15 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6695,
+      "rank": 6475,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17922185",
-      "playerId": "246578",
+      "projectionId": "17922159",
+      "playerId": "216879",
       "status": "pre_game",
-      "player": "Savion Williams",
+      "player": "Chris Brooks",
       "stat": "Rush Yards",
       "line": "5.5",
       "sport": "NFL",
@@ -583,9 +604,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6706,
+      "rank": 6486,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17948993",
@@ -604,9 +625,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6714,
+      "rank": 6495,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009307",
@@ -625,9 +646,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6717,
+      "rank": 6496,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922093",
@@ -646,9 +667,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6720,
+      "rank": 6500,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922142",
@@ -667,9 +688,30 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6721,
+      "rank": 6501,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17922185",
+      "playerId": "246578",
+      "status": "pre_game",
+      "player": "Savion Williams",
+      "stat": "Rush Yards",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 07:20 PM CST",
+      "startTimeCST": "12/13/26 07:20 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Buffalo Bills",
+      "opponentCode": "BUF",
+      "rank": 6502,
+      "gameId": "204342",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009306",
@@ -688,9 +730,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6739,
+      "rank": 6525,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17942190",
@@ -709,51 +751,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6740,
+      "rank": 6526,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17986240",
-      "playerId": "340168",
-      "status": "pre_game",
-      "player": "Kaleb Johnson",
-      "stat": "Longest Rush",
-      "line": "3.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 07:20 PM CST",
-      "startTimeCST": "12/13/26 07:20 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Buffalo Bills",
-      "opponentCode": "BUF",
-      "rank": 6754,
-      "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "18000436",
-      "playerId": "212129",
-      "status": "pre_game",
-      "player": "Tucker Kraft",
-      "stat": "Receptions",
-      "line": "3.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 07:20 PM CST",
-      "startTimeCST": "12/13/26 07:20 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Buffalo Bills",
-      "opponentCode": "BUF",
-      "rank": 6759,
-      "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922020",
@@ -772,9 +772,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6762,
+      "rank": 6549,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920144",
@@ -793,9 +793,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6766,
+      "rank": 6554,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17934463",
@@ -814,9 +814,30 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6770,
+      "rank": 6558,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17986240",
+      "playerId": "340168",
+      "status": "pre_game",
+      "player": "Kaleb Johnson",
+      "stat": "Longest Rush",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 07:20 PM CST",
+      "startTimeCST": "12/13/26 07:20 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Buffalo Bills",
+      "opponentCode": "BUF",
+      "rank": 6561,
+      "gameId": "204342",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009308",
@@ -835,9 +856,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6790,
+      "rank": 6580,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17922149",
@@ -856,51 +877,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6804,
+      "rank": 6595,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17943012",
-      "playerId": "206301",
-      "status": "pre_game",
-      "player": "Jordan Love",
-      "stat": "Rush Attempts",
-      "line": "1.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 07:20 PM CST",
-      "startTimeCST": "12/13/26 07:20 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Buffalo Bills",
-      "opponentCode": "BUF",
-      "rank": 6807,
-      "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17986239",
-      "playerId": "340168",
-      "status": "pre_game",
-      "player": "Kaleb Johnson",
-      "stat": "Rush Attempts",
-      "line": "1.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 07:20 PM CST",
-      "startTimeCST": "12/13/26 07:20 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Buffalo Bills",
-      "opponentCode": "BUF",
-      "rank": 6808,
-      "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18000435",
@@ -919,9 +898,30 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6816,
+      "rank": 6607,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18040889",
+      "playerId": "206301",
+      "status": "pre_game",
+      "player": "Jordan Love",
+      "stat": "Sacks Taken",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 07:20 PM CST",
+      "startTimeCST": "12/13/26 07:20 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Buffalo Bills",
+      "opponentCode": "BUF",
+      "rank": 6616,
+      "gameId": "204342",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17937806",
@@ -940,9 +940,9 @@
       "teamCode": "GB",
       "Opponent": "Buffalo Bills",
       "opponentCode": "BUF",
-      "rank": 6845,
+      "rank": 6644,
       "gameId": "204342",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     }
   ]
 }

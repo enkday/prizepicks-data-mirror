@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-10T12:08:06.474Z",
-  "scrapedDate": "Thursday, December 10, 2026 at 06:08 AM CST",
+  "scrapedAt": "2026-12-11T12:06:45.020Z",
+  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1046,
-    "sourceCount": 7092,
-    "acceptedCount": 1046,
-    "excludedCount": 6046,
+    "count": 1127,
+    "sourceCount": 7067,
+    "acceptedCount": 1127,
+    "excludedCount": 5940,
     "rejectedCount": 0,
-    "publishedCount": 1046,
-    "providerFetchedAt": "2026-12-10T12:06:15.914Z",
+    "publishedCount": 1127,
+    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Houston Texans",
-  "totalProps": 34,
+  "totalProps": 44,
   "props": [
     {
       "projectionId": "17920150",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "C.J. Stroud",
       "stat": "Pass Yards",
-      "line": "260.5",
+      "line": "261.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -37,9 +37,51 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1623,
+      "rank": 1067,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18040843",
+      "playerId": "210953",
+      "status": "pre_game",
+      "player": "C.J. Stroud",
+      "stat": "Passer Rating",
+      "line": "92.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1103,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17968169",
+      "playerId": "210953",
+      "status": "pre_game",
+      "player": "C.J. Stroud",
+      "stat": "Completion Percentage",
+      "line": "66.2",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1123,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920958",
@@ -58,30 +100,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1677,
+      "rank": 1125,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17968169",
-      "playerId": "210953",
-      "status": "pre_game",
-      "player": "C.J. Stroud",
-      "stat": "Completion Percentage",
-      "line": "63.4",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Houston Texans",
-      "teamCode": "HOU",
-      "Opponent": "Washington Commanders",
-      "opponentCode": "WAS",
-      "rank": 1678,
-      "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935494",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Woody Marks",
       "stat": "Rush Yards",
-      "line": "57.5",
+      "line": "54.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1694,
+      "rank": 1143,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935500",
@@ -121,9 +142,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1741,
+      "rank": 1193,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935611",
@@ -142,9 +163,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1746,
+      "rank": 1196,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996749",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Tank Dell",
       "stat": "Receiving Yards",
-      "line": "33.5",
+      "line": "35.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -163,9 +184,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1753,
+      "rank": 1197,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935520",
@@ -173,7 +194,7 @@
       "status": "pre_game",
       "player": "Marvin Harrison Jr.",
       "stat": "Receiving Yards",
-      "line": "31.5",
+      "line": "30.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -184,9 +205,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1757,
+      "rank": 1211,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996744",
@@ -205,9 +226,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1762,
+      "rank": 1212,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935423",
@@ -215,7 +236,7 @@
       "status": "pre_game",
       "player": "Nico Collins",
       "stat": "Longest Reception",
-      "line": "22.5",
+      "line": "24.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -226,9 +247,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1811,
+      "rank": 1251,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17939083",
@@ -247,9 +268,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1812,
+      "rank": 1266,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935568",
@@ -268,30 +289,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1816,
+      "rank": 1270,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17935451",
-      "playerId": "350976",
-      "status": "pre_game",
-      "player": "Marvin Harrison Jr.",
-      "stat": "Longest Reception",
-      "line": "17.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Houston Texans",
-      "teamCode": "HOU",
-      "Opponent": "Washington Commanders",
-      "opponentCode": "WAS",
-      "rank": 1849,
-      "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17997198",
@@ -299,7 +299,7 @@
       "status": "pre_game",
       "player": "Tank Dell",
       "stat": "Longest Reception",
-      "line": "17.5",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -310,9 +310,30 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1851,
+      "rank": 1307,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17935451",
+      "playerId": "350976",
+      "status": "pre_game",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Longest Reception",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1314,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935534",
@@ -331,9 +352,51 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1853,
+      "rank": 1315,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17997199",
+      "playerId": "216025",
+      "status": "pre_game",
+      "player": "Xavier Hutchinson",
+      "stat": "Longest Reception",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1318,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17998837",
+      "playerId": "246592",
+      "status": "pre_game",
+      "player": "Woody Marks",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1320,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935391",
@@ -352,17 +415,17 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1858,
+      "rank": 1322,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17997199",
-      "playerId": "216025",
+      "projectionId": "17935389",
+      "playerId": "246592",
       "status": "pre_game",
-      "player": "Xavier Hutchinson",
-      "stat": "Longest Reception",
-      "line": "15.5",
+      "player": "Woody Marks",
+      "stat": "Longest Rush",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -373,9 +436,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1860,
+      "rank": 1362,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920130",
@@ -394,9 +457,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1898,
+      "rank": 1367,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935472",
@@ -415,9 +478,30 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1899,
+      "rank": 1369,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17935531",
+      "playerId": "246592",
+      "status": "pre_game",
+      "player": "Woody Marks",
+      "stat": "Longest Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1383,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935387",
@@ -425,7 +509,7 @@
       "status": "pre_game",
       "player": "C.J. Stroud",
       "stat": "Longest Rush",
-      "line": "7.5",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -436,9 +520,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1945,
+      "rank": 1418,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17998558",
@@ -446,6 +530,27 @@
       "status": "pre_game",
       "player": "Ka'imi Fairbairn",
       "stat": "Kicking Points",
+      "line": "8",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1423,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17996271",
+      "playerId": "210956",
+      "status": "pre_game",
+      "player": "Nico Collins",
+      "stat": "Rec Targets",
       "line": "7.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
@@ -457,17 +562,17 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1952,
+      "rank": 1431,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17996271",
-      "playerId": "210956",
+      "projectionId": "18025926",
+      "playerId": "340354",
       "status": "pre_game",
-      "player": "Nico Collins",
-      "stat": "Rec Targets",
-      "line": "7",
+      "player": "Marlin Klein",
+      "stat": "Longest Reception",
+      "line": "7.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -478,9 +583,30 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1954,
+      "rank": 1433,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18025929",
+      "playerId": "340354",
+      "status": "pre_game",
+      "player": "Marlin Klein",
+      "stat": "Receiving Yards",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1434,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17968168",
@@ -499,9 +625,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1961,
+      "rank": 1441,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009310",
@@ -520,9 +646,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1985,
+      "rank": 1465,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996270",
@@ -541,9 +667,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1988,
+      "rank": 1468,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009309",
@@ -562,9 +688,51 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 1998,
+      "rank": 1479,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18041006",
+      "playerId": "343565",
+      "status": "pre_game",
+      "player": "Kai Kroeger",
+      "stat": "Punts",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1489,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17939070",
+      "playerId": "210953",
+      "status": "pre_game",
+      "player": "C.J. Stroud",
+      "stat": "Rush Attempts",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1499,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996269",
@@ -583,9 +751,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2015,
+      "rank": 1502,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17998836",
@@ -604,9 +772,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2023,
+      "rank": 1509,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996735",
@@ -625,9 +793,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2030,
+      "rank": 1519,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17998579",
@@ -646,9 +814,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2031,
+      "rank": 1520,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "18009311",
@@ -667,9 +835,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2032,
+      "rank": 1521,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17998196",
@@ -688,9 +856,51 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2042,
+      "rank": 1531,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18040868",
+      "playerId": "210953",
+      "status": "pre_game",
+      "player": "C.J. Stroud",
+      "stat": "Sacks Taken",
+      "line": "2",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1545,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18041032",
+      "playerId": "343565",
+      "status": "pre_game",
+      "player": "Kai Kroeger",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Texans",
+      "teamCode": "HOU",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1567,
+      "gameId": "204065",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17907867",
@@ -709,9 +919,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2083,
+      "rank": 1581,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17935393",
@@ -730,9 +940,9 @@
       "teamCode": "HOU",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 2094,
+      "rank": 1591,
       "gameId": "204065",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-10T12:08:06.474Z",
-  "scrapedDate": "Thursday, December 10, 2026 at 06:08 AM CST",
+  "scrapedAt": "2026-12-11T12:06:45.020Z",
+  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1046,
-    "sourceCount": 7092,
-    "acceptedCount": 1046,
-    "excludedCount": 6046,
+    "count": 1127,
+    "sourceCount": 7067,
+    "acceptedCount": 1127,
+    "excludedCount": 5940,
     "rejectedCount": 0,
-    "publishedCount": 1046,
-    "providerFetchedAt": "2026-12-10T12:06:15.914Z",
+    "publishedCount": 1127,
+    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Detroit Lions",
-  "totalProps": 28,
+  "totalProps": 34,
   "props": [
     {
       "projectionId": "17920157",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Jared Goff",
       "stat": "Pass Yards",
-      "line": "283.5",
+      "line": "282.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2964,
+      "rank": 2542,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18040849",
+      "playerId": "206305",
+      "status": "pre_game",
+      "player": "Jared Goff",
+      "stat": "Passer Rating",
+      "line": "112.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2579,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956023",
@@ -47,7 +68,7 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Rush Yards",
-      "line": "92.5",
+      "line": "89.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -58,9 +79,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3013,
+      "rank": 2598,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920972",
@@ -79,9 +100,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3022,
+      "rank": 2601,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956314",
@@ -100,9 +121,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3033,
+      "rank": 2612,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920974",
@@ -121,9 +142,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3042,
+      "rank": 2623,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920973",
@@ -142,9 +163,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3072,
+      "rank": 2653,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17958547",
@@ -163,9 +184,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3082,
+      "rank": 2663,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956946",
@@ -184,9 +205,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3102,
+      "rank": 2682,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956007",
@@ -194,7 +215,7 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Receiving Yards",
-      "line": "30.5",
+      "line": "28.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -205,9 +226,51 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3106,
+      "rank": 2719,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17958522",
+      "playerId": "210887",
+      "status": "pre_game",
+      "player": "Jameson Williams",
+      "stat": "Longest Reception",
+      "line": "26.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2721,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17958281",
+      "playerId": "206307",
+      "status": "pre_game",
+      "player": "Jahmyr Gibbs",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "25.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2723,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17958518",
@@ -226,30 +289,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3138,
+      "rank": 2724,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17958522",
-      "playerId": "210887",
-      "status": "pre_game",
-      "player": "Jameson Williams",
-      "stat": "Longest Reception",
-      "line": "25.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Tennessee Titans",
-      "opponentCode": "TEN",
-      "rank": 3139,
-      "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956310",
@@ -268,51 +310,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3152,
+      "rank": 2742,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17958279",
-      "playerId": "206307",
-      "status": "pre_game",
-      "player": "Jahmyr Gibbs",
-      "stat": "Rush Attempts",
-      "line": "19.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Tennessee Titans",
-      "opponentCode": "TEN",
-      "rank": 3171,
-      "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17962012",
-      "playerId": "206307",
-      "status": "pre_game",
-      "player": "Jahmyr Gibbs",
-      "stat": "Longest Rush",
-      "line": "19.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Tennessee Titans",
-      "opponentCode": "TEN",
-      "rank": 3186,
-      "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17958526",
@@ -331,15 +331,78 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3190,
+      "rank": 2785,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17958513",
+      "projectionId": "17962012",
       "playerId": "206307",
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
+      "stat": "Longest Rush",
+      "line": "18.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2786,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17958279",
+      "playerId": "206307",
+      "status": "pre_game",
+      "player": "Jahmyr Gibbs",
+      "stat": "Rush Attempts",
+      "line": "18",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2789,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18036599",
+      "playerId": "246575",
+      "status": "pre_game",
+      "player": "Isaac TeSlaa",
+      "stat": "Receiving Yards",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2802,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18037658",
+      "playerId": "246575",
+      "status": "pre_game",
+      "player": "Isaac TeSlaa",
       "stat": "Longest Reception",
       "line": "13.5",
       "sport": "NFL",
@@ -352,9 +415,30 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3229,
+      "rank": 2826,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17958513",
+      "playerId": "206307",
+      "status": "pre_game",
+      "player": "Jahmyr Gibbs",
+      "stat": "Longest Reception",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2830,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996265",
@@ -373,9 +457,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3262,
+      "rank": 2865,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17959521",
@@ -394,9 +478,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3266,
+      "rank": 2867,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956315",
@@ -415,9 +499,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3282,
+      "rank": 2881,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996268",
@@ -436,9 +520,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3290,
+      "rank": 2892,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996267",
@@ -457,9 +541,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3303,
+      "rank": 2905,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17958280",
@@ -478,9 +562,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3308,
+      "rank": 2911,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996266",
@@ -499,9 +583,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3323,
+      "rank": 2925,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17950192",
@@ -520,9 +604,30 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3326,
+      "rank": 2929,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17950190",
+      "playerId": "206311",
+      "status": "pre_game",
+      "player": "Sam LaPorta",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2933,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956021",
@@ -541,9 +646,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3330,
+      "rank": 2934,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17959427",
@@ -562,9 +667,30 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3332,
+      "rank": 2935,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18041013",
+      "playerId": "214541",
+      "status": "pre_game",
+      "player": "Jack Fox",
+      "stat": "Punts",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 2975,
+      "gameId": "204068",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920136",
@@ -583,16 +709,16 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3376,
+      "rank": 2984,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17959527",
-      "playerId": "211281",
+      "projectionId": "18040875",
+      "playerId": "206305",
       "status": "pre_game",
-      "player": "Jake Bates",
-      "stat": "FG Made",
+      "player": "Jared Goff",
+      "stat": "Sacks Taken",
       "line": "1.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
@@ -604,9 +730,9 @@
       "teamCode": "DET",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 3383,
+      "rank": 2998,
       "gameId": "204068",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-10T12:08:06.474Z",
-  "scrapedDate": "Thursday, December 10, 2026 at 06:08 AM CST",
+  "scrapedAt": "2026-12-11T12:06:45.020Z",
+  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1046,
-    "sourceCount": 7092,
-    "acceptedCount": 1046,
-    "excludedCount": 6046,
+    "count": 1127,
+    "sourceCount": 7067,
+    "acceptedCount": 1127,
+    "excludedCount": 5940,
     "rejectedCount": 0,
-    "publishedCount": 1046,
-    "providerFetchedAt": "2026-12-10T12:06:15.914Z",
+    "publishedCount": 1127,
+    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "New York Giants",
-  "totalProps": 32,
+  "totalProps": 37,
   "props": [
     {
       "projectionId": "17920164",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "J.J. McCarthy",
       "stat": "Pass Yards",
-      "line": "211.5",
+      "line": "201.5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
       "startTimeCST": "12/13/26 03:25 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5405,
+      "rank": 5127,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18040858",
+      "playerId": "353317",
+      "status": "pre_game",
+      "player": "J.J. McCarthy",
+      "stat": "Passer Rating",
+      "line": "70.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5172,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920984",
@@ -47,7 +68,7 @@
       "status": "pre_game",
       "player": "Malik Nabers",
       "stat": "Receiving Yards",
-      "line": "56.5",
+      "line": "62.5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
       "startTimeCST": "12/13/26 03:25 PM CST",
@@ -58,9 +79,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5468,
+      "rank": 5178,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17965540",
@@ -79,9 +100,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5469,
+      "rank": 5192,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920985",
@@ -100,9 +121,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5470,
+      "rank": 5193,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956691",
@@ -121,9 +142,30 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5506,
+      "rank": 5229,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17956779",
+      "playerId": "336250",
+      "status": "pre_game",
+      "player": "Malachi Fields",
+      "stat": "Receiving Yards",
+      "line": "33.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5230,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17962688",
@@ -142,9 +184,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5507,
+      "rank": 5231,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956776",
@@ -163,30 +205,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5509,
+      "rank": 5233,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17956779",
-      "playerId": "336250",
-      "status": "pre_game",
-      "player": "Malachi Fields",
-      "stat": "Receiving Yards",
-      "line": "32.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 03:25 PM CST",
-      "startTimeCST": "12/13/26 03:25 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Giants",
-      "teamCode": "NYG",
-      "Opponent": "Seattle Seahawks",
-      "opponentCode": "SEA",
-      "rank": 5510,
-      "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956768",
@@ -194,7 +215,7 @@
       "status": "pre_game",
       "player": "Malik Nabers",
       "stat": "Longest Reception",
-      "line": "20.5",
+      "line": "21.5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
       "startTimeCST": "12/13/26 03:25 PM CST",
@@ -205,9 +226,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5558,
+      "rank": 5281,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956677",
@@ -226,30 +247,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5582,
+      "rank": 5309,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17956735",
-      "playerId": "336247",
-      "status": "pre_game",
-      "player": "Darnell Mooney",
-      "stat": "Receiving Yards",
-      "line": "17.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 03:25 PM CST",
-      "startTimeCST": "12/13/26 03:25 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Giants",
-      "teamCode": "NYG",
-      "Opponent": "Seattle Seahawks",
-      "opponentCode": "SEA",
-      "rank": 5589,
-      "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956801",
@@ -257,7 +257,7 @@
       "status": "pre_game",
       "player": "Malachi Fields",
       "stat": "Longest Reception",
-      "line": "17.5",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
       "startTimeCST": "12/13/26 03:25 PM CST",
@@ -268,17 +268,17 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5590,
+      "rank": 5311,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17956806",
-      "playerId": "353317",
+      "projectionId": "17956735",
+      "playerId": "336247",
       "status": "pre_game",
-      "player": "J.J. McCarthy",
-      "stat": "Pass Completions",
-      "line": "17.5",
+      "player": "Darnell Mooney",
+      "stat": "Receiving Yards",
+      "line": "16.5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
       "startTimeCST": "12/13/26 03:25 PM CST",
@@ -289,9 +289,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5591,
+      "rank": 5320,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17920142",
@@ -310,17 +310,17 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5604,
+      "rank": 5330,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
-      "projectionId": "17956737",
-      "playerId": "336247",
+      "projectionId": "17965550",
+      "playerId": "246533",
       "status": "pre_game",
-      "player": "Darnell Mooney",
-      "stat": "Longest Reception",
-      "line": "11.5",
+      "player": "Cam Skattebo",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "14.5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
       "startTimeCST": "12/13/26 03:25 PM CST",
@@ -331,9 +331,30 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5636,
+      "rank": 5345,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17956737",
+      "playerId": "336247",
+      "status": "pre_game",
+      "player": "Darnell Mooney",
+      "stat": "Longest Reception",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5357,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17965556",
@@ -352,9 +373,30 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5638,
+      "rank": 5369,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17956681",
+      "playerId": "353317",
+      "status": "pre_game",
+      "player": "J.J. McCarthy",
+      "stat": "Longest Rush",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5372,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17978409",
@@ -373,51 +415,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5642,
+      "rank": 5374,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17962709",
-      "playerId": "246533",
-      "status": "pre_game",
-      "player": "Cam Skattebo",
-      "stat": "Receiving Yards",
-      "line": "9.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 03:25 PM CST",
-      "startTimeCST": "12/13/26 03:25 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Giants",
-      "teamCode": "NYG",
-      "Opponent": "Seattle Seahawks",
-      "opponentCode": "SEA",
-      "rank": 5653,
-      "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
-    },
-    {
-      "projectionId": "17956681",
-      "playerId": "353317",
-      "status": "pre_game",
-      "player": "J.J. McCarthy",
-      "stat": "Longest Rush",
-      "line": "8.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 03:25 PM CST",
-      "startTimeCST": "12/13/26 03:25 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Giants",
-      "teamCode": "NYG",
-      "Opponent": "Seattle Seahawks",
-      "opponentCode": "SEA",
-      "rank": 5669,
-      "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996294",
@@ -425,6 +425,27 @@
       "status": "pre_game",
       "player": "Malik Nabers",
       "stat": "Rec Targets",
+      "line": "9",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5405,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17962709",
+      "playerId": "246533",
+      "status": "pre_game",
+      "player": "Cam Skattebo",
+      "stat": "Receiving Yards",
       "line": "8.5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
@@ -436,9 +457,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5674,
+      "rank": 5407,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17965472",
@@ -457,9 +478,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5681,
+      "rank": 5417,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996292",
@@ -478,9 +499,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5690,
+      "rank": 5427,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17956696",
@@ -499,9 +520,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5696,
+      "rank": 5432,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17965539",
@@ -520,9 +541,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5705,
+      "rank": 5440,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17972948",
@@ -530,6 +551,27 @@
       "status": "pre_game",
       "player": "Malik Nabers",
       "stat": "Receptions",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5441,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18041022",
+      "playerId": "343573",
+      "status": "pre_game",
+      "player": "Jordan Stout",
+      "stat": "Punts",
       "line": "5",
       "sport": "NFL",
       "startTime": "12/13/26 03:25 PM CST",
@@ -541,9 +583,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5707,
+      "rank": 5445,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17961687",
@@ -562,9 +604,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5709,
+      "rank": 5447,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996293",
@@ -583,9 +625,30 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5719,
+      "rank": 5460,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "18040884",
+      "playerId": "353317",
+      "status": "pre_game",
+      "player": "J.J. McCarthy",
+      "stat": "Sacks Taken",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5478,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17965551",
@@ -604,9 +667,30 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5735,
+      "rank": 5481,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17956701",
+      "playerId": "279456",
+      "status": "pre_game",
+      "player": "Jameis Winston",
+      "stat": "Rush Attempts",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5485,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17962839",
@@ -625,9 +709,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5746,
+      "rank": 5493,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17996291",
@@ -646,9 +730,30 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5758,
+      "rank": 5505,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+    },
+    {
+      "projectionId": "17956700",
+      "playerId": "336247",
+      "status": "pre_game",
+      "player": "Darnell Mooney",
+      "stat": "Receptions",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 03:25 PM CST",
+      "startTimeCST": "12/13/26 03:25 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Seattle Seahawks",
+      "opponentCode": "SEA",
+      "rank": 5512,
+      "gameId": "204072",
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17962687",
@@ -667,9 +772,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5771,
+      "rank": 5518,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     },
     {
       "projectionId": "17985912",
@@ -688,9 +793,9 @@
       "teamCode": "NYG",
       "Opponent": "Seattle Seahawks",
       "opponentCode": "SEA",
-      "rank": 5775,
+      "rank": 5522,
       "gameId": "204072",
-      "providerFetchedAt": "2026-12-10T12:06:15.914Z"
+      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
     }
   ]
 }
