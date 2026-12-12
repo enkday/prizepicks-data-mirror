@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-11T12:06:45.020Z",
-  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-12T12:06:48.019Z",
+  "scrapedDate": "Saturday, December 12, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1127,
-    "sourceCount": 7067,
-    "acceptedCount": 1127,
-    "excludedCount": 5940,
+    "count": 1283,
+    "sourceCount": 8296,
+    "acceptedCount": 1283,
+    "excludedCount": 7013,
     "rejectedCount": 0,
-    "publishedCount": 1127,
-    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
+    "publishedCount": 1283,
+    "providerFetchedAt": "2026-12-12T12:05:39.170Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Philadelphia Eagles",
-  "totalProps": 41,
+  "totalProps": 46,
   "props": [
     {
       "projectionId": "17920152",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Joe Milton III",
       "stat": "Pass Yards",
-      "line": "207.5",
+      "line": "210.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 34,
+      "rank": 33,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18040840",
@@ -60,7 +60,7 @@
       "opponentCode": "IND",
       "rank": 72,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920961",
@@ -79,9 +79,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 86,
+      "rank": 85,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968330",
@@ -89,7 +89,7 @@
       "status": "pre_game",
       "player": "Joe Milton III",
       "stat": "Completion Percentage",
-      "line": "65.5",
+      "line": "65.1",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -100,9 +100,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 92,
+      "rank": 93,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920769",
@@ -110,7 +110,7 @@
       "status": "pre_game",
       "player": "Saquon Barkley",
       "stat": "Rush Yards",
-      "line": "57.5",
+      "line": "56.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -121,9 +121,30 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 106,
+      "rank": 105,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17929325",
+      "playerId": "361519",
+      "status": "pre_game",
+      "player": "Joe Milton III",
+      "stat": "Longest Completion",
+      "line": "37.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 150,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929422",
@@ -142,30 +163,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 146,
+      "rank": 154,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17929325",
-      "playerId": "361519",
-      "status": "pre_game",
-      "player": "Joe Milton III",
-      "stat": "Longest Completion",
-      "line": "34.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Philadelphia Eagles",
-      "teamCode": "PHI",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 147,
-      "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929332",
@@ -184,9 +184,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 160,
+      "rank": 168,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929350",
@@ -194,7 +194,7 @@
       "status": "pre_game",
       "player": "Darius Cooper",
       "stat": "Receiving Yards",
-      "line": "28.5",
+      "line": "27.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -205,9 +205,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 175,
+      "rank": 188,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929343",
@@ -215,7 +215,7 @@
       "status": "pre_game",
       "player": "DeVonta Smith",
       "stat": "Longest Reception",
-      "line": "24.5",
+      "line": "25.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -226,9 +226,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 185,
+      "rank": 193,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929386",
@@ -247,9 +247,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 203,
+      "rank": 212,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968329",
@@ -268,9 +268,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 225,
+      "rank": 233,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929466",
@@ -278,7 +278,7 @@
       "status": "pre_game",
       "player": "Joe Milton III",
       "stat": "Pass Completions",
-      "line": "18.5",
+      "line": "18",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -289,9 +289,30 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 232,
+      "rank": 251,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17929488",
+      "playerId": "320257",
+      "status": "pre_game",
+      "player": "Makai Lemon",
+      "stat": "Longest Reception",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 256,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929330",
@@ -310,30 +331,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 242,
+      "rank": 258,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17929488",
-      "playerId": "320257",
-      "status": "pre_game",
-      "player": "Makai Lemon",
-      "stat": "Longest Reception",
-      "line": "16.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Philadelphia Eagles",
-      "teamCode": "PHI",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 244,
-      "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18027047",
@@ -352,30 +352,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 253,
+      "rank": 265,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17929307",
-      "playerId": "206302",
-      "status": "pre_game",
-      "player": "Saquon Barkley",
-      "stat": "Longest Rush",
-      "line": "14.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Philadelphia Eagles",
-      "teamCode": "PHI",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 258,
-      "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929418",
@@ -394,9 +373,72 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 275,
+      "rank": 288,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17929307",
+      "playerId": "206302",
+      "status": "pre_game",
+      "player": "Saquon Barkley",
+      "stat": "Longest Rush",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 290,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18048187",
+      "playerId": "216902",
+      "status": "pre_game",
+      "player": "Will Shipley",
+      "stat": "Rush Yards",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 297,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18027044",
+      "playerId": "337245",
+      "status": "pre_game",
+      "player": "Eli Stowers",
+      "stat": "Longest Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 310,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929305",
@@ -415,16 +457,16 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 293,
+      "rank": 312,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "18027044",
-      "playerId": "337245",
+      "projectionId": "18063458",
+      "playerId": "210339",
       "status": "pre_game",
-      "player": "Eli Stowers",
-      "stat": "Longest Reception",
+      "player": "DeVonta Smith",
+      "stat": "Yards on First Reception",
       "line": "10.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
@@ -436,9 +478,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 300,
+      "rank": 321,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996300",
@@ -457,9 +499,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 330,
+      "rank": 358,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929470",
@@ -478,9 +520,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 336,
+      "rank": 364,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920784",
@@ -499,30 +541,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 341,
+      "rank": 370,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17968337",
-      "playerId": "361519",
-      "status": "pre_game",
-      "player": "Joe Milton III",
-      "stat": "Completions in First 10 Pass Attempts",
-      "line": "6.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Philadelphia Eagles",
-      "teamCode": "PHI",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 346,
-      "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929404",
@@ -541,9 +562,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 354,
+      "rank": 382,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17929439",
@@ -562,9 +583,30 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 356,
+      "rank": 384,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17968337",
+      "playerId": "361519",
+      "status": "pre_game",
+      "player": "Joe Milton III",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 389,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996301",
@@ -583,9 +625,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 361,
+      "rank": 390,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18007634",
@@ -604,9 +646,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 367,
+      "rank": 395,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036019",
@@ -625,9 +667,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 380,
+      "rank": 408,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036021",
@@ -646,9 +688,51 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 381,
+      "rank": 409,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18049487",
+      "playerId": "216902",
+      "status": "pre_game",
+      "player": "Will Shipley",
+      "stat": "Receiving Yards",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 410,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18049493",
+      "playerId": "216902",
+      "status": "pre_game",
+      "player": "Will Shipley",
+      "stat": "Longest Reception",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 412,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968326",
@@ -667,9 +751,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 383,
+      "rank": 425,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036631",
@@ -688,9 +772,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 387,
+      "rank": 429,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18041003",
@@ -709,9 +793,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 389,
+      "rank": 431,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968345",
@@ -730,9 +814,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 399,
+      "rank": 440,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036630",
@@ -751,30 +835,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 411,
+      "rank": 459,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17929457",
-      "playerId": "273684",
-      "status": "pre_game",
-      "player": "Darius Cooper",
-      "stat": "Receptions",
-      "line": "2.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Philadelphia Eagles",
-      "teamCode": "PHI",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 414,
-      "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18040865",
@@ -793,9 +856,30 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 432,
+      "rank": 481,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17943372",
+      "playerId": "210364",
+      "status": "pre_game",
+      "player": "Jake Elliott",
+      "stat": "FG Made",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 493,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996302",
@@ -814,9 +898,30 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 447,
+      "rank": 496,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18027040",
+      "playerId": "337245",
+      "status": "pre_game",
+      "player": "Eli Stowers",
+      "stat": "Receptions",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Philadelphia Eagles",
+      "teamCode": "PHI",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 499,
+      "gameId": "204063",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18041029",
@@ -835,9 +940,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 456,
+      "rank": 505,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17908239",
@@ -856,16 +961,16 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 460,
+      "rank": 525,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17945602",
-      "playerId": "361519",
+      "projectionId": "17929291",
+      "playerId": "206302",
       "status": "pre_game",
-      "player": "Joe Milton III",
-      "stat": "INT",
+      "player": "Saquon Barkley",
+      "stat": "Rush TDs",
       "line": "0.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
@@ -877,9 +982,9 @@
       "teamCode": "PHI",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 484,
+      "rank": 545,
       "gameId": "204063",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     }
   ]
 }

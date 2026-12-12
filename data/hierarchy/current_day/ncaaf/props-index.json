@@ -1,34 +1,91 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "6c3052ff5a69619abf09b077350c4e0f896526825d87fabfc293ec902e991908",
-  "sourceScrapedAt": "2026-12-11T12:06:45.020Z",
-  "sourceScrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
-  "observedDate": "2026-12-11",
+  "sourcePayloadHash": "e7e9a2d67540277b3f3e385609a63629c726eb95962f22a2cfea529924353bc4",
+  "sourceScrapedAt": "2026-12-12T12:06:48.019Z",
+  "sourceScrapedDate": "Saturday, December 12, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-12",
   "completeness": "reported",
   "sport": "NCAAF",
   "sportSlug": "ncaaf",
   "dayBranch": "current_day",
-  "gameCount": 1,
-  "propCount": 9,
+  "gameCount": 5,
+  "propCount": 71,
   "games": [
     {
-      "gameId": "209273",
-      "slate": "Late",
-      "startTime": "12/11/26 08:00 PM CST",
-      "startTimeIso": "2026-12-11T20:00:00-06:00",
+      "gameId": "207851",
+      "slate": "Early",
+      "startTime": "12/12/26 11:00 AM CST",
+      "startTimeIso": "2026-12-12T11:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Mercer Bears",
-        "Montana State Bobcats"
+        "Prairie View A&M Panthers",
+        "South Carolina State Bulldogs"
       ],
-      "propCount": 9,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/209273.json"
+      "propCount": 18,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207851.json"
+    },
+    {
+      "gameId": "209274",
+      "slate": "Early",
+      "startTime": "12/12/26 11:00 AM CST",
+      "startTimeIso": "2026-12-12T11:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "South Dakota State Jackrabbits",
+        "Youngstown State Penguins"
+      ],
+      "propCount": 17,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/209274.json"
+    },
+    {
+      "gameId": "203748",
+      "slate": "Early",
+      "startTime": "12/12/26 02:00 PM CST",
+      "startTimeIso": "2026-12-12T14:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Austin Peay Governors",
+        "Stephen F. Austin Lumberjacks"
+      ],
+      "propCount": 5,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/203748.json"
+    },
+    {
+      "gameId": "203749",
+      "slate": "Early",
+      "startTime": "12/12/26 02:00 PM CST",
+      "startTimeIso": "2026-12-12T14:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Army Black Knights",
+        "Navy Midshipmen"
+      ],
+      "propCount": 21,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/203749.json"
+    },
+    {
+      "gameId": "209429",
+      "slate": "Late",
+      "startTime": "12/12/26 06:45 PM CST",
+      "startTimeIso": "2026-12-12T18:45:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "South Dakota Coyotes",
+        "Tarleton State Texans"
+      ],
+      "propCount": 10,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/209429.json"
     }
   ],
   "slates": [
     {
+      "slate": "early",
+      "propCount": 61,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-slate/early.json"
+    },
+    {
       "slate": "late",
-      "propCount": 9,
+      "propCount": 10,
       "path": "/data/hierarchy/current_day/ncaaf/props-by-slate/late.json"
     }
   ]

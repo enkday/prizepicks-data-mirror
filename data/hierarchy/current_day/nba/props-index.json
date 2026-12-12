@@ -1,34 +1,125 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "6c3052ff5a69619abf09b077350c4e0f896526825d87fabfc293ec902e991908",
-  "sourceScrapedAt": "2026-12-11T12:06:45.020Z",
-  "sourceScrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
-  "observedDate": "2026-12-11",
+  "sourcePayloadHash": "e7e9a2d67540277b3f3e385609a63629c726eb95962f22a2cfea529924353bc4",
+  "sourceScrapedAt": "2026-12-12T12:06:48.019Z",
+  "sourceScrapedDate": "Saturday, December 12, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-12",
   "completeness": "reported",
   "sport": "NBA",
   "sportSlug": "nba",
   "dayBranch": "current_day",
-  "gameCount": 1,
-  "propCount": 83,
+  "gameCount": 8,
+  "propCount": 574,
   "games": [
     {
-      "gameId": "209946",
+      "gameId": "203750",
       "slate": "Late",
-      "startTime": "12/11/26 07:00 PM CST",
-      "startTimeIso": "2026-12-11T19:00:00-06:00",
+      "startTime": "12/12/26 04:00 PM CST",
+      "startTimeIso": "2026-12-12T16:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Boston Celtics",
-        "San Antonio Spurs"
+        "Memphis Grizzlies",
+        "Milwaukee Bucks"
       ],
-      "propCount": 83,
-      "path": "/data/hierarchy/current_day/nba/props-by-game/209946.json"
+      "propCount": 78,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/203750.json"
+    },
+    {
+      "gameId": "203751",
+      "slate": "Late",
+      "startTime": "12/12/26 06:00 PM CST",
+      "startTimeIso": "2026-12-12T18:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Charlotte Hornets",
+        "Washington Wizards"
+      ],
+      "propCount": 93,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/203751.json"
+    },
+    {
+      "gameId": "204091",
+      "slate": "Late",
+      "startTime": "12/12/26 06:30 PM CST",
+      "startTimeIso": "2026-12-12T18:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Orlando Magic",
+        "Philadelphia 76ers"
+      ],
+      "propCount": 47,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/204091.json"
+    },
+    {
+      "gameId": "204092",
+      "slate": "Late",
+      "startTime": "12/12/26 07:00 PM CST",
+      "startTimeIso": "2026-12-12T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Cleveland Cavaliers",
+        "Golden State Warriors"
+      ],
+      "propCount": 77,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/204092.json"
+    },
+    {
+      "gameId": "204093",
+      "slate": "Late",
+      "startTime": "12/12/26 07:30 PM CST",
+      "startTimeIso": "2026-12-12T19:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Miami Heat",
+        "New York Knicks"
+      ],
+      "propCount": 82,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/204093.json"
+    },
+    {
+      "gameId": "204094",
+      "slate": "Late",
+      "startTime": "12/12/26 08:00 PM CST",
+      "startTimeIso": "2026-12-12T20:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Minnesota Timberwolves",
+        "Phoenix Suns"
+      ],
+      "propCount": 71,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/204094.json"
+    },
+    {
+      "gameId": "204095",
+      "slate": "Late",
+      "startTime": "12/12/26 08:30 PM CST",
+      "startTimeIso": "2026-12-12T20:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Denver Nuggets",
+        "Utah Jazz"
+      ],
+      "propCount": 64,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/204095.json"
+    },
+    {
+      "gameId": "204096",
+      "slate": "Late",
+      "startTime": "12/12/26 09:00 PM CST",
+      "startTimeIso": "2026-12-12T21:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Atlanta Hawks",
+        "Portland Trail Blazers"
+      ],
+      "propCount": 62,
+      "path": "/data/hierarchy/current_day/nba/props-by-game/204096.json"
     }
   ],
   "slates": [
     {
       "slate": "late",
-      "propCount": 83,
+      "propCount": 574,
       "path": "/data/hierarchy/current_day/nba/props-by-slate/late.json"
     }
   ]

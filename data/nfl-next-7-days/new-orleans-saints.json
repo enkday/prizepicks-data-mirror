@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-11T12:06:45.020Z",
-  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-12T12:06:48.019Z",
+  "scrapedDate": "Saturday, December 12, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1127,
-    "sourceCount": 7067,
-    "acceptedCount": 1127,
-    "excludedCount": 5940,
+    "count": 1283,
+    "sourceCount": 8296,
+    "acceptedCount": 1283,
+    "excludedCount": 7013,
     "rejectedCount": 0,
-    "publishedCount": 1127,
-    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
+    "publishedCount": 1283,
+    "providerFetchedAt": "2026-12-12T12:05:39.170Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "New Orleans Saints",
-  "totalProps": 50,
+  "totalProps": 51,
   "props": [
     {
       "projectionId": "17934257",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Spencer Rattler",
       "stat": "Pass Yards",
-      "line": "190.5",
+      "line": "188.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 513,
+      "rank": 606,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18040841",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Spencer Rattler",
       "stat": "Passer Rating",
-      "line": "82.5",
+      "line": "81.7",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 547,
+      "rank": 638,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17920962",
+      "playerId": "211238",
+      "status": "pre_game",
+      "player": "Chris Olave",
+      "stat": "Receiving Yards",
+      "line": "62.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 661,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17965825",
@@ -79,30 +100,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 583,
+      "rank": 674,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17920962",
-      "playerId": "211238",
-      "status": "pre_game",
-      "player": "Chris Olave",
-      "stat": "Receiving Yards",
-      "line": "57.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 585,
-      "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934327",
@@ -121,9 +121,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 600,
+      "rank": 693,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934355",
@@ -142,9 +142,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 624,
+      "rank": 714,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920964",
@@ -152,7 +152,7 @@
       "status": "pre_game",
       "player": "Jordyn Tyson",
       "stat": "Receiving Yards",
-      "line": "32.5",
+      "line": "33.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -163,9 +163,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 633,
+      "rank": 721,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934295",
@@ -173,7 +173,7 @@
       "status": "pre_game",
       "player": "Spencer Rattler",
       "stat": "Longest Completion",
-      "line": "32.5",
+      "line": "33.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -184,9 +184,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 634,
+      "rank": 722,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934195",
@@ -205,9 +205,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 635,
+      "rank": 727,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920963",
@@ -226,9 +226,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 639,
+      "rank": 731,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934285",
@@ -236,7 +236,7 @@
       "status": "pre_game",
       "player": "Chris Olave",
       "stat": "Longest Reception",
-      "line": "20.5",
+      "line": "21.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -247,9 +247,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 699,
+      "rank": 788,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17965783",
@@ -268,9 +268,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 727,
+      "rank": 822,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934110",
@@ -289,17 +289,17 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 744,
+      "rank": 839,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17934284",
-      "playerId": "215834",
+      "projectionId": "17965773",
+      "playerId": "278051",
       "status": "pre_game",
-      "player": "Spencer Rattler",
-      "stat": "Rush Yards",
-      "line": "18.5",
+      "player": "Audric Estime",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -310,9 +310,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 745,
+      "rank": 846,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934340",
@@ -331,9 +331,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 757,
+      "rank": 853,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934347",
@@ -352,17 +352,17 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 758,
+      "rank": 854,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17934188",
-      "playerId": "320305",
+      "projectionId": "17934284",
+      "playerId": "215834",
       "status": "pre_game",
-      "player": "Travis Etienne Jr.",
-      "stat": "Rush Attempts",
-      "line": "13",
+      "player": "Spencer Rattler",
+      "stat": "Rush Yards",
+      "line": "15.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -373,9 +373,30 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 794,
+      "rank": 855,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17934262",
+      "playerId": "153107",
+      "status": "pre_game",
+      "player": "Juwan Johnson",
+      "stat": "Receiving Yards",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 860,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934179",
@@ -394,15 +415,36 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 796,
+      "rank": 893,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17934262",
-      "playerId": "153107",
+      "projectionId": "17934188",
+      "playerId": "320305",
       "status": "pre_game",
-      "player": "Juwan Johnson",
+      "player": "Travis Etienne Jr.",
+      "stat": "Rush Attempts",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 894,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17934241",
+      "playerId": "338784",
+      "status": "pre_game",
+      "player": "Noah Fant",
       "stat": "Receiving Yards",
       "line": "12.5",
       "sport": "NFL",
@@ -415,9 +457,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 797,
+      "rank": 895,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934124",
@@ -436,37 +478,16 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 803,
+      "rank": 902,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17934241",
-      "playerId": "338784",
+      "projectionId": "18063461",
+      "playerId": "211238",
       "status": "pre_game",
-      "player": "Noah Fant",
-      "stat": "Receiving Yards",
-      "line": "11.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 804,
-      "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17934119",
-      "playerId": "215834",
-      "status": "pre_game",
-      "player": "Spencer Rattler",
-      "stat": "Longest Rush",
+      "player": "Chris Olave",
+      "stat": "Yards on First Reception",
       "line": "10.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
@@ -478,9 +499,30 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 810,
+      "rank": 915,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17934119",
+      "playerId": "215834",
+      "status": "pre_game",
+      "player": "Spencer Rattler",
+      "stat": "Longest Rush",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 919,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934271",
@@ -499,9 +541,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 821,
+      "rank": 921,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934341",
@@ -520,9 +562,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 822,
+      "rank": 922,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934350",
@@ -541,9 +583,51 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 823,
+      "rank": 923,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18063462",
+      "playerId": "320253",
+      "status": "pre_game",
+      "player": "Jordyn Tyson",
+      "stat": "Yards on First Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 957,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17996285",
+      "playerId": "211238",
+      "status": "pre_game",
+      "player": "Chris Olave",
+      "stat": "Rec Targets",
+      "line": "8",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 966,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934299",
@@ -562,30 +646,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 858,
+      "rank": 969,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17996285",
-      "playerId": "211238",
-      "status": "pre_game",
-      "player": "Chris Olave",
-      "stat": "Rec Targets",
-      "line": "7.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 862,
-      "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934085",
@@ -604,30 +667,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 869,
+      "rank": 981,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17934242",
-      "playerId": "210976",
-      "status": "pre_game",
-      "player": "Alvin Kamara",
-      "stat": "Longest Reception",
-      "line": "6.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 870,
-      "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17965844",
@@ -646,9 +688,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 880,
+      "rank": 991,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934230",
@@ -667,9 +709,30 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 889,
+      "rank": 1000,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17934242",
+      "playerId": "210976",
+      "status": "pre_game",
+      "player": "Alvin Kamara",
+      "stat": "Longest Reception",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1001,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996287",
@@ -688,9 +751,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 895,
+      "rank": 1007,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17965786",
@@ -709,9 +772,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 899,
+      "rank": 1012,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996286",
@@ -730,9 +793,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 920,
+      "rank": 1046,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18041004",
@@ -751,9 +814,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 922,
+      "rank": 1048,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17965787",
@@ -772,9 +835,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 923,
+      "rank": 1049,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934103",
@@ -793,9 +856,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 928,
+      "rank": 1054,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934127",
@@ -814,9 +877,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 931,
+      "rank": 1057,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17978093",
@@ -835,51 +898,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 940,
+      "rank": 1067,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17934175",
-      "playerId": "278051",
-      "status": "pre_game",
-      "player": "Audric Estime",
-      "stat": "Receiving Yards",
-      "line": "2.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 957,
-      "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17934186",
-      "playerId": "278051",
-      "status": "pre_game",
-      "player": "Audric Estime",
-      "stat": "Longest Reception",
-      "line": "2.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 958,
-      "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996288",
@@ -898,9 +919,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 972,
+      "rank": 1101,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18040866",
@@ -919,9 +940,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 977,
+      "rank": 1105,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996289",
@@ -940,30 +961,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 980,
+      "rank": 1110,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17996290",
-      "playerId": "320305",
-      "status": "pre_game",
-      "player": "Travis Etienne Jr.",
-      "stat": "Rec Targets",
-      "line": "2",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 981,
-      "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934115",
@@ -982,9 +982,30 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 992,
+      "rank": 1122,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17934175",
+      "playerId": "278051",
+      "status": "pre_game",
+      "player": "Audric Estime",
+      "stat": "Receiving Yards",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1125,
+      "gameId": "204064",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934203",
@@ -1003,9 +1024,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 997,
+      "rank": 1127,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934297",
@@ -1024,9 +1045,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 999,
+      "rank": 1129,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18041030",
@@ -1045,9 +1066,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1014,
+      "rank": 1144,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17934231",
@@ -1066,9 +1087,9 @@
       "teamCode": "NO",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1046,
+      "rank": 1191,
       "gameId": "204064",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     }
   ]
 }

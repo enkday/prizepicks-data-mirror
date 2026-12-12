@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-11T12:06:45.020Z",
-  "scrapedDate": "Friday, December 11, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-12T12:06:48.019Z",
+  "scrapedDate": "Saturday, December 12, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1127,
-    "sourceCount": 7067,
-    "acceptedCount": 1127,
-    "excludedCount": 5940,
+    "count": 1283,
+    "sourceCount": 8296,
+    "acceptedCount": 1283,
+    "excludedCount": 7013,
     "rejectedCount": 0,
-    "publishedCount": 1127,
-    "providerFetchedAt": "2026-12-11T12:05:36.105Z",
+    "publishedCount": 1283,
+    "providerFetchedAt": "2026-12-12T12:05:39.170Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Chicago Bears",
-  "totalProps": 48,
+  "totalProps": 55,
   "props": [
     {
       "projectionId": "17920147",
@@ -37,9 +37,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2136,
+      "rank": 2474,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18040847",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Caleb Williams",
       "stat": "Passer Rating",
-      "line": "97.5",
+      "line": "98.1",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -58,9 +58,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2161,
+      "rank": 2505,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968126",
@@ -68,7 +68,7 @@
       "status": "pre_game",
       "player": "Caleb Williams",
       "stat": "Completion Percentage",
-      "line": "63.9",
+      "line": "66.1",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -79,9 +79,30 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2183,
+      "rank": 2528,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17920764",
+      "playerId": "246525",
+      "status": "pre_game",
+      "player": "Kyle Monangai",
+      "stat": "Rush Yards",
+      "line": "60.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2531,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920953",
@@ -100,9 +121,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2193,
+      "rank": 2542,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920763",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "D'Andre Swift",
       "stat": "Rush Yards",
-      "line": "55.5",
+      "line": "51.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2194,
+      "rank": 2544,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17920954",
@@ -142,30 +163,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2195,
+      "rank": 2545,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17920764",
-      "playerId": "246525",
-      "status": "pre_game",
-      "player": "Kyle Monangai",
-      "stat": "Rush Yards",
-      "line": "50.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 2196,
-      "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962431",
@@ -184,9 +184,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2228,
+      "rank": 2583,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962483",
@@ -194,7 +194,7 @@
       "status": "pre_game",
       "player": "Caleb Williams",
       "stat": "Pass Attempts",
-      "line": "30.5",
+      "line": "29.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -205,9 +205,30 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2233,
+      "rank": 2593,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17962530",
+      "playerId": "246526",
+      "status": "pre_game",
+      "player": "Luther Burden III",
+      "stat": "Longest Reception",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2639,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962572",
@@ -226,9 +247,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2271,
+      "rank": 2641,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968125",
@@ -247,51 +268,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2272,
+      "rank": 2642,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17962530",
-      "playerId": "246526",
-      "status": "pre_game",
-      "player": "Luther Burden III",
-      "stat": "Longest Reception",
-      "line": "21.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 2275,
-      "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "18004953",
-      "playerId": "336734",
-      "status": "pre_game",
-      "player": "Kalif Raymond",
-      "stat": "Receiving Yards",
-      "line": "21.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 2279,
-      "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968129",
@@ -310,9 +289,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2282,
+      "rank": 2647,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968119",
@@ -331,9 +310,30 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2301,
+      "rank": 2667,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18004953",
+      "playerId": "336734",
+      "status": "pre_game",
+      "player": "Kalif Raymond",
+      "stat": "Receiving Yards",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2668,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18004947",
@@ -352,9 +352,30 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2315,
+      "rank": 2689,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17962416",
+      "playerId": "246525",
+      "status": "pre_game",
+      "player": "Kyle Monangai",
+      "stat": "Longest Rush",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2704,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962396",
@@ -373,30 +394,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2342,
+      "rank": 2727,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17962416",
-      "playerId": "246525",
-      "status": "pre_game",
-      "player": "Kyle Monangai",
-      "stat": "Longest Rush",
-      "line": "13.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 2343,
-      "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962489",
@@ -415,9 +415,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2344,
+      "rank": 2728,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962547",
@@ -436,15 +436,36 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2345,
+      "rank": 2730,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "18005250",
-      "playerId": "336734",
+      "projectionId": "17968104",
+      "playerId": "246525",
       "status": "pre_game",
-      "player": "Kalif Raymond",
+      "player": "Kyle Monangai",
+      "stat": "Rush Attempts",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2731,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18006025",
+      "playerId": "336724",
+      "status": "pre_game",
+      "player": "Zavion Thomas",
       "stat": "Longest Reception",
       "line": "13.5",
       "sport": "NFL",
@@ -457,17 +478,17 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2346,
+      "rank": 2733,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17920128",
-      "playerId": "210552",
+      "projectionId": "17962581",
+      "playerId": "210665",
       "status": "pre_game",
-      "player": "Caleb Williams",
-      "stat": "Rush Yards",
-      "line": "12.5",
+      "player": "D'Andre Swift",
+      "stat": "Rush Attempts",
+      "line": "13",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -478,15 +499,15 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2348,
+      "rank": 2736,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "18006025",
-      "playerId": "336724",
+      "projectionId": "18005250",
+      "playerId": "336734",
       "status": "pre_game",
-      "player": "Zavion Thomas",
+      "player": "Kalif Raymond",
       "stat": "Longest Reception",
       "line": "12.5",
       "sport": "NFL",
@@ -499,17 +520,17 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2353,
+      "rank": 2740,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17968104",
-      "playerId": "246525",
+      "projectionId": "17920128",
+      "playerId": "210552",
       "status": "pre_game",
-      "player": "Kyle Monangai",
-      "stat": "Rush Attempts",
-      "line": "11",
+      "player": "Caleb Williams",
+      "stat": "Rush Yards",
+      "line": "11.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
       "startTimeCST": "12/13/26 12:00 PM CST",
@@ -520,9 +541,30 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2360,
+      "rank": 2743,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18063472",
+      "playerId": "211241",
+      "status": "pre_game",
+      "player": "Rome Odunze",
+      "stat": "Yards on First Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2747,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18004946",
@@ -541,9 +583,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2363,
+      "rank": 2750,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962514",
@@ -562,16 +604,16 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2369,
+      "rank": 2757,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
-      "projectionId": "17962526",
-      "playerId": "210665",
+      "projectionId": "18063471",
+      "playerId": "246526",
       "status": "pre_game",
-      "player": "D'Andre Swift",
-      "stat": "Longest Reception",
+      "player": "Luther Burden III",
+      "stat": "Yards on First Reception",
       "line": "9.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
@@ -583,30 +625,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2370,
+      "rank": 2783,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "18006173",
-      "playerId": "357854",
-      "status": "pre_game",
-      "player": "Stephen Carlson",
-      "stat": "Longest Reception",
-      "line": "9.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 2382,
-      "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962398",
@@ -625,9 +646,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2389,
+      "rank": 2790,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18000497",
@@ -646,9 +667,51 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2390,
+      "rank": 2791,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18036952",
+      "playerId": "357854",
+      "status": "pre_game",
+      "player": "Stephen Carlson",
+      "stat": "Longest Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2792,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18051697",
+      "playerId": "210665",
+      "status": "pre_game",
+      "player": "D'Andre Swift",
+      "stat": "Longest Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2797,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968121",
@@ -667,9 +730,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2400,
+      "rank": 2810,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996250",
@@ -688,9 +751,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2401,
+      "rank": 2811,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996251",
@@ -709,30 +772,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2402,
+      "rank": 2812,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
-    },
-    {
-      "projectionId": "17962454",
-      "playerId": "246525",
-      "status": "pre_game",
-      "player": "Kyle Monangai",
-      "stat": "Longest Reception",
-      "line": "5.5",
-      "sport": "NFL",
-      "startTime": "12/13/26 12:00 PM CST",
-      "startTimeCST": "12/13/26 12:00 PM CST",
-      "startDateCST": "2026-12-13",
-      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 2405,
-      "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962496",
@@ -751,9 +793,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2407,
+      "rank": 2821,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968128",
@@ -761,6 +803,27 @@
       "status": "pre_game",
       "player": "Kyle Monangai",
       "stat": "Rush Yards Per Carry",
+      "line": "4.6",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2832,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17962454",
+      "playerId": "246525",
+      "status": "pre_game",
+      "player": "Kyle Monangai",
+      "stat": "Longest Reception",
       "line": "4.5",
       "sport": "NFL",
       "startTime": "12/13/26 12:00 PM CST",
@@ -772,9 +835,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2419,
+      "rank": 2833,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18006355",
@@ -793,9 +856,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2427,
+      "rank": 2845,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17968130",
@@ -814,9 +877,30 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2431,
+      "rank": 2865,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17986371",
+      "playerId": "211241",
+      "status": "pre_game",
+      "player": "Rome Odunze",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2877,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17994866",
@@ -835,9 +919,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2444,
+      "rank": 2878,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036624",
@@ -856,9 +940,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2450,
+      "rank": 2884,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17996249",
@@ -877,9 +961,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2453,
+      "rank": 2895,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036623",
@@ -898,9 +982,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2468,
+      "rank": 2909,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036625",
@@ -919,9 +1003,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2469,
+      "rank": 2910,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18036626",
@@ -940,9 +1024,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2470,
+      "rank": 2911,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "17962582",
@@ -961,9 +1045,30 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2485,
+      "rank": 2930,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "18004948",
+      "playerId": "336724",
+      "status": "pre_game",
+      "player": "Zavion Thomas",
+      "stat": "Receptions",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2932,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18006171",
@@ -982,9 +1087,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2490,
+      "rank": 2936,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18040873",
@@ -1003,9 +1108,9 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2495,
+      "rank": 2939,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     },
     {
       "projectionId": "18041035",
@@ -1024,9 +1129,51 @@
       "teamCode": "CHI",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 2496,
+      "rank": 2940,
       "gameId": "204067",
-      "providerFetchedAt": "2026-12-11T12:05:36.105Z"
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17907053",
+      "playerId": "246525",
+      "status": "pre_game",
+      "player": "Kyle Monangai",
+      "stat": "Anytime TDs",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2966,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
+    },
+    {
+      "projectionId": "17985910",
+      "playerId": "210665",
+      "status": "pre_game",
+      "player": "D'Andre Swift",
+      "stat": "Rush TDs",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/13/26 12:00 PM CST",
+      "startTimeCST": "12/13/26 12:00 PM CST",
+      "startDateCST": "2026-12-13",
+      "startTimeIso": "2026-12-13T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 2976,
+      "gameId": "204067",
+      "providerFetchedAt": "2026-12-12T12:05:39.170Z"
     }
   ]
 }
