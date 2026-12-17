@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-16T12:05:47.022Z",
-  "scrapedDate": "Wednesday, December 16, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-17T12:06:13.014Z",
+  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 736,
-    "sourceCount": 5916,
-    "acceptedCount": 736,
-    "excludedCount": 5180,
+    "count": 1018,
+    "sourceCount": 7179,
+    "acceptedCount": 1018,
+    "excludedCount": 6161,
     "rejectedCount": 0,
-    "publishedCount": 736,
-    "providerFetchedAt": "2026-12-16T12:04:32.363Z",
+    "publishedCount": 1018,
+    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Miami Dolphins",
-  "totalProps": 9,
+  "totalProps": 13,
   "props": [
     {
       "projectionId": "18152846",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Malik Willis",
       "stat": "Pass Yards",
-      "line": "175.5",
+      "line": "173.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3421,
+      "rank": 4228,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18145986",
@@ -58,16 +58,16 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3479,
+      "rank": 4282,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
-      "projectionId": "18152797",
+      "projectionId": "18152821",
       "playerId": "320301",
       "status": "pre_game",
       "player": "Malik Willis",
-      "stat": "Pass Attempts",
+      "stat": "Longest Completion",
       "line": "30.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -79,9 +79,9 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3504,
+      "rank": 4316,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18152918",
@@ -100,9 +100,9 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3513,
+      "rank": 4326,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18152964",
@@ -121,9 +121,30 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3516,
+      "rank": 4329,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18152797",
+      "playerId": "320301",
+      "status": "pre_game",
+      "player": "Malik Willis",
+      "stat": "Pass Attempts",
+      "line": "28.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Green Bay Packers",
+      "opponentCode": "GB",
+      "rank": 4341,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18152981",
@@ -142,9 +163,9 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3525,
+      "rank": 4344,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18152795",
@@ -163,9 +184,72 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3558,
+      "rank": 4398,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18152913",
+      "playerId": "338957",
+      "status": "pre_game",
+      "player": "Chris Bell",
+      "stat": "Longest Reception",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Green Bay Packers",
+      "opponentCode": "GB",
+      "rank": 4400,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18152818",
+      "playerId": "320301",
+      "status": "pre_game",
+      "player": "Malik Willis",
+      "stat": "Longest Rush",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Green Bay Packers",
+      "opponentCode": "GB",
+      "rank": 4413,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18164522",
+      "playerId": "365932",
+      "status": "pre_game",
+      "player": "Daniel Carlson",
+      "stat": "Kicking Points",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Green Bay Packers",
+      "opponentCode": "GB",
+      "rank": 4459,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18153264",
@@ -184,9 +268,9 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3616,
+      "rank": 4491,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18197045",
@@ -205,9 +289,9 @@
       "teamCode": "MIA",
       "Opponent": "Green Bay Packers",
       "opponentCode": "GB",
-      "rank": 3635,
+      "rank": 4511,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-16T12:05:47.022Z",
-  "scrapedDate": "Wednesday, December 16, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-17T12:06:13.014Z",
+  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 736,
-    "sourceCount": 5916,
-    "acceptedCount": 736,
-    "excludedCount": 5180,
+    "count": 1018,
+    "sourceCount": 7179,
+    "acceptedCount": 1018,
+    "excludedCount": 6161,
     "rejectedCount": 0,
-    "publishedCount": 736,
-    "providerFetchedAt": "2026-12-16T12:04:32.363Z",
+    "publishedCount": 1018,
+    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Los Angeles Chargers",
-  "totalProps": 40,
+  "totalProps": 44,
   "props": [
     {
       "projectionId": "18119757",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Justin Herbert",
       "stat": "Pass Yards",
-      "line": "217.5",
+      "line": "225.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 35,
+      "rank": 34,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195758",
@@ -58,9 +58,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 78,
+      "rank": 77,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18121579",
@@ -68,7 +68,7 @@
       "status": "pre_game",
       "player": "Ladd McConkey",
       "stat": "Receiving Yards",
-      "line": "62.5",
+      "line": "67.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -79,9 +79,30 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 92,
+      "rank": 89,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18205636",
+      "playerId": "211058",
+      "status": "pre_game",
+      "player": "Justin Herbert",
+      "stat": "Completion Percentage",
+      "line": "60",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 95,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18120583",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Omarion Hampton",
       "stat": "Rush Yards",
-      "line": "58.5",
+      "line": "57.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -100,30 +121,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 108,
+      "rank": 107,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18144410",
-      "playerId": "211058",
-      "status": "pre_game",
-      "player": "Justin Herbert",
-      "stat": "Longest Completion",
-      "line": "33.5",
-      "sport": "NFL",
-      "startTime": "12/17/26 07:15 PM CST",
-      "startTimeCST": "12/17/26 07:15 PM CST",
-      "startDateCST": "2026-12-17",
-      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Chargers",
-      "teamCode": "LAC",
-      "Opponent": "San Francisco 49ers",
-      "opponentCode": "SF",
-      "rank": 160,
-      "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18188747",
@@ -131,7 +131,7 @@
       "status": "pre_game",
       "player": "Quentin Johnston",
       "stat": "Receiving Yards",
-      "line": "31.5",
+      "line": "42.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -142,9 +142,30 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 164,
+      "rank": 139,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18144410",
+      "playerId": "211058",
+      "status": "pre_game",
+      "player": "Justin Herbert",
+      "stat": "Longest Completion",
+      "line": "34.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 167,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18144390",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Justin Herbert",
       "stat": "Pass Attempts",
-      "line": "30.5",
+      "line": "32",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -163,9 +184,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 168,
+      "rank": 174,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18188748",
@@ -184,9 +205,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 169,
+      "rank": 178,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18120421",
@@ -205,9 +226,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 201,
+      "rank": 213,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18122117",
@@ -226,9 +247,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 224,
+      "rank": 232,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18121559",
@@ -247,51 +268,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 228,
+      "rank": 236,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18122114",
-      "playerId": "244038",
-      "status": "pre_game",
-      "player": "Omarion Hampton",
-      "stat": "Rush Yards in First 5 Attempts",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "12/17/26 07:15 PM CST",
-      "startTimeCST": "12/17/26 07:15 PM CST",
-      "startDateCST": "2026-12-17",
-      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Chargers",
-      "teamCode": "LAC",
-      "Opponent": "San Francisco 49ers",
-      "opponentCode": "SF",
-      "rank": 270,
-      "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18144441",
-      "playerId": "211058",
-      "status": "pre_game",
-      "player": "Justin Herbert",
-      "stat": "Pass Completions",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "12/17/26 07:15 PM CST",
-      "startTimeCST": "12/17/26 07:15 PM CST",
-      "startDateCST": "2026-12-17",
-      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Chargers",
-      "teamCode": "LAC",
-      "Opponent": "San Francisco 49ers",
-      "opponentCode": "SF",
-      "rank": 271,
-      "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18193733",
@@ -299,7 +278,7 @@
       "status": "pre_game",
       "player": "Quentin Johnston",
       "stat": "Longest Reception",
-      "line": "18.5",
+      "line": "21.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -310,9 +289,51 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 272,
+      "rank": 240,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18144441",
+      "playerId": "211058",
+      "status": "pre_game",
+      "player": "Justin Herbert",
+      "stat": "Pass Completions",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 266,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18122114",
+      "playerId": "244038",
+      "status": "pre_game",
+      "player": "Omarion Hampton",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 289,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18166094",
@@ -331,30 +352,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 284,
+      "rank": 297,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18193734",
-      "playerId": "244040",
-      "status": "pre_game",
-      "player": "Tre' Harris",
-      "stat": "Longest Reception",
-      "line": "15.5",
-      "sport": "NFL",
-      "startTime": "12/17/26 07:15 PM CST",
-      "startTimeCST": "12/17/26 07:15 PM CST",
-      "startDateCST": "2026-12-17",
-      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Chargers",
-      "teamCode": "LAC",
-      "Opponent": "San Francisco 49ers",
-      "opponentCode": "SF",
-      "rank": 288,
-      "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18122104",
@@ -362,7 +362,7 @@
       "status": "pre_game",
       "player": "David Njoku",
       "stat": "Longest Reception",
-      "line": "13.5",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -373,9 +373,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 316,
+      "rank": 338,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18144433",
@@ -394,30 +394,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 321,
+      "rank": 340,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18144435",
-      "playerId": "211058",
-      "status": "pre_game",
-      "player": "Justin Herbert",
-      "stat": "Longest Rush",
-      "line": "12.5",
-      "sport": "NFL",
-      "startTime": "12/17/26 07:15 PM CST",
-      "startTimeCST": "12/17/26 07:15 PM CST",
-      "startDateCST": "2026-12-17",
-      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Chargers",
-      "teamCode": "LAC",
-      "Opponent": "San Francisco 49ers",
-      "opponentCode": "SF",
-      "rank": 322,
-      "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18196051",
@@ -436,9 +415,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 334,
+      "rank": 356,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18196049",
@@ -457,9 +436,30 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 337,
+      "rank": 361,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18121488",
+      "playerId": "244038",
+      "status": "pre_game",
+      "player": "Omarion Hampton",
+      "stat": "Receiving Yards",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 404,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18200543",
@@ -478,30 +478,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 375,
+      "rank": 407,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18121488",
-      "playerId": "244038",
-      "status": "pre_game",
-      "player": "Omarion Hampton",
-      "stat": "Receiving Yards",
-      "line": "7.5",
-      "sport": "NFL",
-      "startTime": "12/17/26 07:15 PM CST",
-      "startTimeCST": "12/17/26 07:15 PM CST",
-      "startDateCST": "2026-12-17",
-      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Chargers",
-      "teamCode": "LAC",
-      "Opponent": "San Francisco 49ers",
-      "opponentCode": "SF",
-      "rank": 380,
-      "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18147019",
@@ -520,9 +499,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 386,
+      "rank": 419,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18196050",
@@ -541,17 +520,17 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 390,
+      "rank": 422,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
-      "projectionId": "18157329",
-      "playerId": "211252",
+      "projectionId": "18254606",
+      "playerId": "244039",
       "status": "pre_game",
-      "player": "Cameron Dicker",
-      "stat": "Kicking Points",
-      "line": "5.5",
+      "player": "Oronde Gadsden II",
+      "stat": "Longest Reception",
+      "line": "7.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -562,9 +541,72 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 418,
+      "rank": 427,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18254607",
+      "playerId": "336276",
+      "status": "pre_game",
+      "player": "Charlie Kolar",
+      "stat": "Longest Reception",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 428,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18205642",
+      "playerId": "211058",
+      "status": "pre_game",
+      "player": "Justin Herbert",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 442,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18245077",
+      "playerId": "336552",
+      "status": "pre_game",
+      "player": "Keaton Mitchell",
+      "stat": "Rush Yards",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 446,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195130",
@@ -583,9 +625,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 422,
+      "rank": 464,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195344",
@@ -604,9 +646,30 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 423,
+      "rank": 465,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18121541",
+      "playerId": "211424",
+      "status": "pre_game",
+      "player": "Ladd McConkey",
+      "stat": "Receptions",
+      "line": "5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 477,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195001",
@@ -625,9 +688,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 444,
+      "rank": 501,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195002",
@@ -646,9 +709,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 445,
+      "rank": 502,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18196048",
@@ -667,9 +730,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 446,
+      "rank": 503,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18147018",
@@ -688,9 +751,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 449,
+      "rank": 512,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18122111",
@@ -698,7 +761,7 @@
       "status": "pre_game",
       "player": "Omarion Hampton",
       "stat": "Rush Yards Per Carry",
-      "line": "3.7",
+      "line": "3.5",
       "sport": "NFL",
       "startTime": "12/17/26 07:15 PM CST",
       "startTimeCST": "12/17/26 07:15 PM CST",
@@ -709,9 +772,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 455,
+      "rank": 526,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195764",
@@ -730,9 +793,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 473,
+      "rank": 536,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195802",
@@ -751,9 +814,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 474,
+      "rank": 537,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18196077",
@@ -772,9 +835,30 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 476,
+      "rank": 539,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18246028",
+      "playerId": "336552",
+      "status": "pre_game",
+      "player": "Keaton Mitchell",
+      "stat": "Receiving Yards",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/17/26 07:15 PM CST",
+      "startTimeCST": "12/17/26 07:15 PM CST",
+      "startDateCST": "2026-12-17",
+      "startTimeIso": "2026-12-17T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Chargers",
+      "teamCode": "LAC",
+      "Opponent": "San Francisco 49ers",
+      "opponentCode": "SF",
+      "rank": 555,
+      "gameId": "205271",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195994",
@@ -793,9 +877,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 484,
+      "rank": 564,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18147020",
@@ -814,9 +898,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 503,
+      "rank": 593,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18121476",
@@ -835,9 +919,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 512,
+      "rank": 604,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195804",
@@ -856,9 +940,9 @@
       "teamCode": "LAC",
       "Opponent": "San Francisco 49ers",
       "opponentCode": "SF",
-      "rank": 533,
+      "rank": 620,
       "gameId": "205271",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     }
   ]
 }

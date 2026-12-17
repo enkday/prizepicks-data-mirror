@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-16T12:05:47.022Z",
-  "scrapedDate": "Wednesday, December 16, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-17T12:06:13.014Z",
+  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 736,
-    "sourceCount": 5916,
-    "acceptedCount": 736,
-    "excludedCount": 5180,
+    "count": 1018,
+    "sourceCount": 7179,
+    "acceptedCount": 1018,
+    "excludedCount": 6161,
     "rejectedCount": 0,
-    "publishedCount": 736,
-    "providerFetchedAt": "2026-12-16T12:04:32.363Z",
+    "publishedCount": 1018,
+    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Denver Broncos",
-  "totalProps": 28,
+  "totalProps": 32,
   "props": [
     {
       "projectionId": "18145208",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Bo Nix",
       "stat": "Pass Yards",
-      "line": "227.5",
+      "line": "230.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4139,
+      "rank": 5341,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18145363",
@@ -58,9 +58,30 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4186,
+      "rank": 5392,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18197025",
+      "playerId": "211036",
+      "status": "pre_game",
+      "player": "Bo Nix",
+      "stat": "Completion Percentage",
+      "line": "64.2",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5401,
+      "gameId": "205956",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18145995",
@@ -79,9 +100,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4233,
+      "rank": 5441,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18145996",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Pat Bryant",
       "stat": "Receiving Yards",
-      "line": "41.5",
+      "line": "44.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4237,
+      "rank": 5442,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169239",
@@ -121,9 +142,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4259,
+      "rank": 5467,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169638",
@@ -142,9 +163,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4298,
+      "rank": 5508,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169337",
@@ -163,30 +184,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4312,
+      "rank": 5523,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18169386",
-      "playerId": "211246",
-      "status": "pre_game",
-      "player": "Courtland Sutton",
-      "stat": "Receiving Yards",
-      "line": "21.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 03:25 PM CST",
-      "startTimeCST": "12/20/26 03:25 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "Las Vegas Raiders",
-      "opponentCode": "LV",
-      "rank": 4313,
-      "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169342",
@@ -205,9 +205,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4318,
+      "rank": 5527,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169345",
@@ -215,7 +215,7 @@
       "status": "pre_game",
       "player": "Jaylen Waddle",
       "stat": "Longest Reception",
-      "line": "19.5",
+      "line": "20.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -226,9 +226,51 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4338,
+      "rank": 5528,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18169386",
+      "playerId": "211246",
+      "status": "pre_game",
+      "player": "Courtland Sutton",
+      "stat": "Receiving Yards",
+      "line": "20.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5529,
+      "gameId": "205956",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18197036",
+      "playerId": "338940",
+      "status": "pre_game",
+      "player": "Jonah Coleman",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "20.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5531,
+      "gameId": "205956",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169631",
@@ -247,9 +289,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4350,
+      "rank": 5560,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169634",
@@ -268,9 +310,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4352,
+      "rank": 5564,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169643",
@@ -278,7 +320,7 @@
       "status": "pre_game",
       "player": "RJ Harvey",
       "stat": "Rush Yards",
-      "line": "16.5",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -289,9 +331,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4356,
+      "rank": 5565,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169328",
@@ -310,9 +352,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4362,
+      "rank": 5575,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169625",
@@ -331,9 +373,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4382,
+      "rank": 5593,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169633",
@@ -352,9 +394,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4383,
+      "rank": 5594,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18145186",
@@ -362,7 +404,7 @@
       "status": "pre_game",
       "player": "Bo Nix",
       "stat": "Rush Yards",
-      "line": "7.5",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -373,9 +415,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4428,
+      "rank": 5639,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169263",
@@ -394,9 +436,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4430,
+      "rank": 5643,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169293",
@@ -415,9 +457,30 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4431,
+      "rank": 5644,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18197024",
+      "playerId": "211036",
+      "status": "pre_game",
+      "player": "Bo Nix",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5657,
+      "gameId": "205956",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195005",
@@ -436,9 +499,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4456,
+      "rank": 5671,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195007",
@@ -457,9 +520,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4457,
+      "rank": 5672,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195003",
@@ -478,9 +541,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4464,
+      "rank": 5681,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195008",
@@ -499,9 +562,30 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4465,
+      "rank": 5682,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18197037",
+      "playerId": "338940",
+      "status": "pre_game",
+      "player": "Jonah Coleman",
+      "stat": "Rush Yards Per Carry",
+      "line": "4.1",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5691,
+      "gameId": "205956",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18169632",
@@ -520,9 +604,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4481,
+      "rank": 5703,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18180418",
@@ -541,30 +625,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4482,
+      "rank": 5704,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
-    },
-    {
-      "projectionId": "18180419",
-      "playerId": "320281",
-      "status": "pre_game",
-      "player": "Jaylen Waddle",
-      "stat": "Receptions",
-      "line": "3.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 03:25 PM CST",
-      "startTimeCST": "12/20/26 03:25 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "Las Vegas Raiders",
-      "opponentCode": "LV",
-      "rank": 4483,
-      "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195004",
@@ -583,9 +646,9 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4487,
+      "rank": 5708,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     },
     {
       "projectionId": "18195006",
@@ -604,9 +667,30 @@
       "teamCode": "DEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 4513,
+      "rank": 5736,
       "gameId": "205956",
-      "providerFetchedAt": "2026-12-16T12:04:32.363Z"
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+    },
+    {
+      "projectionId": "18205360",
+      "playerId": "211036",
+      "status": "pre_game",
+      "player": "Bo Nix",
+      "stat": "INT",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5769,
+      "gameId": "205956",
+      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
     }
   ]
 }
