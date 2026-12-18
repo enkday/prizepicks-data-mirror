@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Atlanta Falcons",
-  "totalProps": 25,
+  "totalProps": 31,
   "props": [
     {
       "projectionId": "18155511",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Andy Dalton",
       "stat": "Pass Yards",
-      "line": "212.5",
+      "line": "211.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4570,
+      "rank": 4636,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145361",
@@ -58,9 +58,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4605,
+      "rank": 4676,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145990",
@@ -79,9 +79,30 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4606,
+      "rank": 4677,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262503",
+      "playerId": "372212",
+      "status": "pre_game",
+      "player": "Andy Dalton",
+      "stat": "Passer Rating",
+      "line": "79.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 4682,
+      "gameId": "205955",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18201765",
@@ -100,9 +121,30 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4621,
+      "rank": 4695,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18145991",
+      "playerId": "210640",
+      "status": "pre_game",
+      "player": "Kyle Pitts Sr.",
+      "stat": "Receiving Yards",
+      "line": "34.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 4752,
+      "gameId": "205955",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18155504",
@@ -121,17 +163,17 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4667,
+      "rank": 4756,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18145991",
-      "playerId": "210640",
+      "projectionId": "18155529",
+      "playerId": "372212",
       "status": "pre_game",
-      "player": "Kyle Pitts Sr.",
-      "stat": "Receiving Yards",
-      "line": "30.5",
+      "player": "Andy Dalton",
+      "stat": "Longest Completion",
+      "line": "33.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -142,9 +184,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4673,
+      "rank": 4757,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145989",
@@ -163,9 +205,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4696,
+      "rank": 4791,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18155507",
@@ -184,9 +226,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4697,
+      "rank": 4792,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18155518",
@@ -205,9 +247,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4700,
+      "rank": 4796,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18202151",
@@ -215,7 +257,7 @@
       "status": "pre_game",
       "player": "Bijan Robinson",
       "stat": "Rush Yards in First 5 Attempts",
-      "line": "21.5",
+      "line": "22.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -226,9 +268,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4713,
+      "rank": 4812,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18155499",
@@ -247,9 +289,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4717,
+      "rank": 4820,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18155515",
@@ -257,7 +299,7 @@
       "status": "pre_game",
       "player": "Jahan Dotson",
       "stat": "Longest Reception",
-      "line": "20.5",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -268,17 +310,17 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4718,
+      "rank": 4850,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18232247",
+      "projectionId": "18155521",
       "playerId": "206319",
       "status": "pre_game",
       "player": "Bijan Robinson",
       "stat": "Rush Attempts",
-      "line": "19.5",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -289,16 +331,16 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4739,
+      "rank": 4851,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18155501",
-      "playerId": "206319",
+      "projectionId": "18242334",
+      "playerId": "210640",
       "status": "pre_game",
-      "player": "Bijan Robinson",
-      "stat": "Longest Rush",
+      "player": "Kyle Pitts Sr.",
+      "stat": "Longest Reception",
       "line": "16.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -310,16 +352,16 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4748,
+      "rank": 4862,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18242334",
-      "playerId": "210640",
+      "projectionId": "18155501",
+      "playerId": "206319",
       "status": "pre_game",
-      "player": "Kyle Pitts Sr.",
-      "stat": "Longest Reception",
+      "player": "Bijan Robinson",
+      "stat": "Longest Rush",
       "line": "15.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -331,9 +373,30 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4751,
+      "rank": 4866,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18271033",
+      "playerId": "336728",
+      "status": "pre_game",
+      "player": "Zachariah Branch",
+      "stat": "Receiving Yards",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 4869,
+      "gameId": "205955",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18155531",
@@ -352,9 +415,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4771,
+      "rank": 4901,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240047",
@@ -373,9 +436,30 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4775,
+      "rank": 4906,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18282798",
+      "playerId": "336728",
+      "status": "pre_game",
+      "player": "Zachariah Branch",
+      "stat": "Longest Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 4908,
+      "gameId": "205955",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18201772",
@@ -394,9 +478,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4795,
+      "rank": 4953,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240049",
@@ -415,9 +499,30 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4808,
+      "rank": 4965,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18202160",
+      "playerId": "206319",
+      "status": "pre_game",
+      "player": "Bijan Robinson",
+      "stat": "Rush Yards Per Carry",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 4976,
+      "gameId": "205955",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240046",
@@ -436,17 +541,17 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4818,
+      "rank": 4980,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18202160",
-      "playerId": "206319",
+      "projectionId": "18262910",
+      "playerId": "343571",
       "status": "pre_game",
-      "player": "Bijan Robinson",
-      "stat": "Rush Yards Per Carry",
-      "line": "4.3",
+      "player": "Jake Bailey",
+      "stat": "Punts",
+      "line": "4.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -457,9 +562,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4819,
+      "rank": 4987,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18165545",
@@ -478,9 +583,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4826,
+      "rank": 5000,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18171214",
@@ -499,9 +604,9 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4828,
+      "rank": 5001,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240048",
@@ -520,17 +625,17 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4831,
+      "rank": 5008,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18155524",
+      "projectionId": "18262526",
       "playerId": "372212",
       "status": "pre_game",
       "player": "Andy Dalton",
-      "stat": "Rush Yards",
-      "line": "1.5",
+      "stat": "Sacks Taken",
+      "line": "2.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -541,9 +646,30 @@
       "teamCode": "ATL",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 4851,
+      "rank": 5022,
       "gameId": "205955",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18155524",
+      "playerId": "372212",
+      "status": "pre_game",
+      "player": "Andy Dalton",
+      "stat": "Rush Yards",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 5073,
+      "gameId": "205955",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

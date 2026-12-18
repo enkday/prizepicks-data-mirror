@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Indianapolis Colts",
-  "totalProps": 30,
+  "totalProps": 35,
   "props": [
     {
       "projectionId": "18145196",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Anthony Richardson Sr.",
       "stat": "Pass Yards",
-      "line": "194.5",
+      "line": "196.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1857,
+      "rank": 1364,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262491",
+      "playerId": "210836",
+      "status": "pre_game",
+      "player": "Anthony Richardson Sr.",
+      "stat": "Passer Rating",
+      "line": "89.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 1402,
+      "gameId": "206114",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145352",
@@ -58,9 +79,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1887,
+      "rank": 1410,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18213283",
@@ -79,9 +100,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1899,
+      "rank": 1421,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145172",
@@ -100,9 +121,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1928,
+      "rank": 1449,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145969",
@@ -121,9 +142,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1950,
+      "rank": 1474,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150241",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Anthony Richardson Sr.",
       "stat": "Longest Completion",
-      "line": "33.5",
+      "line": "38.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1956,
+      "rank": 1475,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150288",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Laquon Treadwell",
       "stat": "Receiving Yards",
-      "line": "31.5",
+      "line": "30.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -163,9 +184,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1957,
+      "rank": 1486,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150281",
@@ -184,9 +205,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1990,
+      "rank": 1511,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150146",
@@ -205,9 +226,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 1991,
+      "rank": 1513,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150266",
@@ -215,7 +236,7 @@
       "status": "pre_game",
       "player": "Jonathan Taylor",
       "stat": "Receiving Yards",
-      "line": "22.5",
+      "line": "24.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -226,9 +247,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2007,
+      "rank": 1522,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18222763",
@@ -236,7 +257,7 @@
       "status": "pre_game",
       "player": "Jonathan Taylor",
       "stat": "Rush Yards in First 5 Attempts",
-      "line": "22.5",
+      "line": "21.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -247,9 +268,51 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2009,
+      "rank": 1540,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18150148",
+      "playerId": "216960",
+      "status": "pre_game",
+      "player": "Anthony Gould",
+      "stat": "Longest Reception",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 1581,
+      "gameId": "206114",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18150196",
+      "playerId": "206321",
+      "status": "pre_game",
+      "player": "Jonathan Taylor",
+      "stat": "Rush Attempts",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 1582,
+      "gameId": "206114",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150313",
@@ -257,7 +320,7 @@
       "status": "pre_game",
       "player": "Laquon Treadwell",
       "stat": "Longest Reception",
-      "line": "17.5",
+      "line": "16.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -268,30 +331,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2042,
+      "rank": 1584,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18242147",
-      "playerId": "206321",
-      "status": "pre_game",
-      "player": "Jonathan Taylor",
-      "stat": "Rush Attempts",
-      "line": "17.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Tennessee Titans",
-      "opponentCode": "TEN",
-      "rank": 2045,
-      "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150334",
@@ -310,9 +352,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2049,
+      "rank": 1585,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150092",
@@ -331,30 +373,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2051,
+      "rank": 1586,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18150148",
-      "playerId": "216960",
-      "status": "pre_game",
-      "player": "Anthony Gould",
-      "stat": "Longest Reception",
-      "line": "15.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Tennessee Titans",
-      "opponentCode": "TEN",
-      "rank": 2052,
-      "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150359",
@@ -373,9 +394,30 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2053,
+      "rank": 1589,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18150290",
+      "playerId": "206321",
+      "status": "pre_game",
+      "player": "Jonathan Taylor",
+      "stat": "Longest Reception",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 1622,
+      "gameId": "206114",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150362",
@@ -394,9 +436,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2077,
+      "rank": 1623,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150298",
@@ -415,9 +457,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2089,
+      "rank": 1636,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157845",
@@ -436,9 +478,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2116,
+      "rank": 1667,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18213282",
@@ -457,9 +499,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2130,
+      "rank": 1683,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240076",
@@ -478,9 +520,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2134,
+      "rank": 1686,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18222765",
@@ -499,9 +541,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2162,
+      "rank": 1717,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240074",
@@ -520,9 +562,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2164,
+      "rank": 1720,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240075",
@@ -541,16 +583,16 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2165,
+      "rank": 1721,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18196274",
-      "playerId": "206321",
+      "projectionId": "18262896",
+      "playerId": "213277",
       "status": "pre_game",
-      "player": "Jonathan Taylor",
-      "stat": "Receptions",
+      "player": "Rigoberto Sanchez",
+      "stat": "Punts",
       "line": "3.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -562,9 +604,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2175,
+      "rank": 1739,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150102",
@@ -583,9 +625,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2186,
+      "rank": 1747,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150174",
@@ -604,9 +646,51 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2187,
+      "rank": 1748,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263283",
+      "playerId": "338102",
+      "status": "pre_game",
+      "player": "Deion Burks",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 1760,
+      "gameId": "206114",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262514",
+      "playerId": "210836",
+      "status": "pre_game",
+      "player": "Anthony Richardson Sr.",
+      "stat": "Sacks Taken",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 1786,
+      "gameId": "206114",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18150119",
@@ -625,9 +709,9 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2237,
+      "rank": 1810,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18193774",
@@ -646,9 +730,30 @@
       "teamCode": "IND",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2244,
+      "rank": 1816,
       "gameId": "206114",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262920",
+      "playerId": "213277",
+      "status": "pre_game",
+      "player": "Rigoberto Sanchez",
+      "stat": "Punts Inside 20",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 1821,
+      "gameId": "206114",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

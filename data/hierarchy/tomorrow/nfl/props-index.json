@@ -1,0 +1,48 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "539659d3255a88eafacdabae00d051969c55811e98b40ef2c0bb18803a90601f",
+  "sourceScrapedAt": "2026-12-18T12:05:38.778Z",
+  "sourceScrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
+  "observedDate": "2026-12-19",
+  "completeness": "reported",
+  "sport": "NFL",
+  "sportSlug": "nfl",
+  "dayBranch": "tomorrow",
+  "gameCount": 2,
+  "propCount": 193,
+  "games": [
+    {
+      "gameId": "205507",
+      "slate": "Late",
+      "startTime": "12/19/26 04:00 PM CST",
+      "startTimeIso": "2026-12-19T16:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Philadelphia Eagles",
+        "Seattle Seahawks"
+      ],
+      "propCount": 87,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205507.json"
+    },
+    {
+      "gameId": "205948",
+      "slate": "Late",
+      "startTime": "12/19/26 07:20 PM CST",
+      "startTimeIso": "2026-12-19T19:20:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Buffalo Bills",
+        "Chicago Bears"
+      ],
+      "propCount": 106,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205948.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "late",
+      "propCount": 193,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-slate/late.json"
+    }
+  ]
+}

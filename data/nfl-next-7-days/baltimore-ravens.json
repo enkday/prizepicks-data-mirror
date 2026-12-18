@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Baltimore Ravens",
-  "totalProps": 31,
+  "totalProps": 46,
   "props": [
     {
       "projectionId": "18145199",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Jacoby Brissett",
       "stat": "Pass Yards",
-      "line": "237.5",
+      "line": "231.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2614,
+      "rank": 2228,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262494",
+      "playerId": "362860",
+      "status": "pre_game",
+      "player": "Jacoby Brissett",
+      "stat": "Passer Rating",
+      "line": "83.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2268,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145973",
@@ -47,7 +68,7 @@
       "status": "pre_game",
       "player": "Zay Flowers",
       "stat": "Receiving Yards",
-      "line": "74.5",
+      "line": "78.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -58,9 +79,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2661,
+      "rank": 2278,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18213302",
@@ -79,9 +100,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2671,
+      "rank": 2292,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145355",
@@ -100,9 +121,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2672,
+      "rank": 2293,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18213307",
@@ -121,9 +142,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2723,
+      "rank": 2350,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18256214",
@@ -142,9 +163,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2725,
+      "rank": 2352,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18231088",
@@ -163,9 +184,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2772,
+      "rank": 2396,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18247648",
@@ -184,9 +205,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2790,
+      "rank": 2413,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18213301",
@@ -205,9 +226,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2794,
+      "rank": 2417,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18243135",
@@ -226,9 +247,30 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2795,
+      "rank": 2418,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18204548",
+      "playerId": "206299",
+      "status": "pre_game",
+      "player": "Mark Andrews",
+      "stat": "Receiving Yards",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2427,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18247661",
@@ -247,9 +289,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2820,
+      "rank": 2443,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18204537",
@@ -268,17 +310,17 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2830,
+      "rank": 2458,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18204548",
-      "playerId": "206299",
+      "projectionId": "18213311",
+      "playerId": "206297",
       "status": "pre_game",
-      "player": "Mark Andrews",
-      "stat": "Receiving Yards",
-      "line": "17.5",
+      "player": "Derrick Henry",
+      "stat": "Rush Attempts",
+      "line": "16",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -289,30 +331,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2831,
+      "rank": 2466,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18204541",
-      "playerId": "211187",
-      "status": "pre_game",
-      "player": "Justice Hill",
-      "stat": "Rush Yards",
-      "line": "15.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Baltimore Ravens",
-      "teamCode": "BAL",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 2841,
-      "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18248845",
@@ -331,9 +352,30 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2845,
+      "rank": 2470,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18204541",
+      "playerId": "211187",
+      "status": "pre_game",
+      "player": "Justice Hill",
+      "stat": "Rush Yards",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2473,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18248843",
@@ -352,9 +394,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2869,
+      "rank": 2494,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18256219",
@@ -373,15 +415,78 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2879,
+      "rank": 2509,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18244698",
+      "projectionId": "18258339",
+      "playerId": "336458",
+      "status": "pre_game",
+      "player": "Josh Cuevas",
+      "stat": "Receiving Yards",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2519,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18231089",
       "playerId": "206299",
       "status": "pre_game",
       "player": "Mark Andrews",
+      "stat": "Longest Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2525,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18258345",
+      "playerId": "336460",
+      "status": "pre_game",
+      "player": "Matt Hibner",
+      "stat": "Receiving Yards",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2558,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18285680",
+      "playerId": "211187",
+      "status": "pre_game",
+      "player": "Justice Hill",
       "stat": "Longest Reception",
       "line": "9.5",
       "sport": "NFL",
@@ -394,9 +499,51 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2906,
+      "rank": 2565,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18269786",
+      "playerId": "336458",
+      "status": "pre_game",
+      "player": "Josh Cuevas",
+      "stat": "Longest Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2571,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18269787",
+      "playerId": "336460",
+      "status": "pre_game",
+      "player": "Matt Hibner",
+      "stat": "Longest Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2572,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145974",
@@ -415,9 +562,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2924,
+      "rank": 2573,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240051",
@@ -436,9 +583,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2928,
+      "rank": 2576,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18213317",
@@ -457,9 +604,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2938,
+      "rank": 2590,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18204917",
@@ -478,9 +625,30 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2947,
+      "rank": 2602,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262900",
+      "playerId": "343567",
+      "status": "pre_game",
+      "player": "Ryan Eckley",
+      "stat": "Punts",
+      "line": "5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2611,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145175",
@@ -499,9 +667,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2953,
+      "rank": 2613,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18256205",
@@ -520,9 +688,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2973,
+      "rank": 2631,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18213303",
@@ -541,9 +709,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2976,
+      "rank": 2642,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240050",
@@ -562,9 +730,51 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 2993,
+      "rank": 2660,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263280",
+      "playerId": "211187",
+      "status": "pre_game",
+      "player": "Justice Hill",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2670,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262517",
+      "playerId": "362860",
+      "status": "pre_game",
+      "player": "Jacoby Brissett",
+      "stat": "Sacks Taken",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2675,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18204872",
@@ -583,9 +793,72 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3009,
+      "rank": 2683,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263279",
+      "playerId": "336465",
+      "status": "pre_game",
+      "player": "Ja'Kobi Lane",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2697,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263281",
+      "playerId": "210204",
+      "status": "pre_game",
+      "player": "Rashod Bateman",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2698,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263278",
+      "playerId": "206297",
+      "status": "pre_game",
+      "player": "Derrick Henry",
+      "stat": "Rec Targets",
+      "line": "2",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2706,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18204657",
@@ -604,30 +877,9 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3028,
+      "rank": 2716,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18247676",
-      "playerId": "210204",
-      "status": "pre_game",
-      "player": "Rashod Bateman",
-      "stat": "Receptions",
-      "line": "1.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Baltimore Ravens",
-      "teamCode": "BAL",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 3036,
-      "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18247679",
@@ -646,9 +898,51 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3037,
+      "rank": 2723,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18258364",
+      "playerId": "363824",
+      "status": "pre_game",
+      "player": "Riley Patterson",
+      "stat": "FG Made",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2726,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18282669",
+      "playerId": "336458",
+      "status": "pre_game",
+      "player": "Josh Cuevas",
+      "stat": "Receptions",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2731,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18204319",
@@ -667,9 +961,30 @@
       "teamCode": "BAL",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3060,
+      "rank": 2753,
       "gameId": "205950",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18205426",
+      "playerId": "206297",
+      "status": "pre_game",
+      "player": "Derrick Henry",
+      "stat": "Anytime TDs",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Baltimore Ravens",
+      "teamCode": "BAL",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2757,
+      "gameId": "205950",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

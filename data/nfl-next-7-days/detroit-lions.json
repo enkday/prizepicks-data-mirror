@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Detroit Lions",
-  "totalProps": 29,
+  "totalProps": 31,
   "props": [
     {
       "projectionId": "18145212",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Jared Goff",
       "stat": "Pass Yards",
-      "line": "231.5",
+      "line": "233.5",
       "sport": "NFL",
       "startTime": "12/20/26 07:20 PM CST",
       "startTimeCST": "12/20/26 07:20 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6249,
+      "rank": 6625,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145366",
@@ -58,9 +58,30 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6296,
+      "rank": 6673,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262511",
+      "playerId": "206305",
+      "status": "pre_game",
+      "player": "Jared Goff",
+      "stat": "Passer Rating",
+      "line": "85.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 07:20 PM CST",
+      "startTimeCST": "12/20/26 07:20 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 6674,
+      "gameId": "206183",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18146002",
@@ -79,9 +100,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6304,
+      "rank": 6681,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18167951",
@@ -100,9 +121,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6314,
+      "rank": 6692,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18146005",
@@ -121,9 +142,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6331,
+      "rank": 6708,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18146003",
@@ -142,9 +163,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6365,
+      "rank": 6742,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158302",
@@ -163,16 +184,16 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6371,
+      "rank": 6749,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18146004",
-      "playerId": "206307",
+      "projectionId": "18158374",
+      "playerId": "206309",
       "status": "pre_game",
-      "player": "Jahmyr Gibbs",
-      "stat": "Receiving Yards",
+      "player": "Amon-Ra St. Brown",
+      "stat": "Longest Reception",
       "line": "23.5",
       "sport": "NFL",
       "startTime": "12/20/26 07:20 PM CST",
@@ -184,15 +205,36 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6419,
+      "rank": 6798,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18158374",
-      "playerId": "206309",
+      "projectionId": "18146004",
+      "playerId": "206307",
       "status": "pre_game",
-      "player": "Amon-Ra St. Brown",
+      "player": "Jahmyr Gibbs",
+      "stat": "Receiving Yards",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 07:20 PM CST",
+      "startTimeCST": "12/20/26 07:20 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 6800,
+      "gameId": "206183",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18158360",
+      "playerId": "210887",
+      "status": "pre_game",
+      "player": "Jameson Williams",
       "stat": "Longest Reception",
       "line": "22.5",
       "sport": "NFL",
@@ -205,9 +247,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6422,
+      "rank": 6801,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18168244",
@@ -226,30 +268,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6423,
+      "rank": 6803,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18158360",
-      "playerId": "210887",
-      "status": "pre_game",
-      "player": "Jameson Williams",
-      "stat": "Longest Reception",
-      "line": "21.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 07:20 PM CST",
-      "startTimeCST": "12/20/26 07:20 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Minnesota Vikings",
-      "opponentCode": "MIN",
-      "rank": 6426,
-      "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18175150",
@@ -268,9 +289,30 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6431,
+      "rank": 6810,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18158290",
+      "playerId": "206311",
+      "status": "pre_game",
+      "player": "Sam LaPorta",
+      "stat": "Longest Reception",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 07:20 PM CST",
+      "startTimeCST": "12/20/26 07:20 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 6835,
+      "gameId": "206183",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158365",
@@ -289,30 +331,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6457,
+      "rank": 6840,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18158290",
-      "playerId": "206311",
-      "status": "pre_game",
-      "player": "Sam LaPorta",
-      "stat": "Longest Reception",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 07:20 PM CST",
-      "startTimeCST": "12/20/26 07:20 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Minnesota Vikings",
-      "opponentCode": "MIN",
-      "rank": 6463,
-      "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158317",
@@ -320,7 +341,7 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Longest Rush",
-      "line": "15.5",
+      "line": "16.5",
       "sport": "NFL",
       "startTime": "12/20/26 07:20 PM CST",
       "startTimeCST": "12/20/26 07:20 PM CST",
@@ -331,9 +352,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6473,
+      "rank": 6855,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157008",
@@ -352,9 +373,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6496,
+      "rank": 6876,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158340",
@@ -373,30 +394,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6506,
+      "rank": 6886,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18158297",
-      "playerId": "206307",
-      "status": "pre_game",
-      "player": "Jahmyr Gibbs",
-      "stat": "Longest Reception",
-      "line": "11.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 07:20 PM CST",
-      "startTimeCST": "12/20/26 07:20 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Minnesota Vikings",
-      "opponentCode": "MIN",
-      "rank": 6509,
-      "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182204",
@@ -415,9 +415,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6542,
+      "rank": 6923,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18167952",
@@ -436,9 +436,30 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6563,
+      "rank": 6945,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18170831",
+      "playerId": "211281",
+      "status": "pre_game",
+      "player": "Jake Bates",
+      "stat": "Kicking Points",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 07:20 PM CST",
+      "startTimeCST": "12/20/26 07:20 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 6947,
+      "gameId": "206183",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182207",
@@ -457,9 +478,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6583,
+      "rank": 6967,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182208",
@@ -478,9 +499,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6584,
+      "rank": 6968,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195400",
@@ -499,9 +520,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6585,
+      "rank": 6969,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18168243",
@@ -520,9 +541,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6600,
+      "rank": 6985,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182206",
@@ -541,9 +562,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6602,
+      "rank": 6990,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158400",
@@ -562,9 +583,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6613,
+      "rank": 7002,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158462",
@@ -583,9 +604,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6614,
+      "rank": 7003,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145190",
@@ -604,9 +625,9 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6619,
+      "rank": 7009,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182205",
@@ -625,9 +646,30 @@
       "teamCode": "DET",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 6635,
+      "rank": 7024,
       "gameId": "206183",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18259054",
+      "playerId": "211281",
+      "status": "pre_game",
+      "player": "Jake Bates",
+      "stat": "FG Made",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 07:20 PM CST",
+      "startTimeCST": "12/20/26 07:20 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 7048,
+      "gameId": "206183",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

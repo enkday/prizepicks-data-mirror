@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "New York Giants",
-  "totalProps": 27,
+  "totalProps": 34,
   "props": [
     {
       "projectionId": "18145204",
@@ -37,17 +37,17 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3881,
+      "rank": 3879,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18145984",
-      "playerId": "206972",
+      "projectionId": "18262501",
+      "playerId": "353317",
       "status": "pre_game",
-      "player": "Malik Nabers",
-      "stat": "Receiving Yards",
-      "line": "57.5",
+      "player": "J.J. McCarthy",
+      "stat": "Passer Rating",
+      "line": "80.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3931,
+      "rank": 3909,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18145984",
+      "playerId": "206972",
+      "status": "pre_game",
+      "player": "Malik Nabers",
+      "stat": "Receiving Yards",
+      "line": "61.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 3925,
+      "gameId": "205953",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18198381",
@@ -79,9 +100,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3932,
+      "rank": 3935,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145359",
@@ -100,9 +121,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3934,
+      "rank": 3937,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145985",
@@ -121,17 +142,17 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3936,
+      "rank": 3938,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18151304",
-      "playerId": "336250",
+      "projectionId": "18151277",
+      "playerId": "353317",
       "status": "pre_game",
-      "player": "Malachi Fields",
-      "stat": "Receiving Yards",
-      "line": "33.5",
+      "player": "J.J. McCarthy",
+      "stat": "Longest Completion",
+      "line": "38.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3974,
+      "rank": 3968,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18224781",
@@ -163,9 +184,30 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3981,
+      "rank": 3979,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18151304",
+      "playerId": "336250",
+      "status": "pre_game",
+      "player": "Malachi Fields",
+      "stat": "Receiving Yards",
+      "line": "28.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 3999,
+      "gameId": "205953",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151279",
@@ -184,9 +226,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4018,
+      "rank": 4019,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151115",
@@ -205,9 +247,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4019,
+      "rank": 4020,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195117",
@@ -215,7 +257,7 @@
       "status": "pre_game",
       "player": "Tyrone Tracy Jr.",
       "stat": "Rush Yards",
-      "line": "21.5",
+      "line": "20.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -226,9 +268,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4020,
+      "rank": 4024,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18198334",
@@ -247,9 +289,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4035,
+      "rank": 4037,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151206",
@@ -268,9 +310,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4038,
+      "rank": 4043,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151256",
@@ -289,17 +331,17 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4043,
+      "rank": 4048,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18238204",
-      "playerId": "336247",
+      "projectionId": "18151142",
+      "playerId": "246533",
       "status": "pre_game",
-      "player": "Darnell Mooney",
-      "stat": "Receiving Yards",
-      "line": "14.5",
+      "player": "Cam Skattebo",
+      "stat": "Longest Rush",
+      "line": "13.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -310,9 +352,30 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4056,
+      "rank": 4069,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18151177",
+      "playerId": "246533",
+      "status": "pre_game",
+      "player": "Cam Skattebo",
+      "stat": "Rush Attempts",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 4070,
+      "gameId": "205953",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145182",
@@ -331,16 +394,37 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4064,
+      "rank": 4075,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18240079",
-      "playerId": "206972",
+      "projectionId": "18286031",
+      "playerId": "214498",
       "status": "pre_game",
-      "player": "Malik Nabers",
-      "stat": "Rec Targets",
+      "player": "Tyrone Tracy Jr.",
+      "stat": "Longest Rush",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 4099,
+      "gameId": "205953",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18151215",
+      "playerId": "353317",
+      "status": "pre_game",
+      "player": "J.J. McCarthy",
+      "stat": "Longest Rush",
       "line": "8.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -352,9 +436,30 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4088,
+      "rank": 4104,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18240079",
+      "playerId": "206972",
+      "status": "pre_game",
+      "player": "Malik Nabers",
+      "stat": "Rec Targets",
+      "line": "8",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 4105,
+      "gameId": "205953",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195101",
@@ -373,9 +478,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4094,
+      "rank": 4110,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151255",
@@ -394,9 +499,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4100,
+      "rank": 4116,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18199566",
@@ -415,9 +520,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4103,
+      "rank": 4119,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240078",
@@ -436,9 +541,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4104,
+      "rank": 4120,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151197",
@@ -457,9 +562,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4110,
+      "rank": 4125,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18198380",
@@ -478,9 +583,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4113,
+      "rank": 4128,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195136",
@@ -499,9 +604,51 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4119,
+      "rank": 4136,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262907",
+      "playerId": "343573",
+      "status": "pre_game",
+      "player": "Jordan Stout",
+      "stat": "Punts",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 4142,
+      "gameId": "205953",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263292",
+      "playerId": "336250",
+      "status": "pre_game",
+      "player": "Malachi Fields",
+      "stat": "Rec Targets",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Giants",
+      "teamCode": "NYG",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 4143,
+      "gameId": "205953",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18198340",
@@ -520,16 +667,16 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4124,
+      "rank": 4144,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18195171",
-      "playerId": "336250",
+      "projectionId": "18262524",
+      "playerId": "353317",
       "status": "pre_game",
-      "player": "Malachi Fields",
-      "stat": "Receptions",
+      "player": "J.J. McCarthy",
+      "stat": "Sacks Taken",
       "line": "2.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -541,9 +688,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4139,
+      "rank": 4166,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240077",
@@ -562,9 +709,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4161,
+      "rank": 4181,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240080",
@@ -583,9 +730,9 @@
       "teamCode": "NYG",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 4162,
+      "rank": 4182,
       "gameId": "205953",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

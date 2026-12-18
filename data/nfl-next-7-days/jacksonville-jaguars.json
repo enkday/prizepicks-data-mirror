@@ -1,18 +1,18 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
@@ -20,27 +20,6 @@
   "team": "Jacksonville Jaguars",
   "totalProps": 9,
   "props": [
-    {
-      "projectionId": "18201789",
-      "playerId": "343772",
-      "status": "pre_game",
-      "player": "Quinn Ewers",
-      "stat": "Pass Yards",
-      "line": "166.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Jacksonville Jaguars",
-      "teamCode": "JAC",
-      "Opponent": "Houston Texans",
-      "opponentCode": "HOU",
-      "rank": 2269,
-      "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
     {
       "projectionId": "18183445",
       "playerId": "246555",
@@ -58,9 +37,9 @@
       "teamCode": "JAC",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 2298,
+      "rank": 1870,
       "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18183467",
@@ -68,7 +47,7 @@
       "status": "pre_game",
       "player": "Parker Washington",
       "stat": "Receiving Yards",
-      "line": "55.5",
+      "line": "52.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -79,9 +58,30 @@
       "teamCode": "JAC",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 2309,
+      "rank": 1883,
       "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18265080",
+      "playerId": "277422",
+      "status": "pre_game",
+      "player": "Jakobi Meyers",
+      "stat": "Receiving Yards",
+      "line": "38.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Houston Texans",
+      "opponentCode": "HOU",
+      "rank": 1925,
+      "gameId": "205949",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18202845",
@@ -100,9 +100,9 @@
       "teamCode": "JAC",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 2381,
+      "rank": 1964,
       "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18183464",
@@ -110,6 +110,27 @@
       "status": "pre_game",
       "player": "Brenton Strange",
       "stat": "Receiving Yards",
+      "line": "24.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Houston Texans",
+      "opponentCode": "HOU",
+      "rank": 1966,
+      "gameId": "205949",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18285504",
+      "playerId": "216955",
+      "status": "pre_game",
+      "player": "Parker Washington",
+      "stat": "Longest Reception",
       "line": "22.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "JAC",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 2387,
+      "rank": 1975,
       "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18249296",
@@ -142,9 +163,9 @@
       "teamCode": "JAC",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 2425,
+      "rank": 2014,
       "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18183453",
@@ -163,16 +184,16 @@
       "teamCode": "JAC",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 2448,
+      "rank": 2044,
       "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18205117",
-      "playerId": "216955",
+      "projectionId": "18262899",
+      "playerId": "213279",
       "status": "pre_game",
-      "player": "Parker Washington",
-      "stat": "Receptions",
+      "player": "Logan Cooke",
+      "stat": "Punts",
       "line": "4.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -184,30 +205,9 @@
       "teamCode": "JAC",
       "Opponent": "Houston Texans",
       "opponentCode": "HOU",
-      "rank": 2507,
+      "rank": 2118,
       "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18203714",
-      "playerId": "213935",
-      "status": "pre_game",
-      "player": "Brenton Strange",
-      "stat": "Receptions",
-      "line": "2.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Jacksonville Jaguars",
-      "teamCode": "JAC",
-      "Opponent": "Houston Texans",
-      "opponentCode": "HOU",
-      "rank": 2545,
-      "gameId": "205949",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

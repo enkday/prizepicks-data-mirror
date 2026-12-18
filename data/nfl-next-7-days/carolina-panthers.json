@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Carolina Panthers",
-  "totalProps": 33,
+  "totalProps": 42,
   "props": [
     {
       "projectionId": "18145202",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Bryce Young",
       "stat": "Pass Yards",
-      "line": "261.5",
+      "line": "259.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3411,
+      "rank": 3303,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262499",
+      "playerId": "210975",
+      "status": "pre_game",
+      "player": "Bryce Young",
+      "stat": "Passer Rating",
+      "line": "94.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3341,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145358",
@@ -47,7 +68,7 @@
       "status": "pre_game",
       "player": "Chuba Hubbard",
       "stat": "Rush Yards",
-      "line": "79.5",
+      "line": "80.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -58,9 +79,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3451,
+      "rank": 3351,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145981",
@@ -79,9 +100,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3474,
+      "rank": 3377,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18196452",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Bryce Young",
       "stat": "Completion Percentage",
-      "line": "60.6",
+      "line": "62.3",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3475,
+      "rank": 3378,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145982",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Jalen Coker",
       "stat": "Receiving Yards",
-      "line": "52.5",
+      "line": "58.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -121,9 +142,30 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3488,
+      "rank": 3388,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18264456",
+      "playerId": "213065",
+      "status": "pre_game",
+      "player": "Tommy Tremble",
+      "stat": "Receiving Yards",
+      "line": "40.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3411,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18154205",
@@ -142,9 +184,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3525,
+      "rank": 3436,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18154178",
@@ -152,7 +194,7 @@
       "status": "pre_game",
       "player": "Bryce Young",
       "stat": "Pass Attempts",
-      "line": "35.5",
+      "line": "34.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -163,9 +205,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3530,
+      "rank": 3442,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18148093",
@@ -184,9 +226,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3584,
+      "rank": 3504,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18148106",
@@ -205,30 +247,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3585,
+      "rank": 3505,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18145983",
-      "playerId": "210782",
-      "status": "pre_game",
-      "player": "Chuba Hubbard",
-      "stat": "Receiving Yards",
-      "line": "21.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Carolina Panthers",
-      "teamCode": "CAR",
-      "Opponent": "Cincinnati Bengals",
-      "opponentCode": "CIN",
-      "rank": 3590,
-      "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18154203",
@@ -247,9 +268,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3591,
+      "rank": 3512,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18196447",
@@ -268,9 +289,30 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3593,
+      "rank": 3514,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18145983",
+      "playerId": "210782",
+      "status": "pre_game",
+      "player": "Chuba Hubbard",
+      "stat": "Receiving Yards",
+      "line": "20.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3517,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18147996",
@@ -289,17 +331,17 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3630,
+      "rank": 3554,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18147955",
-      "playerId": "210782",
+      "projectionId": "18264453",
+      "playerId": "247498",
       "status": "pre_game",
-      "player": "Chuba Hubbard",
-      "stat": "Longest Rush",
-      "line": "15.5",
+      "player": "Mitchell Evans",
+      "stat": "Receiving Yards",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -310,16 +352,58 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3637,
+      "rank": 3557,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18154219",
-      "playerId": "220222",
+      "projectionId": "18271136",
+      "playerId": "213065",
       "status": "pre_game",
-      "player": "Jonathon Brooks",
-      "stat": "Rush Yards",
+      "player": "Tommy Tremble",
+      "stat": "Longest Reception",
+      "line": "18.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3558,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18147955",
+      "playerId": "210782",
+      "status": "pre_game",
+      "player": "Chuba Hubbard",
+      "stat": "Longest Rush",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3559,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18271135",
+      "playerId": "247498",
+      "status": "pre_game",
+      "player": "Mitchell Evans",
+      "stat": "Longest Reception",
       "line": "12.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -331,9 +415,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3668,
+      "rank": 3597,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18148058",
@@ -341,7 +425,7 @@
       "status": "pre_game",
       "player": "Chuba Hubbard",
       "stat": "Longest Reception",
-      "line": "10.5",
+      "line": "11.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -352,9 +436,30 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3676,
+      "rank": 3600,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18154219",
+      "playerId": "220222",
+      "status": "pre_game",
+      "player": "Jonathon Brooks",
+      "stat": "Rush Yards",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3601,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240055",
@@ -373,9 +478,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3710,
+      "rank": 3655,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18154175",
@@ -394,9 +499,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3715,
+      "rank": 3660,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18154226",
@@ -415,9 +520,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3716,
+      "rank": 3661,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18154179",
@@ -436,9 +541,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3723,
+      "rank": 3668,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18154190",
@@ -457,9 +562,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3724,
+      "rank": 3669,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18196449",
@@ -478,9 +583,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3726,
+      "rank": 3671,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240054",
@@ -499,9 +604,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3731,
+      "rank": 3676,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195419",
@@ -520,17 +625,17 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3743,
+      "rank": 3691,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18196444",
-      "playerId": "210782",
+      "projectionId": "18264447",
+      "playerId": "339737",
       "status": "pre_game",
-      "player": "Chuba Hubbard",
-      "stat": "Rush Yards Per Carry",
-      "line": "4.3",
+      "player": "John Metchie III",
+      "stat": "Receiving Yards",
+      "line": "4.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -541,9 +646,30 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3762,
+      "rank": 3722,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18196444",
+      "playerId": "210782",
+      "status": "pre_game",
+      "player": "Chuba Hubbard",
+      "stat": "Rush Yards Per Carry",
+      "line": "4.4",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3725,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195418",
@@ -562,9 +688,30 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3763,
+      "rank": 3726,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18145179",
+      "playerId": "210975",
+      "status": "pre_game",
+      "player": "Bryce Young",
+      "stat": "Rush Yards",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3729,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18238932",
@@ -583,9 +730,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3778,
+      "rank": 3744,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240052",
@@ -604,9 +751,30 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3779,
+      "rank": 3745,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18264441",
+      "playerId": "213065",
+      "status": "pre_game",
+      "player": "Tommy Tremble",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3750,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18148016",
@@ -625,16 +793,37 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3782,
+      "rank": 3752,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18145179",
+      "projectionId": "18262905",
+      "playerId": "260614",
+      "status": "pre_game",
+      "player": "Sam Martin",
+      "stat": "Punts",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Cincinnati Bengals",
+      "opponentCode": "CIN",
+      "rank": 3756,
+      "gameId": "205952",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262522",
       "playerId": "210975",
       "status": "pre_game",
       "player": "Bryce Young",
-      "stat": "Rush Yards",
+      "stat": "Sacks Taken",
       "line": "2.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -646,9 +835,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3787,
+      "rank": 3775,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18148124",
@@ -667,9 +856,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3815,
+      "rank": 3792,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240053",
@@ -688,9 +877,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3825,
+      "rank": 3802,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18162925",
@@ -709,9 +898,9 @@
       "teamCode": "CAR",
       "Opponent": "Cincinnati Bengals",
       "opponentCode": "CIN",
-      "rank": 3855,
+      "rank": 3840,
       "gameId": "205952",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

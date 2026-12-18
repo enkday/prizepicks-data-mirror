@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Kansas City Chiefs",
-  "totalProps": 39,
+  "totalProps": 42,
   "props": [
     {
       "projectionId": "18145214",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Patrick Mahomes",
       "stat": "Pass Yards",
-      "line": "234.5",
+      "line": "228.5",
       "sport": "NFL",
       "startTime": "12/21/26 07:15 PM CST",
       "startTimeCST": "12/21/26 07:15 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6705,
+      "rank": 7103,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262538",
+      "playerId": "206295",
+      "status": "pre_game",
+      "player": "Patrick Mahomes",
+      "stat": "Passer Rating",
+      "line": "88.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 7145,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145370",
@@ -58,9 +79,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6746,
+      "rank": 7146,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18170397",
@@ -79,9 +100,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6761,
+      "rank": 7160,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18146008",
@@ -100,9 +121,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6793,
+      "rank": 7188,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18146010",
@@ -121,30 +142,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6794,
+      "rank": 7189,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18151696",
-      "playerId": "206295",
-      "status": "pre_game",
-      "player": "Patrick Mahomes",
-      "stat": "Longest Completion",
-      "line": "36.5",
-      "sport": "NFL",
-      "startTime": "12/21/26 07:15 PM CST",
-      "startTimeCST": "12/21/26 07:15 PM CST",
-      "startDateCST": "2026-12-21",
-      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Kansas City Chiefs",
-      "teamCode": "KC",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 6821,
-      "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18146009",
@@ -163,9 +163,30 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6822,
+      "rank": 7220,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18151696",
+      "playerId": "206295",
+      "status": "pre_game",
+      "player": "Patrick Mahomes",
+      "stat": "Longest Completion",
+      "line": "34.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 7222,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151618",
@@ -184,9 +205,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6825,
+      "rank": 7224,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18170522",
@@ -205,9 +226,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6884,
+      "rank": 7281,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151991",
@@ -226,30 +247,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6887,
+      "rank": 7285,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18158977",
-      "playerId": "336296",
-      "status": "pre_game",
-      "player": "Cyrus Allen",
-      "stat": "Receiving Yards",
-      "line": "20.5",
-      "sport": "NFL",
-      "startTime": "12/21/26 07:15 PM CST",
-      "startTimeCST": "12/21/26 07:15 PM CST",
-      "startDateCST": "2026-12-21",
-      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Kansas City Chiefs",
-      "teamCode": "KC",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 6888,
-      "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151681",
@@ -268,9 +268,30 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6899,
+      "rank": 7296,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18158977",
+      "playerId": "336296",
+      "status": "pre_game",
+      "player": "Cyrus Allen",
+      "stat": "Receiving Yards",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 7310,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151670",
@@ -289,9 +310,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6924,
+      "rank": 7323,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151622",
@@ -310,9 +331,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6928,
+      "rank": 7328,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151784",
@@ -331,9 +352,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6929,
+      "rank": 7330,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18172122",
@@ -352,9 +373,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6931,
+      "rank": 7332,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151679",
@@ -373,30 +394,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6934,
+      "rank": 7334,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18151714",
-      "playerId": "210811",
-      "status": "pre_game",
-      "player": "Noah Gray",
-      "stat": "Receiving Yards",
-      "line": "15.5",
-      "sport": "NFL",
-      "startTime": "12/21/26 07:15 PM CST",
-      "startTimeCST": "12/21/26 07:15 PM CST",
-      "startDateCST": "2026-12-21",
-      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Kansas City Chiefs",
-      "teamCode": "KC",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 6937,
-      "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151848",
@@ -415,9 +415,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6940,
+      "rank": 7338,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151662",
@@ -436,9 +436,30 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6948,
+      "rank": 7345,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18151714",
+      "playerId": "210811",
+      "status": "pre_game",
+      "player": "Noah Gray",
+      "stat": "Receiving Yards",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 7346,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158573",
@@ -457,9 +478,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6969,
+      "rank": 7373,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158574",
@@ -478,9 +499,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6970,
+      "rank": 7374,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151796",
@@ -499,9 +520,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6976,
+      "rank": 7380,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151741",
@@ -520,9 +541,30 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6988,
+      "rank": 7394,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18283805",
+      "playerId": "337714",
+      "status": "pre_game",
+      "player": "Emmett Johnson",
+      "stat": "Longest Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 7423,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145192",
@@ -541,9 +583,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7017,
+      "rank": 7425,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18170399",
@@ -562,9 +604,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7033,
+      "rank": 7442,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182215",
@@ -583,9 +625,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7039,
+      "rank": 7448,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195402",
@@ -604,9 +646,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7040,
+      "rank": 7449,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182218",
@@ -625,9 +667,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7052,
+      "rank": 7461,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182217",
@@ -646,9 +688,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7057,
+      "rank": 7468,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18170524",
@@ -667,9 +709,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7064,
+      "rank": 7474,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151773",
@@ -688,9 +730,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7075,
+      "rank": 7487,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182216",
@@ -709,9 +751,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7097,
+      "rank": 7508,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182213",
@@ -730,9 +772,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7124,
+      "rank": 7538,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182219",
@@ -751,9 +793,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7125,
+      "rank": 7539,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182214",
@@ -772,9 +814,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7128,
+      "rank": 7543,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18151633",
@@ -793,9 +835,30 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7135,
+      "rank": 7550,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18157836",
+      "playerId": "206295",
+      "status": "pre_game",
+      "player": "Patrick Mahomes",
+      "stat": "Pass TDs",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 7557,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18181358",
@@ -814,9 +877,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7176,
+      "rank": 7591,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195133",
@@ -835,9 +898,9 @@
       "teamCode": "KC",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 7179,
+      "rank": 7594,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

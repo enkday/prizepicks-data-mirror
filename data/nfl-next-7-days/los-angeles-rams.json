@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Los Angeles Rams",
-  "totalProps": 34,
+  "totalProps": 40,
   "props": [
     {
       "projectionId": "18145211",
@@ -37,17 +37,17 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5792,
+      "rank": 6124,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18180479",
-      "playerId": "246579",
+      "projectionId": "18262510",
+      "playerId": "250314",
       "status": "pre_game",
-      "player": "Blake Corum",
-      "stat": "Rush Yards",
-      "line": "99.5",
+      "player": "Matthew Stafford",
+      "stat": "Passer Rating",
+      "line": "102.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5825,
+      "rank": 6156,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18180479",
+      "playerId": "246579",
+      "status": "pre_game",
+      "player": "Blake Corum",
+      "stat": "Rush Yards",
+      "line": "100.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6157,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18179745",
@@ -79,9 +100,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5859,
+      "rank": 6190,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18180866",
@@ -100,17 +121,17 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5886,
+      "rank": 6219,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18180909",
-      "playerId": "246591",
+      "projectionId": "18286123",
+      "playerId": "250314",
       "status": "pre_game",
-      "player": "Tyler Higbee",
-      "stat": "Receiving Yards",
-      "line": "39.5",
+      "player": "Matthew Stafford",
+      "stat": "Longest Completion",
+      "line": "38.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5904,
+      "rank": 6245,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18180480",
@@ -142,9 +163,30 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5913,
+      "rank": 6247,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18180909",
+      "playerId": "246591",
+      "status": "pre_game",
+      "player": "Tyler Higbee",
+      "stat": "Receiving Yards",
+      "line": "37.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6248,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18179738",
@@ -163,9 +205,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5921,
+      "rank": 6260,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18180870",
@@ -184,9 +226,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5950,
+      "rank": 6289,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18181636",
@@ -205,9 +247,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5954,
+      "rank": 6293,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195668",
@@ -226,9 +268,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5970,
+      "rank": 6310,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18179744",
@@ -247,30 +289,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 5987,
+      "rank": 6327,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18180930",
-      "playerId": "246590",
-      "status": "pre_game",
-      "player": "Tutu Atwell",
-      "stat": "Receiving Yards",
-      "line": "19.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 03:25 PM CST",
-      "startTimeCST": "12/20/26 03:25 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Rams",
-      "teamCode": "LA",
-      "Opponent": "Dallas Cowboys",
-      "opponentCode": "DAL",
-      "rank": 6000,
-      "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18181302",
@@ -289,9 +310,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6001,
+      "rank": 6339,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18241217",
@@ -310,16 +331,16 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6006,
+      "rank": 6344,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18195667",
-      "playerId": "246591",
+      "projectionId": "18180930",
+      "playerId": "246590",
       "status": "pre_game",
-      "player": "Tyler Higbee",
-      "stat": "Longest Reception",
+      "player": "Tutu Atwell",
+      "stat": "Receiving Yards",
       "line": "18.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
@@ -331,17 +352,17 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6013,
+      "rank": 6350,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18195669",
-      "playerId": "246590",
+      "projectionId": "18195667",
+      "playerId": "246591",
       "status": "pre_game",
-      "player": "Tutu Atwell",
+      "player": "Tyler Higbee",
       "stat": "Longest Reception",
-      "line": "16.5",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -352,9 +373,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6020,
+      "rank": 6357,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18181638",
@@ -373,9 +394,30 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6025,
+      "rank": 6362,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18195669",
+      "playerId": "246590",
+      "status": "pre_game",
+      "player": "Tutu Atwell",
+      "stat": "Longest Reception",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6363,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18180896",
@@ -394,9 +436,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6056,
+      "rank": 6393,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195665",
@@ -415,9 +457,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6057,
+      "rank": 6394,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18241223",
@@ -436,9 +478,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6058,
+      "rank": 6395,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18181887",
@@ -446,7 +488,7 @@
       "status": "pre_game",
       "player": "Max Klare",
       "stat": "Receiving Yards",
-      "line": "10.5",
+      "line": "9.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
       "startTimeCST": "12/20/26 03:25 PM CST",
@@ -457,9 +499,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6067,
+      "rank": 6422,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18195663",
@@ -478,9 +520,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6085,
+      "rank": 6423,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18241219",
@@ -499,9 +541,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6088,
+      "rank": 6426,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18181297",
@@ -520,9 +562,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6092,
+      "rank": 6436,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18179742",
@@ -541,9 +583,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6109,
+      "rank": 6454,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182192",
@@ -562,30 +604,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6115,
+      "rank": 6462,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18182193",
-      "playerId": "246591",
-      "status": "pre_game",
-      "player": "Tyler Higbee",
-      "stat": "Rec Targets",
-      "line": "5.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 03:25 PM CST",
-      "startTimeCST": "12/20/26 03:25 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Rams",
-      "teamCode": "LA",
-      "Opponent": "Dallas Cowboys",
-      "opponentCode": "DAL",
-      "rank": 6126,
-      "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18181634",
@@ -604,9 +625,30 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6127,
+      "rank": 6473,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18182193",
+      "playerId": "246591",
+      "status": "pre_game",
+      "player": "Tyler Higbee",
+      "stat": "Rec Targets",
+      "line": "5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6474,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182190",
@@ -625,9 +667,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6138,
+      "rank": 6486,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18180881",
@@ -646,9 +688,72 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6150,
+      "rank": 6504,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18181886",
+      "playerId": "246591",
+      "status": "pre_game",
+      "player": "Tyler Higbee",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6509,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262916",
+      "playerId": "260652",
+      "status": "pre_game",
+      "player": "Ethan Evans",
+      "stat": "Punts",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6514,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263284",
+      "playerId": "246551",
+      "status": "pre_game",
+      "player": "Kyren Williams",
+      "stat": "Rec Targets",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6516,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182191",
@@ -667,9 +772,30 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6172,
+      "rank": 6530,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18263285",
+      "playerId": "246590",
+      "status": "pre_game",
+      "player": "Tutu Atwell",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeCST": "12/20/26 03:25 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Dallas Cowboys",
+      "opponentCode": "DAL",
+      "rank": 6533,
+      "gameId": "205957",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18182189",
@@ -688,9 +814,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6176,
+      "rank": 6535,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18166275",
@@ -709,16 +835,16 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6183,
+      "rank": 6543,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18180863",
-      "playerId": "246590",
+      "projectionId": "18262533",
+      "playerId": "250314",
       "status": "pre_game",
-      "player": "Tutu Atwell",
-      "stat": "Receptions",
+      "player": "Matthew Stafford",
+      "stat": "Sacks Taken",
       "line": "1.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:25 PM CST",
@@ -730,9 +856,9 @@
       "teamCode": "LA",
       "Opponent": "Dallas Cowboys",
       "opponentCode": "DAL",
-      "rank": 6190,
+      "rank": 6554,
       "gameId": "205957",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }

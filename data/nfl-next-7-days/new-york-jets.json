@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-17T12:06:13.014Z",
-  "scrapedDate": "Thursday, December 17, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-18T12:05:38.778Z",
+  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1018,
-    "sourceCount": 7179,
-    "acceptedCount": 1018,
-    "excludedCount": 6161,
+    "count": 1112,
+    "sourceCount": 7594,
+    "acceptedCount": 1112,
+    "excludedCount": 6482,
     "rejectedCount": 0,
-    "publishedCount": 1018,
-    "providerFetchedAt": "2026-12-17T12:04:04.601Z",
+    "publishedCount": 1112,
+    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "New York Jets",
-  "totalProps": 40,
+  "totalProps": 47,
   "props": [
     {
       "projectionId": "18145207",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Geno Smith",
       "stat": "Pass Yards",
-      "line": "228.5",
+      "line": "227.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:05 PM CST",
       "startTimeCST": "12/20/26 03:05 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4895,
+      "rank": 5101,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262505",
+      "playerId": "320300",
+      "status": "pre_game",
+      "player": "Geno Smith",
+      "stat": "Passer Rating",
+      "line": "99.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5133,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234495",
@@ -58,9 +79,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4947,
+      "rank": 5156,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157959",
@@ -79,9 +100,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4953,
+      "rank": 5162,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145993",
@@ -100,9 +121,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4962,
+      "rank": 5172,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157988",
@@ -121,9 +142,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4982,
+      "rank": 5189,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158073",
@@ -142,16 +163,16 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 4994,
+      "rank": 5202,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18158048",
-      "playerId": "336565",
+      "projectionId": "18157887",
+      "playerId": "320300",
       "status": "pre_game",
-      "player": "Omar Cooper Jr.",
-      "stat": "Receiving Yards",
+      "player": "Geno Smith",
+      "stat": "Longest Completion",
       "line": "35.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:05 PM CST",
@@ -163,9 +184,30 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5006,
+      "rank": 5214,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18158048",
+      "playerId": "336565",
+      "status": "pre_game",
+      "player": "Omar Cooper Jr.",
+      "stat": "Receiving Yards",
+      "line": "34.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5215,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157961",
@@ -184,9 +226,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5022,
+      "rank": 5235,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157955",
@@ -194,7 +236,7 @@
       "status": "pre_game",
       "player": "Breece Hall",
       "stat": "Receiving Yards",
-      "line": "24.5",
+      "line": "23.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:05 PM CST",
       "startTimeCST": "12/20/26 03:05 PM CST",
@@ -205,9 +247,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5046,
+      "rank": 5271,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157918",
@@ -226,9 +268,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5058,
+      "rank": 5273,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234559",
@@ -247,9 +289,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5059,
+      "rank": 5274,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157979",
@@ -268,9 +310,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5060,
+      "rank": 5275,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158028",
@@ -289,9 +331,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5061,
+      "rank": 5276,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157928",
@@ -299,7 +341,7 @@
       "status": "pre_game",
       "player": "Geno Smith",
       "stat": "Pass Completions",
-      "line": "20.5",
+      "line": "20",
       "sport": "NFL",
       "startTime": "12/20/26 03:05 PM CST",
       "startTimeCST": "12/20/26 03:05 PM CST",
@@ -310,9 +352,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5067,
+      "rank": 5284,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234565",
@@ -331,9 +373,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5084,
+      "rank": 5297,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157893",
@@ -352,9 +394,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5095,
+      "rank": 5308,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158040",
@@ -373,9 +415,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5103,
+      "rank": 5318,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157897",
@@ -394,9 +436,30 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5107,
+      "rank": 5322,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18157900",
+      "playerId": "206316",
+      "status": "pre_game",
+      "player": "Breece Hall",
+      "stat": "Longest Rush",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5323,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18235177",
@@ -415,9 +478,30 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5128,
+      "rank": 5343,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18157885",
+      "playerId": "246573",
+      "status": "pre_game",
+      "player": "Mason Taylor",
+      "stat": "Longest Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5353,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157890",
@@ -425,7 +509,7 @@
       "status": "pre_game",
       "player": "Breece Hall",
       "stat": "Longest Reception",
-      "line": "12.5",
+      "line": "11.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:05 PM CST",
       "startTimeCST": "12/20/26 03:05 PM CST",
@@ -436,30 +520,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5129,
+      "rank": 5354,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18251449",
-      "playerId": "246573",
-      "status": "pre_game",
-      "player": "Mason Taylor",
-      "stat": "Longest Reception",
-      "line": "12.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 03:05 PM CST",
-      "startTimeCST": "12/20/26 03:05 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Jets",
-      "teamCode": "NYJ",
-      "Opponent": "Arizona Cardinals",
-      "opponentCode": "ARI",
-      "rank": 5137,
-      "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157980",
@@ -478,9 +541,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5140,
+      "rank": 5355,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18157984",
@@ -499,9 +562,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5141,
+      "rank": 5356,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158038",
@@ -520,9 +583,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5172,
+      "rank": 5390,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240083",
@@ -541,9 +604,51 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5191,
+      "rank": 5410,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18157925",
+      "playerId": "212432",
+      "status": "pre_game",
+      "player": "Braelon Allen",
+      "stat": "Longest Reception",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5411,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18157905",
+      "playerId": "320300",
+      "status": "pre_game",
+      "player": "Geno Smith",
+      "stat": "Longest Rush",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5419,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240081",
@@ -562,9 +667,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5214,
+      "rank": 5437,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18145185",
@@ -583,9 +688,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5215,
+      "rank": 5438,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234279",
@@ -604,9 +709,30 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5217,
+      "rank": 5440,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18240084",
+      "playerId": "336565",
+      "status": "pre_game",
+      "player": "Omar Cooper Jr.",
+      "stat": "Rec Targets",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5447,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234561",
@@ -625,16 +751,16 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5225,
+      "rank": 5450,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18240084",
-      "playerId": "336565",
+      "projectionId": "18262913",
+      "playerId": "260613",
       "status": "pre_game",
-      "player": "Omar Cooper Jr.",
-      "stat": "Rec Targets",
+      "player": "Austin McNamara",
+      "stat": "Punts",
       "line": "4",
       "sport": "NFL",
       "startTime": "12/20/26 03:05 PM CST",
@@ -646,30 +772,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5230,
+      "rank": 5455,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
-    },
-    {
-      "projectionId": "18240087",
-      "playerId": "206316",
-      "status": "pre_game",
-      "player": "Breece Hall",
-      "stat": "Rec Targets",
-      "line": "4",
-      "sport": "NFL",
-      "startTime": "12/20/26 03:05 PM CST",
-      "startTimeCST": "12/20/26 03:05 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Jets",
-      "teamCode": "NYJ",
-      "Opponent": "Arizona Cardinals",
-      "opponentCode": "ARI",
-      "rank": 5231,
-      "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234569",
@@ -688,9 +793,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5232,
+      "rank": 5456,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240086",
@@ -709,9 +814,30 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5247,
+      "rank": 5472,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18240087",
+      "playerId": "206316",
+      "status": "pre_game",
+      "player": "Breece Hall",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5473,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18165551",
@@ -730,9 +856,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5250,
+      "rank": 5476,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234464",
@@ -751,9 +877,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5258,
+      "rank": 5484,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18234977",
@@ -772,9 +898,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5264,
+      "rank": 5488,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240085",
@@ -793,9 +919,30 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5267,
+      "rank": 5492,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+    },
+    {
+      "projectionId": "18262528",
+      "playerId": "320300",
+      "status": "pre_game",
+      "player": "Geno Smith",
+      "stat": "Sacks Taken",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeCST": "12/20/26 03:05 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5494,
+      "gameId": "206115",
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18240082",
@@ -814,9 +961,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5270,
+      "rank": 5499,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
       "projectionId": "18158012",
@@ -835,17 +982,17 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5280,
+      "rank": 5509,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     },
     {
-      "projectionId": "18158030",
-      "playerId": "212432",
+      "projectionId": "18262926",
+      "playerId": "260613",
       "status": "pre_game",
-      "player": "Braelon Allen",
-      "stat": "Receptions",
-      "line": "1.5",
+      "player": "Austin McNamara",
+      "stat": "Punts Inside 20",
+      "line": "0.5",
       "sport": "NFL",
       "startTime": "12/20/26 03:05 PM CST",
       "startTimeCST": "12/20/26 03:05 PM CST",
@@ -856,9 +1003,9 @@
       "teamCode": "NYJ",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5283,
+      "rank": 5565,
       "gameId": "206115",
-      "providerFetchedAt": "2026-12-17T12:04:04.601Z"
+      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
     }
   ]
 }
