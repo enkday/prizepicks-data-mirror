@@ -1,32 +1,32 @@
 {
-  "scrapedAt": "2026-12-18T12:05:38.778Z",
-  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-19T12:06:04.782Z",
+  "scrapedDate": "Saturday, December 19, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1112,
-    "sourceCount": 7594,
-    "acceptedCount": 1112,
-    "excludedCount": 6482,
+    "count": 1265,
+    "sourceCount": 8830,
+    "acceptedCount": 1265,
+    "excludedCount": 7565,
     "rejectedCount": 0,
-    "publishedCount": 1112,
-    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
+    "publishedCount": 1265,
+    "providerFetchedAt": "2026-12-19T12:04:04.520Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Green Bay Packers",
-  "totalProps": 36,
+  "totalProps": 43,
   "props": [
     {
-      "projectionId": "18145205",
-      "playerId": "206301",
+      "projectionId": "18292906",
+      "playerId": "220586",
       "status": "pre_game",
-      "player": "Jordan Love",
-      "stat": "Pass Yards",
-      "line": "285.5",
+      "player": "Daniel Whelan",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4231,
+      "rank": 1393,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18145205",
+      "playerId": "206301",
+      "status": "pre_game",
+      "player": "Jordan Love",
+      "stat": "Pass Yards",
+      "line": "283.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 4980,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18262502",
@@ -58,9 +79,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4263,
+      "rank": 5013,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18145988",
@@ -79,9 +100,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4276,
+      "rank": 5024,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18145987",
@@ -100,9 +121,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4277,
+      "rank": 5025,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18199369",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Jordan Love",
       "stat": "Completion Percentage",
-      "line": "69.2",
+      "line": "67.2",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4293,
+      "rank": 5044,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18145360",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Josh Jacobs",
       "stat": "Rush Yards",
-      "line": "64.5",
+      "line": "65.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4294,
+      "rank": 5045,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152910",
@@ -163,9 +184,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4320,
+      "rank": 5072,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152804",
@@ -184,9 +205,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4349,
+      "rank": 5104,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152871",
@@ -194,7 +215,7 @@
       "status": "pre_game",
       "player": "Christian Watson",
       "stat": "Longest Reception",
-      "line": "28.5",
+      "line": "29.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -205,9 +226,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4378,
+      "rank": 5114,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152958",
@@ -226,9 +247,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4379,
+      "rank": 5136,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152884",
@@ -247,9 +268,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4399,
+      "rank": 5158,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18197017",
@@ -268,9 +289,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4402,
+      "rank": 5160,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152896",
@@ -278,27 +299,6 @@
       "status": "pre_game",
       "player": "Josh Jacobs",
       "stat": "Receiving Yards",
-      "line": "19.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 4420,
-      "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
-    },
-    {
-      "projectionId": "18199742",
-      "playerId": "206303",
-      "status": "pre_game",
-      "player": "Josh Jacobs",
-      "stat": "Rush Yards in First 5 Attempts",
       "line": "18.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -310,9 +310,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4437,
+      "rank": 5199,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152942",
@@ -320,6 +320,27 @@
       "status": "pre_game",
       "player": "Josh Jacobs",
       "stat": "Rush Attempts",
+      "line": "18.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5200,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18199742",
+      "playerId": "206303",
+      "status": "pre_game",
+      "player": "Josh Jacobs",
+      "stat": "Rush Yards in First 5 Attempts",
       "line": "17.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -331,9 +352,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4438,
+      "rank": 5202,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152826",
@@ -352,9 +373,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4448,
+      "rank": 5212,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18198347",
@@ -362,6 +383,27 @@
       "status": "pre_game",
       "player": "Jonnu Smith",
       "stat": "Receiving Yards",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5213,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18152941",
+      "playerId": "246578",
+      "status": "pre_game",
+      "player": "Savion Williams",
+      "stat": "Longest Reception",
       "line": "14.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -373,17 +415,17 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4452,
+      "rank": 5216,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
-      "projectionId": "18152941",
-      "playerId": "246578",
+      "projectionId": "18309057",
+      "playerId": "210337",
       "status": "pre_game",
-      "player": "Savion Williams",
-      "stat": "Longest Reception",
-      "line": "13.5",
+      "player": "Christian Watson",
+      "stat": "Yards on First Reception",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -394,9 +436,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4462,
+      "rank": 5243,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18240142",
@@ -415,9 +457,30 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4474,
+      "rank": 5247,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18309058",
+      "playerId": "246577",
+      "status": "pre_game",
+      "player": "Matthew Golden",
+      "stat": "Yards on First Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5250,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152885",
@@ -436,9 +499,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4478,
+      "rank": 5252,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18240064",
@@ -457,9 +520,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4494,
+      "rank": 5283,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152947",
@@ -467,7 +530,7 @@
       "status": "pre_game",
       "player": "Savion Williams",
       "stat": "Rush Yards",
-      "line": "7.5",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -478,9 +541,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4500,
+      "rank": 5285,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18240062",
@@ -499,9 +562,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4501,
+      "rank": 5294,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18244795",
@@ -520,9 +583,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4502,
+      "rank": 5295,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18199377",
@@ -541,9 +604,30 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4507,
+      "rank": 5301,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18258091",
+      "playerId": "216879",
+      "status": "pre_game",
+      "player": "Chris Brooks",
+      "stat": "Receiving Yards",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5302,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152827",
@@ -562,9 +646,30 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4510,
+      "rank": 5306,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18258097",
+      "playerId": "216879",
+      "status": "pre_game",
+      "player": "Chris Brooks",
+      "stat": "Rush Yards",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5314,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18240065",
@@ -583,9 +688,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4529,
+      "rank": 5342,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18199741",
@@ -593,7 +698,7 @@
       "status": "pre_game",
       "player": "Josh Jacobs",
       "stat": "Rush Yards Per Carry",
-      "line": "3.7",
+      "line": "3.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -604,9 +709,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4530,
+      "rank": 5354,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18240066",
@@ -625,9 +730,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4543,
+      "rank": 5356,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18262909",
@@ -646,9 +751,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4549,
+      "rank": 5362,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18203889",
@@ -667,9 +772,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4550,
+      "rank": 5367,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18240063",
@@ -688,9 +793,30 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4563,
+      "rank": 5385,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18301811",
+      "playerId": "206301",
+      "status": "pre_game",
+      "player": "Jordan Love",
+      "stat": "Pass TDs",
+      "line": "2",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5386,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18145183",
@@ -709,30 +835,9 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4568,
+      "rank": 5391,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
-    },
-    {
-      "projectionId": "18261192",
-      "playerId": "339836",
-      "status": "pre_game",
-      "player": "Jonnu Smith",
-      "stat": "Receptions",
-      "line": "1.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Green Bay Packers",
-      "teamCode": "GB",
-      "Opponent": "Miami Dolphins",
-      "opponentCode": "MIA",
-      "rank": 4582,
-      "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18152810",
@@ -751,16 +856,16 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4608,
+      "rank": 5443,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
-      "projectionId": "18262923",
-      "playerId": "220586",
+      "projectionId": "18288429",
+      "playerId": "246577",
       "status": "pre_game",
-      "player": "Daniel Whelan",
-      "stat": "Punts Inside 20",
+      "player": "Matthew Golden",
+      "stat": "Anytime TDs",
       "line": "0.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -772,9 +877,51 @@
       "teamCode": "GB",
       "Opponent": "Miami Dolphins",
       "opponentCode": "MIA",
-      "rank": 4616,
+      "rank": 5453,
       "gameId": "205954",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18295740",
+      "playerId": "215413",
+      "status": "pre_game",
+      "player": "Bo Melton",
+      "stat": "Receptions",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5466,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18295743",
+      "playerId": "215413",
+      "status": "pre_game",
+      "player": "Bo Melton",
+      "stat": "Receiving Yards",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Green Bay Packers",
+      "teamCode": "GB",
+      "Opponent": "Miami Dolphins",
+      "opponentCode": "MIA",
+      "rank": 5467,
+      "gameId": "205954",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     }
   ]
 }

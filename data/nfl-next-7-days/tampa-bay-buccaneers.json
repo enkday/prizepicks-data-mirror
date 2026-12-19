@@ -1,32 +1,32 @@
 {
-  "scrapedAt": "2026-12-18T12:05:38.778Z",
-  "scrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-19T12:06:04.782Z",
+  "scrapedDate": "Saturday, December 19, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1112,
-    "sourceCount": 7594,
-    "acceptedCount": 1112,
-    "excludedCount": 6482,
+    "count": 1265,
+    "sourceCount": 8830,
+    "acceptedCount": 1265,
+    "excludedCount": 7565,
     "rejectedCount": 0,
-    "publishedCount": 1112,
-    "providerFetchedAt": "2026-12-18T12:04:27.802Z",
+    "publishedCount": 1265,
+    "providerFetchedAt": "2026-12-19T12:04:04.520Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Tampa Bay Buccaneers",
-  "totalProps": 35,
+  "totalProps": 40,
   "props": [
     {
-      "projectionId": "18145200",
-      "playerId": "211073",
+      "projectionId": "18292904",
+      "playerId": "260612",
       "status": "pre_game",
-      "player": "Baker Mayfield",
-      "stat": "Pass Yards",
-      "line": "233.5",
+      "player": "Riley Dixon",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2794,
+      "rank": 1392,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18145200",
+      "playerId": "211073",
+      "status": "pre_game",
+      "player": "Baker Mayfield",
+      "stat": "Pass Yards",
+      "line": "234.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3232,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18262497",
@@ -58,9 +79,30 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2826,
+      "rank": 3265,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18245764",
+      "playerId": "211073",
+      "status": "pre_game",
+      "player": "Baker Mayfield",
+      "stat": "Completion Percentage",
+      "line": "65.1",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3289,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18257326",
@@ -79,9 +121,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2848,
+      "rank": 3290,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18145978",
@@ -100,9 +142,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2886,
+      "rank": 3324,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147522",
@@ -121,9 +163,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2889,
+      "rank": 3329,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147370",
@@ -142,9 +184,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2916,
+      "rank": 3357,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147350",
@@ -163,9 +205,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2925,
+      "rank": 3366,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147490",
@@ -184,9 +226,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2929,
+      "rank": 3368,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18257093",
@@ -205,30 +247,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2977,
+      "rank": 3415,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
-    },
-    {
-      "projectionId": "18270573",
-      "playerId": "278049",
-      "status": "pre_game",
-      "player": "Josh Williams",
-      "stat": "Rush Yards",
-      "line": "21.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Tampa Bay Buccaneers",
-      "teamCode": "TB",
-      "Opponent": "New Orleans Saints",
-      "opponentCode": "NO",
-      "rank": 2988,
-      "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147484",
@@ -236,6 +257,48 @@
       "status": "pre_game",
       "player": "Ted Hurst III",
       "stat": "Longest Reception",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3423,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18270573",
+      "playerId": "278049",
+      "status": "pre_game",
+      "player": "Josh Williams",
+      "stat": "Rush Yards",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3425,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18257465",
+      "playerId": "216822",
+      "status": "pre_game",
+      "player": "Sean Tucker",
+      "stat": "Rush Yards in First 5 Attempts",
       "line": "20.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -247,9 +310,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2989,
+      "rank": 3430,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147523",
@@ -257,7 +320,7 @@
       "status": "pre_game",
       "player": "Baker Mayfield",
       "stat": "Pass Completions",
-      "line": "20.5",
+      "line": "20",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -268,9 +331,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2990,
+      "rank": 3431,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147337",
@@ -289,9 +352,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3023,
+      "rank": 3465,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18145176",
@@ -310,37 +373,16 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3031,
+      "rank": 3473,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
-      "projectionId": "18257117",
-      "playerId": "212166",
+      "projectionId": "18147360",
+      "playerId": "210869",
       "status": "pre_game",
-      "player": "Jalen McMillan",
-      "stat": "Receiving Yards",
-      "line": "16.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Tampa Bay Buccaneers",
-      "teamCode": "TB",
-      "Opponent": "New Orleans Saints",
-      "opponentCode": "NO",
-      "rank": 3032,
-      "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
-    },
-    {
-      "projectionId": "18257971",
-      "playerId": "216822",
-      "status": "pre_game",
-      "player": "Sean Tucker",
-      "stat": "Rush Attempts",
+      "player": "Cade Otton",
+      "stat": "Longest Reception",
       "line": "15.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -352,9 +394,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3036,
+      "rank": 3477,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18284764",
@@ -373,16 +415,16 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3037,
+      "rank": 3479,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
-      "projectionId": "18147360",
-      "playerId": "210869",
+      "projectionId": "18257117",
+      "playerId": "212166",
       "status": "pre_game",
-      "player": "Cade Otton",
-      "stat": "Longest Reception",
+      "player": "Jalen McMillan",
+      "stat": "Receiving Yards",
       "line": "14.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -394,9 +436,30 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3039,
+      "rank": 3495,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18270607",
+      "playerId": "278049",
+      "status": "pre_game",
+      "player": "Josh Williams",
+      "stat": "Receiving Yards",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3511,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18257130",
@@ -415,9 +478,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3073,
+      "rank": 3516,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18259495",
@@ -425,7 +488,7 @@
       "status": "pre_game",
       "player": "Jalen McMillan",
       "stat": "Longest Reception",
-      "line": "12.5",
+      "line": "11.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -436,16 +499,16 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3074,
+      "rank": 3521,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
-      "projectionId": "18270607",
-      "playerId": "278049",
+      "projectionId": "18302511",
+      "playerId": "246561",
       "status": "pre_game",
-      "player": "Josh Williams",
-      "stat": "Receiving Yards",
+      "player": "Emeka Egbuka",
+      "stat": "Yards on First Reception",
       "line": "10.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
@@ -457,9 +520,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3086,
+      "rank": 3530,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18164555",
@@ -478,9 +541,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3119,
+      "rank": 3567,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18258313",
@@ -499,9 +562,30 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3123,
+      "rank": 3570,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18281549",
+      "playerId": "278049",
+      "status": "pre_game",
+      "player": "Josh Williams",
+      "stat": "Longest Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3573,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18263298",
@@ -520,17 +604,17 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3136,
+      "rank": 3588,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
-      "projectionId": "18281549",
-      "playerId": "278049",
+      "projectionId": "18245765",
+      "playerId": "211073",
       "status": "pre_game",
-      "player": "Josh Williams",
-      "stat": "Longest Reception",
-      "line": "7.5",
+      "player": "Baker Mayfield",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "6.5",
       "sport": "NFL",
       "startTime": "12/20/26 12:00 PM CST",
       "startTimeCST": "12/20/26 12:00 PM CST",
@@ -541,9 +625,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3137,
+      "rank": 3597,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18263296",
@@ -562,9 +646,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3162,
+      "rank": 3618,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18263300",
@@ -583,9 +667,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3163,
+      "rank": 3619,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18263297",
@@ -604,9 +688,30 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3177,
+      "rank": 3634,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18257466",
+      "playerId": "216822",
+      "status": "pre_game",
+      "player": "Sean Tucker",
+      "stat": "Rush Yards Per Carry",
+      "line": "4.1",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3648,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18262903",
@@ -625,9 +730,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3181,
+      "rank": 3650,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18263299",
@@ -646,9 +751,30 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3224,
+      "rank": 3694,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+    },
+    {
+      "projectionId": "18307837",
+      "playerId": "278049",
+      "status": "pre_game",
+      "player": "Josh Williams",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeCST": "12/20/26 12:00 PM CST",
+      "startDateCST": "2026-12-20",
+      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tampa Bay Buccaneers",
+      "teamCode": "TB",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 3700,
+      "gameId": "205951",
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18262520",
@@ -667,9 +793,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3229,
+      "rank": 3701,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18147449",
@@ -688,9 +814,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3236,
+      "rank": 3709,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18261878",
@@ -709,9 +835,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3243,
+      "rank": 3716,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     },
     {
       "projectionId": "18257825",
@@ -730,30 +856,9 @@
       "teamCode": "TB",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3275,
+      "rank": 3756,
       "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
-    },
-    {
-      "projectionId": "18262922",
-      "playerId": "260612",
-      "status": "pre_game",
-      "player": "Riley Dixon",
-      "stat": "Punts Inside 20",
-      "line": "0.5",
-      "sport": "NFL",
-      "startTime": "12/20/26 12:00 PM CST",
-      "startTimeCST": "12/20/26 12:00 PM CST",
-      "startDateCST": "2026-12-20",
-      "startTimeIso": "2026-12-20T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Tampa Bay Buccaneers",
-      "teamCode": "TB",
-      "Opponent": "New Orleans Saints",
-      "opponentCode": "NO",
-      "rank": 3278,
-      "gameId": "205951",
-      "providerFetchedAt": "2026-12-18T12:04:27.802Z"
+      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
     }
   ]
 }

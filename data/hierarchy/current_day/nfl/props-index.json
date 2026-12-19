@@ -1,0 +1,48 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "150a365c6736a63fc5d2bb5c5d81c12207fceb650aa103e897711d38300def51",
+  "sourceScrapedAt": "2026-12-19T12:06:04.782Z",
+  "sourceScrapedDate": "Saturday, December 19, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-19",
+  "completeness": "reported",
+  "sport": "NFL",
+  "sportSlug": "nfl",
+  "dayBranch": "current_day",
+  "gameCount": 2,
+  "propCount": 195,
+  "games": [
+    {
+      "gameId": "205507",
+      "slate": "Late",
+      "startTime": "12/19/26 04:00 PM CST",
+      "startTimeIso": "2026-12-19T16:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Philadelphia Eagles",
+        "Seattle Seahawks"
+      ],
+      "propCount": 88,
+      "path": "/data/hierarchy/current_day/nfl/props-by-game/205507.json"
+    },
+    {
+      "gameId": "205948",
+      "slate": "Late",
+      "startTime": "12/19/26 07:20 PM CST",
+      "startTimeIso": "2026-12-19T19:20:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Buffalo Bills",
+        "Chicago Bears"
+      ],
+      "propCount": 107,
+      "path": "/data/hierarchy/current_day/nfl/props-by-game/205948.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "late",
+      "propCount": 195,
+      "path": "/data/hierarchy/current_day/nfl/props-by-slate/late.json"
+    }
+  ]
+}

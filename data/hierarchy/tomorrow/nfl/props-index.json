@@ -1,47 +1,182 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "539659d3255a88eafacdabae00d051969c55811e98b40ef2c0bb18803a90601f",
-  "sourceScrapedAt": "2026-12-18T12:05:38.778Z",
-  "sourceScrapedDate": "Friday, December 18, 2026 at 06:05 AM CST",
-  "observedDate": "2026-12-19",
+  "sourcePayloadHash": "150a365c6736a63fc5d2bb5c5d81c12207fceb650aa103e897711d38300def51",
+  "sourceScrapedAt": "2026-12-19T12:06:04.782Z",
+  "sourceScrapedDate": "Saturday, December 19, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-20",
   "completeness": "reported",
   "sport": "NFL",
   "sportSlug": "nfl",
   "dayBranch": "tomorrow",
-  "gameCount": 2,
-  "propCount": 193,
+  "gameCount": 12,
+  "propCount": 980,
   "games": [
     {
-      "gameId": "205507",
-      "slate": "Late",
-      "startTime": "12/19/26 04:00 PM CST",
-      "startTimeIso": "2026-12-19T16:00:00-06:00",
+      "gameId": "205949",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Philadelphia Eagles",
-        "Seattle Seahawks"
+        "Houston Texans",
+        "Jacksonville Jaguars"
       ],
       "propCount": 87,
-      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205507.json"
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205949.json"
     },
     {
-      "gameId": "205948",
-      "slate": "Late",
-      "startTime": "12/19/26 07:20 PM CST",
-      "startTimeIso": "2026-12-19T19:20:00-06:00",
+      "gameId": "205950",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Buffalo Bills",
-        "Chicago Bears"
+        "Baltimore Ravens",
+        "Pittsburgh Steelers"
       ],
-      "propCount": 106,
-      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205948.json"
+      "propCount": 94,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205950.json"
+    },
+    {
+      "gameId": "205951",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "New Orleans Saints",
+        "Tampa Bay Buccaneers"
+      ],
+      "propCount": 79,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205951.json"
+    },
+    {
+      "gameId": "205952",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Carolina Panthers",
+        "Cincinnati Bengals"
+      ],
+      "propCount": 95,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205952.json"
+    },
+    {
+      "gameId": "205953",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Cleveland Browns",
+        "New York Giants"
+      ],
+      "propCount": 71,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205953.json"
+    },
+    {
+      "gameId": "205954",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Green Bay Packers",
+        "Miami Dolphins"
+      ],
+      "propCount": 72,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205954.json"
+    },
+    {
+      "gameId": "205955",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Atlanta Falcons",
+        "Washington Commanders"
+      ],
+      "propCount": 77,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205955.json"
+    },
+    {
+      "gameId": "206114",
+      "slate": "Early",
+      "startTime": "12/20/26 12:00 PM CST",
+      "startTimeIso": "2026-12-20T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Indianapolis Colts",
+        "Tennessee Titans"
+      ],
+      "propCount": 86,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/206114.json"
+    },
+    {
+      "gameId": "206115",
+      "slate": "Late",
+      "startTime": "12/20/26 03:05 PM CST",
+      "startTimeIso": "2026-12-20T15:05:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Arizona Cardinals",
+        "New York Jets"
+      ],
+      "propCount": 81,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/206115.json"
+    },
+    {
+      "gameId": "205956",
+      "slate": "Late",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeIso": "2026-12-20T15:25:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Denver Broncos",
+        "Las Vegas Raiders"
+      ],
+      "propCount": 81,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205956.json"
+    },
+    {
+      "gameId": "205957",
+      "slate": "Late",
+      "startTime": "12/20/26 03:25 PM CST",
+      "startTimeIso": "2026-12-20T15:25:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Dallas Cowboys",
+        "Los Angeles Rams"
+      ],
+      "propCount": 79,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/205957.json"
+    },
+    {
+      "gameId": "206183",
+      "slate": "Late",
+      "startTime": "12/20/26 07:20 PM CST",
+      "startTimeIso": "2026-12-20T19:20:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Detroit Lions",
+        "Minnesota Vikings"
+      ],
+      "propCount": 78,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/206183.json"
     }
   ],
   "slates": [
     {
+      "slate": "early",
+      "propCount": 661,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-slate/early.json"
+    },
+    {
       "slate": "late",
-      "propCount": 193,
+      "propCount": 319,
       "path": "/data/hierarchy/tomorrow/nfl/props-by-slate/late.json"
     }
   ]
