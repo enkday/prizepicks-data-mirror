@@ -1,0 +1,35 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "3d1a9684f3051dcdc3dd61dca7cfb7cf71363e2ea4c1122046b50f217b1f716f",
+  "sourceScrapedAt": "2026-12-20T12:06:05.445Z",
+  "sourceScrapedDate": "Sunday, December 20, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-21",
+  "completeness": "reported",
+  "sport": "NCAAF",
+  "sportSlug": "ncaaf",
+  "dayBranch": "tomorrow",
+  "gameCount": 1,
+  "propCount": 35,
+  "games": [
+    {
+      "gameId": "207860",
+      "slate": "Early",
+      "startTime": "12/21/26 01:30 PM CST",
+      "startTimeIso": "2026-12-21T13:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Texas State Bobcats",
+        "Western Michigan Broncos"
+      ],
+      "propCount": 35,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207860.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "early",
+      "propCount": 35,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/early.json"
+    }
+  ]
+}

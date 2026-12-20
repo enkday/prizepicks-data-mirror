@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-19T12:06:04.782Z",
-  "scrapedDate": "Saturday, December 19, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-20T12:06:05.445Z",
+  "scrapedDate": "Sunday, December 20, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1265,
-    "sourceCount": 8830,
-    "acceptedCount": 1265,
-    "excludedCount": 7565,
+    "count": 1120,
+    "sourceCount": 8420,
+    "acceptedCount": 1120,
+    "excludedCount": 7300,
     "rejectedCount": 0,
-    "publishedCount": 1265,
-    "providerFetchedAt": "2026-12-19T12:04:04.520Z",
+    "publishedCount": 1120,
+    "providerFetchedAt": "2026-12-20T12:04:03.990Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "New England Patriots",
-  "totalProps": 41,
+  "totalProps": 44,
   "props": [
     {
       "projectionId": "18151577",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Tommy DeVito",
       "stat": "Pass Yards",
-      "line": "166.5",
+      "line": "162.5",
       "sport": "NFL",
       "startTime": "12/21/26 07:15 PM CST",
       "startTimeCST": "12/21/26 07:15 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8297,
+      "rank": 7778,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18308186",
@@ -58,9 +58,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8343,
+      "rank": 7822,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18287100",
@@ -79,9 +79,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8356,
+      "rank": 7839,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18145369",
@@ -100,30 +100,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8377,
+      "rank": 7859,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
-    },
-    {
-      "projectionId": "18151694",
-      "playerId": "337248",
-      "status": "pre_game",
-      "player": "Tommy DeVito",
-      "stat": "Pass Attempts",
-      "line": "29.5",
-      "sport": "NFL",
-      "startTime": "12/21/26 07:15 PM CST",
-      "startTimeCST": "12/21/26 07:15 PM CST",
-      "startDateCST": "2026-12-21",
-      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New England Patriots",
-      "teamCode": "NE",
-      "Opponent": "Kansas City Chiefs",
-      "opponentCode": "KC",
-      "rank": 8431,
-      "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151788",
@@ -142,9 +121,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8436,
+      "rank": 7916,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151806",
@@ -163,9 +142,30 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8438,
+      "rank": 7918,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
+    },
+    {
+      "projectionId": "18151694",
+      "playerId": "337248",
+      "status": "pre_game",
+      "player": "Tommy DeVito",
+      "stat": "Pass Attempts",
+      "line": "28.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New England Patriots",
+      "teamCode": "NE",
+      "Opponent": "Kansas City Chiefs",
+      "opponentCode": "KC",
+      "rank": 7931,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151601",
@@ -184,9 +184,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8455,
+      "rank": 7936,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151826",
@@ -205,9 +205,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8456,
+      "rank": 7937,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151837",
@@ -226,9 +226,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8472,
+      "rank": 7953,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151664",
@@ -247,9 +247,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8518,
+      "rank": 8001,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151676",
@@ -268,9 +268,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8520,
+      "rank": 8003,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151645",
@@ -289,16 +289,16 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8524,
+      "rank": 8007,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
-      "projectionId": "18171965",
-      "playerId": "210968",
+      "projectionId": "18327139",
+      "playerId": "246546",
       "status": "pre_game",
-      "player": "Rhamondre Stevenson",
-      "stat": "Rush Yards in First 5 Attempts",
+      "player": "TreVeyon Henderson",
+      "stat": "Rush Yards",
       "line": "17.5",
       "sport": "NFL",
       "startTime": "12/21/26 07:15 PM CST",
@@ -310,9 +310,30 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8528,
+      "rank": 8011,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
+    },
+    {
+      "projectionId": "18171965",
+      "playerId": "210968",
+      "status": "pre_game",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New England Patriots",
+      "teamCode": "NE",
+      "Opponent": "Kansas City Chiefs",
+      "opponentCode": "KC",
+      "rank": 8016,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18287104",
@@ -331,9 +352,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8532,
+      "rank": 8018,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151777",
@@ -352,9 +373,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8533,
+      "rank": 8019,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151641",
@@ -373,9 +394,30 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8539,
+      "rank": 8025,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
+    },
+    {
+      "projectionId": "18151813",
+      "playerId": "337248",
+      "status": "pre_game",
+      "player": "Tommy DeVito",
+      "stat": "Rush Yards",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New England Patriots",
+      "teamCode": "NE",
+      "Opponent": "Kansas City Chiefs",
+      "opponentCode": "KC",
+      "rank": 8028,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151656",
@@ -394,9 +436,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8567,
+      "rank": 8052,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151738",
@@ -415,30 +457,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8568,
+      "rank": 8053,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
-    },
-    {
-      "projectionId": "18151813",
-      "playerId": "337248",
-      "status": "pre_game",
-      "player": "Tommy DeVito",
-      "stat": "Rush Yards",
-      "line": "13.5",
-      "sport": "NFL",
-      "startTime": "12/21/26 07:15 PM CST",
-      "startTimeCST": "12/21/26 07:15 PM CST",
-      "startDateCST": "2026-12-21",
-      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New England Patriots",
-      "teamCode": "NE",
-      "Opponent": "Kansas City Chiefs",
-      "opponentCode": "KC",
-      "rank": 8569,
-      "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151575",
@@ -457,9 +478,51 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8576,
+      "rank": 8060,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
+    },
+    {
+      "projectionId": "18151732",
+      "playerId": "210968",
+      "status": "pre_game",
+      "player": "Rhamondre Stevenson",
+      "stat": "Longest Rush",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New England Patriots",
+      "teamCode": "NE",
+      "Opponent": "Kansas City Chiefs",
+      "opponentCode": "KC",
+      "rank": 8068,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
+    },
+    {
+      "projectionId": "18151770",
+      "playerId": "210968",
+      "status": "pre_game",
+      "player": "Rhamondre Stevenson",
+      "stat": "Longest Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New England Patriots",
+      "teamCode": "NE",
+      "Opponent": "Kansas City Chiefs",
+      "opponentCode": "KC",
+      "rank": 8074,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18309083",
@@ -478,9 +541,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8591,
+      "rank": 8078,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18165550",
@@ -499,9 +562,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8633,
+      "rank": 8132,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18309082",
@@ -520,9 +583,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8636,
+      "rank": 8135,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18287101",
@@ -541,9 +604,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8675,
+      "rank": 8197,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18195403",
@@ -562,9 +625,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8683,
+      "rank": 8215,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18182224",
@@ -583,9 +646,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8694,
+      "rank": 8226,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18287319",
@@ -604,9 +667,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8696,
+      "rank": 8228,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18309081",
@@ -625,9 +688,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8698,
+      "rank": 8230,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18182222",
@@ -646,9 +709,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8702,
+      "rank": 8246,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18182225",
@@ -667,9 +730,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8703,
+      "rank": 8247,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18308188",
@@ -688,30 +751,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8704,
+      "rank": 8248,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
-    },
-    {
-      "projectionId": "18171964",
-      "playerId": "210968",
-      "status": "pre_game",
-      "player": "Rhamondre Stevenson",
-      "stat": "Rush Yards Per Carry",
-      "line": "3.5",
-      "sport": "NFL",
-      "startTime": "12/21/26 07:15 PM CST",
-      "startTimeCST": "12/21/26 07:15 PM CST",
-      "startDateCST": "2026-12-21",
-      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New England Patriots",
-      "teamCode": "NE",
-      "Opponent": "Kansas City Chiefs",
-      "opponentCode": "KC",
-      "rank": 8721,
-      "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18182220",
@@ -730,9 +772,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8725,
+      "rank": 8268,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18182223",
@@ -751,9 +793,30 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8726,
+      "rank": 8269,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
+    },
+    {
+      "projectionId": "18171964",
+      "playerId": "210968",
+      "status": "pre_game",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Yards Per Carry",
+      "line": "3.3",
+      "sport": "NFL",
+      "startTime": "12/21/26 07:15 PM CST",
+      "startTimeCST": "12/21/26 07:15 PM CST",
+      "startDateCST": "2026-12-21",
+      "startTimeIso": "2026-12-21T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New England Patriots",
+      "teamCode": "NE",
+      "Opponent": "Kansas City Chiefs",
+      "opponentCode": "KC",
+      "rank": 8290,
+      "gameId": "206407",
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18151959",
@@ -772,9 +835,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8738,
+      "rank": 8291,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18163924",
@@ -793,9 +856,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8740,
+      "rank": 8293,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18182221",
@@ -814,9 +877,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8741,
+      "rank": 8294,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18159659",
@@ -835,9 +898,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8750,
+      "rank": 8304,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18159665",
@@ -856,9 +919,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8820,
+      "rank": 8390,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     },
     {
       "projectionId": "18195131",
@@ -877,9 +940,9 @@
       "teamCode": "NE",
       "Opponent": "Kansas City Chiefs",
       "opponentCode": "KC",
-      "rank": 8827,
+      "rank": 8397,
       "gameId": "206407",
-      "providerFetchedAt": "2026-12-19T12:04:04.520Z"
+      "providerFetchedAt": "2026-12-20T12:04:03.990Z"
     }
   ]
 }
