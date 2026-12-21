@@ -1,35 +1,66 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "3d1a9684f3051dcdc3dd61dca7cfb7cf71363e2ea4c1122046b50f217b1f716f",
-  "sourceScrapedAt": "2026-12-20T12:06:05.445Z",
-  "sourceScrapedDate": "Sunday, December 20, 2026 at 06:06 AM CST",
-  "observedDate": "2026-12-21",
+  "sourcePayloadHash": "964a5b33fea5ffa36af2a73342ae035629eae22ebc90f04cdb4d598feef1b94b",
+  "sourceScrapedAt": "2026-12-21T12:06:29.257Z",
+  "sourceScrapedDate": "Monday, December 21, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-22",
   "completeness": "reported",
   "sport": "NCAAF",
   "sportSlug": "ncaaf",
   "dayBranch": "tomorrow",
-  "gameCount": 1,
-  "propCount": 35,
+  "gameCount": 3,
+  "propCount": 55,
   "games": [
     {
-      "gameId": "207860",
+      "gameId": "207861",
       "slate": "Early",
-      "startTime": "12/21/26 01:30 PM CST",
-      "startTimeIso": "2026-12-21T13:30:00-06:00",
+      "startTime": "12/22/26 12:30 PM CST",
+      "startTimeIso": "2026-12-22T12:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Texas State Bobcats",
-        "Western Michigan Broncos"
+        "Delaware Blue Hens",
+        "Miami (OH) RedHawks"
       ],
-      "propCount": 35,
-      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207860.json"
+      "propCount": 17,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207861.json"
+    },
+    {
+      "gameId": "207862",
+      "slate": "Late",
+      "startTime": "12/22/26 04:00 PM CST",
+      "startTimeIso": "2026-12-22T16:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Georgia Southern Eagles",
+        "Toledo Rockets"
+      ],
+      "propCount": 14,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207862.json"
+    },
+    {
+      "gameId": "206586",
+      "slate": "Late",
+      "startTime": "12/22/26 07:30 PM CST",
+      "startTimeIso": "2026-12-22T19:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Arizona State Sun Devils",
+        "Washington Huskies"
+      ],
+      "propCount": 24,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/206586.json"
     }
   ],
   "slates": [
     {
       "slate": "early",
-      "propCount": 35,
+      "propCount": 17,
       "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/early.json"
+    },
+    {
+      "slate": "late",
+      "propCount": 38,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/late.json"
     }
   ]
 }
