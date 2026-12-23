@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-22T12:05:38.609Z",
-  "scrapedDate": "Tuesday, December 22, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-23T12:06:30.667Z",
+  "scrapedDate": "Wednesday, December 23, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 426,
-    "sourceCount": 4306,
-    "acceptedCount": 426,
-    "excludedCount": 3880,
+    "count": 864,
+    "sourceCount": 6542,
+    "acceptedCount": 864,
+    "excludedCount": 5678,
     "rejectedCount": 0,
-    "publishedCount": 426,
-    "providerFetchedAt": "2026-12-22T12:04:25.606Z",
+    "publishedCount": 864,
+    "providerFetchedAt": "2026-12-23T12:04:21.604Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Miami Dolphins",
-  "totalProps": 8,
+  "totalProps": 11,
   "props": [
     {
       "projectionId": "18388158",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Malik Willis",
       "stat": "Pass Yards",
-      "line": "180.5",
+      "line": "185.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2585,
+      "rank": 3656,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18389786",
@@ -58,9 +58,9 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2603,
+      "rank": 3690,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18388551",
@@ -79,9 +79,9 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2612,
+      "rank": 3703,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18389756",
@@ -89,7 +89,7 @@
       "status": "pre_game",
       "player": "Chris Bell",
       "stat": "Receiving Yards",
-      "line": "30.5",
+      "line": "31.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -100,9 +100,9 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2620,
+      "rank": 3719,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18388143",
@@ -121,9 +121,30 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2621,
+      "rank": 3722,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18441402",
+      "playerId": "320301",
+      "status": "pre_game",
+      "player": "Malik Willis",
+      "stat": "Pass Attempts",
+      "line": "28.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 3739,
+      "gameId": "207137",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18389796",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Greg Dulcich",
       "stat": "Receiving Yards",
-      "line": "26.5",
+      "line": "27.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -142,9 +163,30 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2630,
+      "rank": 3740,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18441409",
+      "playerId": "320301",
+      "status": "pre_game",
+      "player": "Malik Willis",
+      "stat": "Pass Completions",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 3771,
+      "gameId": "207137",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18389737",
@@ -152,7 +194,7 @@
       "status": "pre_game",
       "player": "Ollie Gordon II",
       "stat": "Receiving Yards",
-      "line": "13.5",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -163,9 +205,9 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2645,
+      "rank": 3786,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18389759",
@@ -184,9 +226,30 @@
       "teamCode": "MIA",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 2646,
+      "rank": 3787,
       "gameId": "207137",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18442492",
+      "playerId": "273240",
+      "status": "pre_game",
+      "player": "Greg Dulcich",
+      "stat": "Receptions",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami Dolphins",
+      "teamCode": "MIA",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 3823,
+      "gameId": "207137",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     }
   ]
 }

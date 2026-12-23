@@ -1,22 +1,46 @@
 [
   {
-    "gameId": "206587",
-    "sport": "NCAAF",
-    "startTime": "12/23/26 01:00 PM CST",
-    "startTimeIso": "2026-12-23T13:00:00-06:00",
+    "gameId": "206702",
+    "sport": "NFL",
+    "startTime": "12/24/26 07:15 PM CST",
+    "startTimeIso": "2026-12-24T19:15:00-06:00",
     "teams": [
-      "Jacksonville State Gamecocks",
-      "Louisiana Ragin' Cajuns"
+      "Houston Texans",
+      "Philadelphia Eagles"
+    ],
+    "slate": "Late",
+    "dayBranch": "tomorrow",
+    "startTimeObservations": [
+      "2026-12-24T19:15:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Houston Texans",
+        "Philadelphia Eagles"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207865",
+    "sport": "NCAAF",
+    "startTime": "12/24/26 01:30 PM CST",
+    "startTimeIso": "2026-12-24T13:30:00-06:00",
+    "teams": [
+      "Tulane Green Wave",
+      "Wyoming Cowboys"
     ],
     "slate": "Early",
     "dayBranch": "tomorrow",
     "startTimeObservations": [
-      "2026-12-23T13:00:00-06:00"
+      "2026-12-24T13:30:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Jacksonville State Gamecocks",
-        "Louisiana Ragin' Cajuns"
+        "Tulane Green Wave",
+        "Wyoming Cowboys"
       ]
     ],
     "sourceEventConflict": false,
@@ -24,71 +48,23 @@
     "startTimeSelectionRule": "linked-provider-game"
   },
   {
-    "gameId": "206588",
+    "gameId": "207866",
     "sport": "NCAAF",
-    "startTime": "12/23/26 04:30 PM CST",
-    "startTimeIso": "2026-12-23T16:30:00-06:00",
+    "startTime": "12/24/26 06:00 PM CST",
+    "startTimeIso": "2026-12-24T18:00:00-06:00",
     "teams": [
-      "Air Force Falcons",
-      "UTSA Roadrunners"
+      "San Diego State Aztecs",
+      "UNLV Rebels"
     ],
     "slate": "Late",
     "dayBranch": "tomorrow",
     "startTimeObservations": [
-      "2026-12-23T16:30:00-06:00"
+      "2026-12-24T18:00:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Air Force Falcons",
-        "UTSA Roadrunners"
-      ]
-    ],
-    "sourceEventConflict": false,
-    "eventTimeVerified": true,
-    "startTimeSelectionRule": "linked-provider-game"
-  },
-  {
-    "gameId": "207863",
-    "sport": "NCAAF",
-    "startTime": "12/23/26 06:30 PM CST",
-    "startTimeIso": "2026-12-23T18:30:00-06:00",
-    "teams": [
-      "Oregon State Beavers",
-      "Stanford Cardinal"
-    ],
-    "slate": "Late",
-    "dayBranch": "tomorrow",
-    "startTimeObservations": [
-      "2026-12-23T18:30:00-06:00"
-    ],
-    "teamPairObservations": [
-      [
-        "Oregon State Beavers",
-        "Stanford Cardinal"
-      ]
-    ],
-    "sourceEventConflict": false,
-    "eventTimeVerified": true,
-    "startTimeSelectionRule": "linked-provider-game"
-  },
-  {
-    "gameId": "207864",
-    "sport": "NCAAF",
-    "startTime": "12/23/26 08:00 PM CST",
-    "startTimeIso": "2026-12-23T20:00:00-06:00",
-    "teams": [
-      "Liberty Flames",
-      "New Mexico Lobos"
-    ],
-    "slate": "Late",
-    "dayBranch": "tomorrow",
-    "startTimeObservations": [
-      "2026-12-23T20:00:00-06:00"
-    ],
-    "teamPairObservations": [
-      [
-        "Liberty Flames",
-        "New Mexico Lobos"
+        "San Diego State Aztecs",
+        "UNLV Rebels"
       ]
     ],
     "sourceEventConflict": false,

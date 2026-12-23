@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-22T12:05:38.609Z",
-  "scrapedDate": "Tuesday, December 22, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-23T12:06:30.667Z",
+  "scrapedDate": "Wednesday, December 23, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 426,
-    "sourceCount": 4306,
-    "acceptedCount": 426,
-    "excludedCount": 3880,
+    "count": 864,
+    "sourceCount": 6542,
+    "acceptedCount": 864,
+    "excludedCount": 5678,
     "rejectedCount": 0,
-    "publishedCount": 426,
-    "providerFetchedAt": "2026-12-22T12:04:25.606Z",
+    "publishedCount": 864,
+    "providerFetchedAt": "2026-12-23T12:04:21.604Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Tennessee Titans",
-  "totalProps": 12,
+  "totalProps": 17,
   "props": [
     {
       "projectionId": "18388160",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Cam Ward",
       "stat": "Pass Yards",
-      "line": "246.5",
+      "line": "231.5",
       "sport": "NFL",
       "startTime": "12/27/26 03:05 PM CST",
       "startTimeCST": "12/27/26 03:05 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3505,
+      "rank": 4990,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18388415",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Tony Pollard",
       "stat": "Rush Yards",
-      "line": "82.5",
+      "line": "84.5",
       "sport": "NFL",
       "startTime": "12/27/26 03:05 PM CST",
       "startTimeCST": "12/27/26 03:05 PM CST",
@@ -58,9 +58,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3522,
+      "rank": 5029,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18406015",
@@ -79,9 +79,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3548,
+      "rank": 5066,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18406054",
@@ -89,7 +89,7 @@
       "status": "pre_game",
       "player": "Elic Ayomanor",
       "stat": "Receiving Yards",
-      "line": "53.5",
+      "line": "54.5",
       "sport": "NFL",
       "startTime": "12/27/26 03:05 PM CST",
       "startTimeCST": "12/27/26 03:05 PM CST",
@@ -100,9 +100,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3549,
+      "rank": 5067,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18406028",
@@ -121,9 +121,51 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3566,
+      "rank": 5084,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18440707",
+      "playerId": "246529",
+      "status": "pre_game",
+      "player": "Cam Ward",
+      "stat": "Longest Completion",
+      "line": "33.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 03:05 PM CST",
+      "startTimeCST": "12/27/26 03:05 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5112,
+      "gameId": "207183",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18439119",
+      "playerId": "246529",
+      "status": "pre_game",
+      "player": "Cam Ward",
+      "stat": "Pass Attempts",
+      "line": "32.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 03:05 PM CST",
+      "startTimeCST": "12/27/26 03:05 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5113,
+      "gameId": "207183",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18405947",
@@ -131,7 +173,7 @@
       "status": "pre_game",
       "player": "Calvin Ridley",
       "stat": "Receiving Yards",
-      "line": "26.5",
+      "line": "27.5",
       "sport": "NFL",
       "startTime": "12/27/26 03:05 PM CST",
       "startTimeCST": "12/27/26 03:05 PM CST",
@@ -142,17 +184,38 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3610,
+      "rank": 5146,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
-      "projectionId": "18405969",
+      "projectionId": "18439118",
+      "playerId": "246529",
+      "status": "pre_game",
+      "player": "Cam Ward",
+      "stat": "Pass Completions",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 03:05 PM CST",
+      "startTimeCST": "12/27/26 03:05 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5163,
+      "gameId": "207183",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18450122",
       "playerId": "210676",
       "status": "pre_game",
       "player": "Tony Pollard",
-      "stat": "Receiving Yards",
-      "line": "18.5",
+      "stat": "Rush Attempts",
+      "line": "20.5",
       "sport": "NFL",
       "startTime": "12/27/26 03:05 PM CST",
       "startTimeCST": "12/27/26 03:05 PM CST",
@@ -163,9 +226,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3632,
+      "rank": 5168,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18388144",
@@ -184,9 +247,30 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3633,
+      "rank": 5202,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18405969",
+      "playerId": "210676",
+      "status": "pre_game",
+      "player": "Tony Pollard",
+      "stat": "Receiving Yards",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 03:05 PM CST",
+      "startTimeCST": "12/27/26 03:05 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5204,
+      "gameId": "207183",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18405904",
@@ -205,9 +289,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3637,
+      "rank": 5209,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18405942",
@@ -226,9 +310,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3653,
+      "rank": 5240,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18405967",
@@ -247,9 +331,30 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3658,
+      "rank": 5246,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+    },
+    {
+      "projectionId": "18405890",
+      "playerId": "246529",
+      "status": "pre_game",
+      "player": "Cam Ward",
+      "stat": "Pass TDs",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 03:05 PM CST",
+      "startTimeCST": "12/27/26 03:05 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5278,
+      "gameId": "207183",
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     },
     {
       "projectionId": "18405905",
@@ -268,9 +373,9 @@
       "teamCode": "TEN",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 3681,
+      "rank": 5279,
       "gameId": "207183",
-      "providerFetchedAt": "2026-12-22T12:04:25.606Z"
+      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
     }
   ]
 }

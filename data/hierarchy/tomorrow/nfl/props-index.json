@@ -1,0 +1,35 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "0f1e0886214d83f939831916132b41afba929f5196df1481d4a575ab4dd89d4f",
+  "sourceScrapedAt": "2026-12-23T12:06:30.667Z",
+  "sourceScrapedDate": "Wednesday, December 23, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-24",
+  "completeness": "reported",
+  "sport": "NFL",
+  "sportSlug": "nfl",
+  "dayBranch": "tomorrow",
+  "gameCount": 1,
+  "propCount": 58,
+  "games": [
+    {
+      "gameId": "206702",
+      "slate": "Late",
+      "startTime": "12/24/26 07:15 PM CST",
+      "startTimeIso": "2026-12-24T19:15:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Houston Texans",
+        "Philadelphia Eagles"
+      ],
+      "propCount": 58,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/206702.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "late",
+      "propCount": 58,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-slate/late.json"
+    }
+  ]
+}
