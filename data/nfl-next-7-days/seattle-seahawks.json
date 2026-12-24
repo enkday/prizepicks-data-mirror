@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-23T12:06:30.667Z",
-  "scrapedDate": "Wednesday, December 23, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-24T12:05:37.802Z",
+  "scrapedDate": "Thursday, December 24, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 864,
-    "sourceCount": 6542,
-    "acceptedCount": 864,
-    "excludedCount": 5678,
+    "count": 1108,
+    "sourceCount": 7338,
+    "acceptedCount": 1108,
+    "excludedCount": 6230,
     "rejectedCount": 0,
-    "publishedCount": 864,
-    "providerFetchedAt": "2026-12-23T12:04:21.604Z",
+    "publishedCount": 1108,
+    "providerFetchedAt": "2026-12-24T12:04:27.289Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Seattle Seahawks",
-  "totalProps": 26,
+  "totalProps": 31,
   "props": [
     {
       "projectionId": "18359407",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Sam Darnold",
       "stat": "Pass Yards",
-      "line": "221.5",
+      "line": "222.5",
       "sport": "NFL",
       "startTime": "12/25/26 07:15 PM CST",
       "startTimeCST": "12/25/26 07:15 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1581,
+      "rank": 1922,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359464",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Jaxon Smith-Njigba",
       "stat": "Receiving Yards",
-      "line": "95.5",
+      "line": "96.5",
       "sport": "NFL",
       "startTime": "12/25/26 07:15 PM CST",
       "startTimeCST": "12/25/26 07:15 PM CST",
@@ -58,9 +58,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1612,
+      "rank": 1956,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18419936",
@@ -79,9 +79,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1617,
+      "rank": 1961,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359403",
@@ -100,9 +100,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1631,
+      "rank": 1978,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18431591",
@@ -121,30 +121,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1675,
+      "rank": 2014,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18359396",
-      "playerId": "246597",
-      "status": "pre_game",
-      "player": "Sam Darnold",
-      "stat": "Pass Attempts",
-      "line": "30.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 07:15 PM CST",
-      "startTimeCST": "12/25/26 07:15 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Seattle Seahawks",
-      "teamCode": "SEA",
-      "Opponent": "Los Angeles Rams",
-      "opponentCode": "LA",
-      "rank": 1686,
-      "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387668",
@@ -163,9 +142,30 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1687,
+      "rank": 2023,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18359396",
+      "playerId": "246597",
+      "status": "pre_game",
+      "player": "Sam Darnold",
+      "stat": "Pass Attempts",
+      "line": "29",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2048,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359457",
@@ -184,9 +184,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1731,
+      "rank": 2073,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359430",
@@ -194,7 +194,7 @@
       "status": "pre_game",
       "player": "AJ Barner",
       "stat": "Receiving Yards",
-      "line": "20.5",
+      "line": "19.5",
       "sport": "NFL",
       "startTime": "12/25/26 07:15 PM CST",
       "startTimeCST": "12/25/26 07:15 PM CST",
@@ -205,9 +205,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1734,
+      "rank": 2078,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359378",
@@ -226,9 +226,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1761,
+      "rank": 2110,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359446",
@@ -247,9 +247,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1767,
+      "rank": 2115,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387670",
@@ -268,30 +268,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1794,
+      "rank": 2156,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18387667",
-      "playerId": "277137",
-      "status": "pre_game",
-      "player": "Rashid Shaheed",
-      "stat": "Longest Reception",
-      "line": "11.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 07:15 PM CST",
-      "startTimeCST": "12/25/26 07:15 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Seattle Seahawks",
-      "teamCode": "SEA",
-      "Opponent": "Los Angeles Rams",
-      "opponentCode": "LA",
-      "rank": 1803,
-      "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387669",
@@ -310,9 +289,72 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1804,
+      "rank": 2165,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18466110",
+      "playerId": "211247",
+      "status": "pre_game",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Yards on First Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2166,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18387667",
+      "playerId": "277137",
+      "status": "pre_game",
+      "player": "Rashid Shaheed",
+      "stat": "Longest Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2168,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18466111",
+      "playerId": "246593",
+      "status": "pre_game",
+      "player": "Cooper Kupp",
+      "stat": "Yards on First Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2189,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423277",
@@ -331,9 +373,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1832,
+      "rank": 2200,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18389306",
@@ -352,30 +394,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1841,
+      "rank": 2217,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18379933",
-      "playerId": "211247",
-      "status": "pre_game",
-      "player": "Jaxon Smith-Njigba",
-      "stat": "Receptions",
-      "line": "6.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 07:15 PM CST",
-      "startTimeCST": "12/25/26 07:15 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Seattle Seahawks",
-      "teamCode": "SEA",
-      "Opponent": "Los Angeles Rams",
-      "opponentCode": "LA",
-      "rank": 1845,
-      "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359405",
@@ -394,9 +415,30 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1849,
+      "rank": 2230,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18460443",
+      "playerId": "246597",
+      "status": "pre_game",
+      "player": "Sam Darnold",
+      "stat": "Consecutive Pass Completions",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2241,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18379936",
@@ -415,16 +457,16 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1865,
+      "rank": 2255,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
-      "projectionId": "18423278",
-      "playerId": "246593",
+      "projectionId": "18459996",
+      "playerId": "214540",
       "status": "pre_game",
-      "player": "Cooper Kupp",
-      "stat": "Rec Targets",
+      "player": "Michael Dickson",
+      "stat": "Punts",
       "line": "4",
       "sport": "NFL",
       "startTime": "12/25/26 07:15 PM CST",
@@ -436,9 +478,30 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1885,
+      "rank": 2268,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18379952",
+      "playerId": "246598",
+      "status": "pre_game",
+      "player": "Tory Horton",
+      "stat": "Receiving Yards",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2277,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423276",
@@ -457,9 +520,51 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1901,
+      "rank": 2286,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18423278",
+      "playerId": "246593",
+      "status": "pre_game",
+      "player": "Cooper Kupp",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2287,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18466194",
+      "playerId": "336243",
+      "status": "pre_game",
+      "player": "Emanuel Wilson",
+      "stat": "Yards on First Rush Attempt",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2291,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18359451",
@@ -478,30 +583,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1905,
+      "rank": 2304,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18379952",
-      "playerId": "246598",
-      "status": "pre_game",
-      "player": "Tory Horton",
-      "stat": "Receiving Yards",
-      "line": "2.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 07:15 PM CST",
-      "startTimeCST": "12/25/26 07:15 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Seattle Seahawks",
-      "teamCode": "SEA",
-      "Opponent": "Los Angeles Rams",
-      "opponentCode": "LA",
-      "rank": 1910,
-      "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18419948",
@@ -520,9 +604,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1918,
+      "rank": 2316,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423279",
@@ -541,9 +625,30 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1919,
+      "rank": 2317,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18460000",
+      "playerId": "214540",
+      "status": "pre_game",
+      "player": "Michael Dickson",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeCST": "12/25/26 07:15 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T20:15:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Los Angeles Rams",
+      "opponentCode": "LA",
+      "rank": 2354,
+      "gameId": "207011",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18391551",
@@ -562,9 +667,9 @@
       "teamCode": "SEA",
       "Opponent": "Los Angeles Rams",
       "opponentCode": "LA",
-      "rank": 1978,
+      "rank": 2401,
       "gameId": "207011",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     }
   ]
 }

@@ -1,78 +1,52 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "0f1e0886214d83f939831916132b41afba929f5196df1481d4a575ab4dd89d4f",
-  "sourceScrapedAt": "2026-12-23T12:06:30.667Z",
-  "sourceScrapedDate": "Wednesday, December 23, 2026 at 06:06 AM CST",
-  "observedDate": "2026-12-23",
+  "sourcePayloadHash": "36a5d5496916e39a4f259f4c314a5c6ad40a384027adbe04ce173a0e0e493667",
+  "sourceScrapedAt": "2026-12-24T12:05:37.802Z",
+  "sourceScrapedDate": "Thursday, December 24, 2026 at 06:05 AM CST",
+  "observedDate": "2026-12-24",
   "completeness": "reported",
   "sport": "NCAAF",
   "sportSlug": "ncaaf",
   "dayBranch": "current_day",
-  "gameCount": 4,
-  "propCount": 59,
+  "gameCount": 2,
+  "propCount": 37,
   "games": [
     {
-      "gameId": "206587",
+      "gameId": "207865",
       "slate": "Early",
-      "startTime": "12/23/26 01:00 PM CST",
-      "startTimeIso": "2026-12-23T13:00:00-06:00",
+      "startTime": "12/24/26 01:30 PM CST",
+      "startTimeIso": "2026-12-24T13:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Jacksonville State Gamecocks",
-        "Louisiana Ragin' Cajuns"
+        "Tulane Green Wave",
+        "Wyoming Cowboys"
       ],
-      "propCount": 16,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/206587.json"
+      "propCount": 12,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207865.json"
     },
     {
-      "gameId": "206588",
+      "gameId": "207866",
       "slate": "Late",
-      "startTime": "12/23/26 04:30 PM CST",
-      "startTimeIso": "2026-12-23T16:30:00-06:00",
+      "startTime": "12/24/26 06:00 PM CST",
+      "startTimeIso": "2026-12-24T18:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Air Force Falcons",
-        "UTSA Roadrunners"
+        "San Diego State Aztecs",
+        "UNLV Rebels"
       ],
-      "propCount": 15,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/206588.json"
-    },
-    {
-      "gameId": "207863",
-      "slate": "Late",
-      "startTime": "12/23/26 06:30 PM CST",
-      "startTimeIso": "2026-12-23T18:30:00-06:00",
-      "eventTimeVerified": true,
-      "teams": [
-        "Oregon State Beavers",
-        "Stanford Cardinal"
-      ],
-      "propCount": 7,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207863.json"
-    },
-    {
-      "gameId": "207864",
-      "slate": "Late",
-      "startTime": "12/23/26 08:00 PM CST",
-      "startTimeIso": "2026-12-23T20:00:00-06:00",
-      "eventTimeVerified": true,
-      "teams": [
-        "Liberty Flames",
-        "New Mexico Lobos"
-      ],
-      "propCount": 21,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207864.json"
+      "propCount": 25,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207866.json"
     }
   ],
   "slates": [
     {
       "slate": "early",
-      "propCount": 16,
+      "propCount": 12,
       "path": "/data/hierarchy/current_day/ncaaf/props-by-slate/early.json"
     },
     {
       "slate": "late",
-      "propCount": 43,
+      "propCount": 25,
       "path": "/data/hierarchy/current_day/ncaaf/props-by-slate/late.json"
     }
   ]

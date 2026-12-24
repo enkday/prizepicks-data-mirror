@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-23T12:06:30.667Z",
-  "scrapedDate": "Wednesday, December 23, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-24T12:05:37.802Z",
+  "scrapedDate": "Thursday, December 24, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 864,
-    "sourceCount": 6542,
-    "acceptedCount": 864,
-    "excludedCount": 5678,
+    "count": 1108,
+    "sourceCount": 7338,
+    "acceptedCount": 1108,
+    "excludedCount": 6230,
     "rejectedCount": 0,
-    "publishedCount": 864,
-    "providerFetchedAt": "2026-12-23T12:04:21.604Z",
+    "publishedCount": 1108,
+    "providerFetchedAt": "2026-12-24T12:04:27.289Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Buffalo Bills",
-  "totalProps": 43,
+  "totalProps": 50,
   "props": [
     {
       "projectionId": "18358896",
@@ -37,9 +37,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 979,
+      "rank": 1287,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18419933",
@@ -58,9 +58,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1007,
+      "rank": 1318,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358854",
@@ -79,9 +79,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1020,
+      "rank": 1330,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358900",
@@ -89,7 +89,7 @@
       "status": "pre_game",
       "player": "Josh Allen",
       "stat": "Completion Percentage",
-      "line": "70.7",
+      "line": "69.3",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
       "startTimeCST": "12/25/26 03:30 PM CST",
@@ -100,30 +100,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1029,
+      "rank": 1350,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18358843",
-      "playerId": "320271",
-      "status": "pre_game",
-      "player": "DJ Moore",
-      "stat": "Receiving Yards",
-      "line": "53.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 03:30 PM CST",
-      "startTimeCST": "12/25/26 03:30 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "Denver Broncos",
-      "opponentCode": "DEN",
-      "rank": 1065,
-      "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358874",
@@ -131,7 +110,7 @@
       "status": "pre_game",
       "player": "Khalil Shakir",
       "stat": "Receiving Yards",
-      "line": "50.5",
+      "line": "56.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
       "startTimeCST": "12/25/26 03:30 PM CST",
@@ -142,9 +121,30 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1067,
+      "rank": 1368,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18358843",
+      "playerId": "320271",
+      "status": "pre_game",
+      "player": "DJ Moore",
+      "stat": "Receiving Yards",
+      "line": "54.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1371,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358872",
@@ -152,6 +152,27 @@
       "status": "pre_game",
       "player": "Josh Allen",
       "stat": "Rush Yards",
+      "line": "45.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1389,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18358847",
+      "playerId": "211117",
+      "status": "pre_game",
+      "player": "Dalton Kincaid",
+      "stat": "Receiving Yards",
       "line": "39.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
@@ -163,30 +184,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1088,
+      "rank": 1397,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18358847",
-      "playerId": "211117",
-      "status": "pre_game",
-      "player": "Dalton Kincaid",
-      "stat": "Receiving Yards",
-      "line": "38.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 03:30 PM CST",
-      "startTimeCST": "12/25/26 03:30 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "Denver Broncos",
-      "opponentCode": "DEN",
-      "rank": 1106,
-      "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423719",
@@ -205,9 +205,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1108,
+      "rank": 1412,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18378784",
@@ -226,9 +226,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1137,
+      "rank": 1449,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358904",
@@ -236,7 +236,7 @@
       "status": "pre_game",
       "player": "James Cook III",
       "stat": "Rush Yards in First 5 Attempts",
-      "line": "23.5",
+      "line": "24.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
       "startTimeCST": "12/25/26 03:30 PM CST",
@@ -247,9 +247,30 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1175,
+      "rank": 1469,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18387651",
+      "playerId": "211112",
+      "status": "pre_game",
+      "player": "Khalil Shakir",
+      "stat": "Longest Reception",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1488,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387648",
@@ -268,30 +289,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1185,
+      "rank": 1493,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18387651",
-      "playerId": "211112",
-      "status": "pre_game",
-      "player": "Khalil Shakir",
-      "stat": "Longest Reception",
-      "line": "21.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 03:30 PM CST",
-      "startTimeCST": "12/25/26 03:30 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "Denver Broncos",
-      "opponentCode": "DEN",
-      "rank": 1186,
-      "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358826",
@@ -310,9 +310,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1187,
+      "rank": 1494,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358774",
@@ -331,9 +331,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1226,
+      "rank": 1534,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387647",
@@ -352,9 +352,30 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1228,
+      "rank": 1537,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18358785",
+      "playerId": "212045",
+      "status": "pre_game",
+      "player": "Keon Coleman",
+      "stat": "Receiving Yards",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1540,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423736",
@@ -373,16 +394,16 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1233,
+      "rank": 1545,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
-      "projectionId": "18358785",
-      "playerId": "212045",
+      "projectionId": "18423923",
+      "playerId": "205163",
       "status": "pre_game",
-      "player": "Keon Coleman",
-      "stat": "Receiving Yards",
+      "player": "Josh Allen",
+      "stat": "Longest Rush",
       "line": "16.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
@@ -394,9 +415,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1236,
+      "rank": 1549,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18381968",
@@ -415,30 +436,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1244,
+      "rank": 1555,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18423923",
-      "playerId": "205163",
-      "status": "pre_game",
-      "player": "Josh Allen",
-      "stat": "Longest Rush",
-      "line": "15.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 03:30 PM CST",
-      "startTimeCST": "12/25/26 03:30 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "Denver Broncos",
-      "opponentCode": "DEN",
-      "rank": 1246,
-      "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387650",
@@ -457,9 +457,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1291,
+      "rank": 1605,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387656",
@@ -478,9 +478,30 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1293,
+      "rank": 1611,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18466103",
+      "playerId": "320271",
+      "status": "pre_game",
+      "player": "DJ Moore",
+      "stat": "Yards on First Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1612,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18382001",
@@ -499,9 +520,51 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1311,
+      "rank": 1631,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18466104",
+      "playerId": "211117",
+      "status": "pre_game",
+      "player": "Dalton Kincaid",
+      "stat": "Yards on First Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1646,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18358770",
+      "playerId": "205163",
+      "status": "pre_game",
+      "player": "Josh Allen",
+      "stat": "Rush Attempts",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1652,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358840",
@@ -520,9 +583,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1330,
+      "rank": 1653,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387645",
@@ -541,17 +604,17 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1340,
+      "rank": 1658,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
-      "projectionId": "18358770",
-      "playerId": "205163",
+      "projectionId": "18466105",
+      "playerId": "211112",
       "status": "pre_game",
-      "player": "Josh Allen",
-      "stat": "Rush Attempts",
-      "line": "7.5",
+      "player": "Khalil Shakir",
+      "stat": "Yards on First Reception",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
       "startTimeCST": "12/25/26 03:30 PM CST",
@@ -562,9 +625,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1342,
+      "rank": 1660,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18387658",
@@ -583,9 +646,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1350,
+      "rank": 1669,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18389146",
@@ -604,9 +667,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1351,
+      "rank": 1670,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358893",
@@ -625,9 +688,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1354,
+      "rank": 1676,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423263",
@@ -646,9 +709,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1357,
+      "rank": 1678,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423265",
@@ -667,9 +730,30 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1363,
+      "rank": 1685,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18460441",
+      "playerId": "205163",
+      "status": "pre_game",
+      "player": "Josh Allen",
+      "stat": "Consecutive Pass Completions",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1687,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358879",
@@ -688,16 +772,16 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1384,
+      "rank": 1711,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
-      "projectionId": "18422130",
-      "playerId": "211112",
+      "projectionId": "18423261",
+      "playerId": "211117",
       "status": "pre_game",
-      "player": "Khalil Shakir",
-      "stat": "Receptions",
+      "player": "Dalton Kincaid",
+      "stat": "Rec Targets",
       "line": "4.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
@@ -709,17 +793,17 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1397,
+      "rank": 1730,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
-      "projectionId": "18423261",
-      "playerId": "211117",
+      "projectionId": "18466190",
+      "playerId": "205163",
       "status": "pre_game",
-      "player": "Dalton Kincaid",
-      "stat": "Rec Targets",
-      "line": "4",
+      "player": "Josh Allen",
+      "stat": "Yards on First Rush Attempt",
+      "line": "3.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
       "startTimeCST": "12/25/26 03:30 PM CST",
@@ -730,9 +814,30 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1417,
+      "rank": 1762,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18466191",
+      "playerId": "210711",
+      "status": "pre_game",
+      "player": "James Cook III",
+      "stat": "Yards on First Rush Attempt",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1763,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18358788",
@@ -751,9 +856,30 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1442,
+      "rank": 1769,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18386209",
+      "playerId": "212778",
+      "status": "pre_game",
+      "player": "Ty Johnson",
+      "stat": "Rush Yards",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1792,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423264",
@@ -772,9 +898,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1464,
+      "rank": 1795,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423266",
@@ -793,9 +919,51 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1465,
+      "rank": 1796,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18457742",
+      "playerId": "212778",
+      "status": "pre_game",
+      "player": "Ty Johnson",
+      "stat": "Longest Rush",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1800,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+    },
+    {
+      "projectionId": "18459995",
+      "playerId": "343566",
+      "status": "pre_game",
+      "player": "Tommy Doman Jr.",
+      "stat": "Punts",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeCST": "12/25/26 03:30 PM CST",
+      "startDateCST": "2026-12-25",
+      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Buffalo Bills",
+      "teamCode": "BUF",
+      "Opponent": "Denver Broncos",
+      "opponentCode": "DEN",
+      "rank": 1801,
+      "gameId": "206895",
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18382316",
@@ -814,9 +982,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1473,
+      "rank": 1804,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18423262",
@@ -835,9 +1003,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1475,
+      "rank": 1806,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18382640",
@@ -856,30 +1024,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1495,
+      "rank": 1825,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
-    },
-    {
-      "projectionId": "18386209",
-      "playerId": "212778",
-      "status": "pre_game",
-      "player": "Ty Johnson",
-      "stat": "Rush Yards",
-      "line": "1.5",
-      "sport": "NFL",
-      "startTime": "12/25/26 03:30 PM CST",
-      "startTimeCST": "12/25/26 03:30 PM CST",
-      "startDateCST": "2026-12-25",
-      "startTimeIso": "2026-12-25T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Buffalo Bills",
-      "teamCode": "BUF",
-      "Opponent": "Denver Broncos",
-      "opponentCode": "DEN",
-      "rank": 1496,
-      "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
       "projectionId": "18386235",
@@ -898,17 +1045,17 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1498,
+      "rank": 1827,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     },
     {
-      "projectionId": "18367349",
-      "playerId": "205163",
+      "projectionId": "18457581",
+      "playerId": "207085",
       "status": "pre_game",
-      "player": "Josh Allen",
-      "stat": "INT",
-      "line": "0.5",
+      "player": "Ray Davis",
+      "stat": "Rush Yards",
+      "line": "1.5",
       "sport": "NFL",
       "startTime": "12/25/26 03:30 PM CST",
       "startTimeCST": "12/25/26 03:30 PM CST",
@@ -919,9 +1066,9 @@
       "teamCode": "BUF",
       "Opponent": "Denver Broncos",
       "opponentCode": "DEN",
-      "rank": 1536,
+      "rank": 1840,
       "gameId": "206895",
-      "providerFetchedAt": "2026-12-23T12:04:21.604Z"
+      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
     }
   ]
 }
