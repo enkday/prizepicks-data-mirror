@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-24T12:05:37.802Z",
-  "scrapedDate": "Thursday, December 24, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-25T12:05:38.136Z",
+  "scrapedDate": "Friday, December 25, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1108,
-    "sourceCount": 7338,
-    "acceptedCount": 1108,
-    "excludedCount": 6230,
+    "count": 1260,
+    "sourceCount": 8430,
+    "acceptedCount": 1260,
+    "excludedCount": 7170,
     "rejectedCount": 0,
-    "publishedCount": 1108,
-    "providerFetchedAt": "2026-12-24T12:04:27.289Z",
+    "publishedCount": 1260,
+    "providerFetchedAt": "2026-12-25T12:04:28.712Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Pittsburgh Steelers",
-  "totalProps": 41,
+  "totalProps": 45,
   "props": [
     {
       "projectionId": "18393966",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Will Howard",
       "stat": "Pass Yards",
-      "line": "184.5",
+      "line": "174.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 4881,
+      "rank": 5401,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18473869",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Will Howard",
       "stat": "Passer Rating",
-      "line": "82.5",
+      "line": "80.8",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -58,30 +58,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 4918,
+      "rank": 5434,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18387756",
-      "playerId": "211933",
-      "status": "pre_game",
-      "player": "Jaylen Warren",
-      "stat": "Rush Yards",
-      "line": "62.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 4940,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18416300",
@@ -100,9 +79,30 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 4941,
+      "rank": 5457,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18387756",
+      "playerId": "211933",
+      "status": "pre_game",
+      "player": "Jaylen Warren",
+      "stat": "Rush Yards",
+      "line": "54.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5473,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18387868",
@@ -121,9 +121,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 4962,
+      "rank": 5490,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388414",
@@ -131,7 +131,7 @@
       "status": "pre_game",
       "player": "Rico Dowdle",
       "stat": "Rush Yards",
-      "line": "35.5",
+      "line": "37.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -142,9 +142,51 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 4977,
+      "rank": 5513,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18479004",
+      "playerId": "375623",
+      "status": "pre_game",
+      "player": "Will Howard",
+      "stat": "Longest Completion",
+      "line": "32.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5522,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18393975",
+      "playerId": "320277",
+      "status": "pre_game",
+      "player": "Germie Bernard",
+      "stat": "Receiving Yards",
+      "line": "28.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5557,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18416298",
@@ -163,30 +205,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5006,
+      "rank": 5558,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18393975",
-      "playerId": "320277",
-      "status": "pre_game",
-      "player": "Germie Bernard",
-      "stat": "Receiving Yards",
-      "line": "27.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 5008,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388556",
@@ -205,9 +226,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5011,
+      "rank": 5561,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18411171",
@@ -226,9 +247,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5032,
+      "rank": 5579,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18434204",
@@ -236,7 +257,7 @@
       "status": "pre_game",
       "player": "DK Metcalf",
       "stat": "Longest Reception",
-      "line": "20.5",
+      "line": "21.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -247,30 +268,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5036,
+      "rank": 5580,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18393886",
-      "playerId": "211933",
-      "status": "pre_game",
-      "player": "Jaylen Warren",
-      "stat": "Receiving Yards",
-      "line": "19.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 5055,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18393769",
@@ -289,9 +289,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5069,
+      "rank": 5622,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18416297",
@@ -310,9 +310,30 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5074,
+      "rank": 5626,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18393886",
+      "playerId": "211933",
+      "status": "pre_game",
+      "player": "Jaylen Warren",
+      "stat": "Receiving Yards",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5628,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18442244",
@@ -331,30 +352,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5082,
+      "rank": 5635,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18411174",
-      "playerId": "211933",
-      "status": "pre_game",
-      "player": "Jaylen Warren",
-      "stat": "Rush Attempts",
-      "line": "15",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 5085,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18434203",
@@ -362,7 +362,7 @@
       "status": "pre_game",
       "player": "Pat Freiermuth",
       "stat": "Longest Reception",
-      "line": "13.5",
+      "line": "14.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -373,9 +373,30 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5112,
+      "rank": 5652,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18411174",
+      "playerId": "211933",
+      "status": "pre_game",
+      "player": "Jaylen Warren",
+      "stat": "Rush Attempts",
+      "line": "13",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5659,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18393873",
@@ -394,9 +415,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5116,
+      "rank": 5665,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18393846",
@@ -415,17 +436,17 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5120,
+      "rank": 5669,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
-      "projectionId": "18442249",
-      "playerId": "211933",
+      "projectionId": "18416328",
+      "playerId": "320306",
       "status": "pre_game",
-      "player": "Jaylen Warren",
-      "stat": "Longest Reception",
-      "line": "10.5",
+      "player": "Rico Dowdle",
+      "stat": "Rush Attempts",
+      "line": "9.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -436,9 +457,51 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5123,
+      "rank": 5694,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18442249",
+      "playerId": "211933",
+      "status": "pre_game",
+      "player": "Jaylen Warren",
+      "stat": "Longest Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5696,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18480093",
+      "playerId": "246568",
+      "status": "pre_game",
+      "player": "DK Metcalf",
+      "stat": "Yards on First Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5699,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18393883",
@@ -457,51 +520,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5147,
+      "rank": 5708,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18416328",
-      "playerId": "320306",
-      "status": "pre_game",
-      "player": "Rico Dowdle",
-      "stat": "Rush Attempts",
-      "line": "8.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 5150,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18442246",
-      "playerId": "207092",
-      "status": "pre_game",
-      "player": "Darnell Washington",
-      "stat": "Longest Reception",
-      "line": "8.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Pittsburgh Steelers",
-      "teamCode": "PIT",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 5152,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18442247",
@@ -520,9 +541,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5153,
+      "rank": 5710,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18442245",
@@ -541,9 +562,30 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5158,
+      "rank": 5718,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18486712",
+      "playerId": "216917",
+      "status": "pre_game",
+      "player": "Roman Wilson",
+      "stat": "Longest Reception",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5722,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18416299",
@@ -562,9 +604,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5171,
+      "rank": 5738,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423880",
@@ -583,9 +625,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5172,
+      "rank": 5739,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18393917",
@@ -604,9 +646,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5175,
+      "rank": 5745,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423882",
@@ -625,9 +667,30 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5182,
+      "rank": 5752,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18485265",
+      "playerId": "343570",
+      "status": "pre_game",
+      "player": "Cameron Johnston",
+      "stat": "Punts",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5770,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18411172",
@@ -646,9 +709,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5199,
+      "rank": 5771,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423884",
@@ -667,9 +730,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5200,
+      "rank": 5773,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18387870",
@@ -688,9 +751,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5202,
+      "rank": 5776,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423883",
@@ -709,16 +772,16 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5223,
+      "rank": 5806,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
-      "projectionId": "18423885",
-      "playerId": "216917",
+      "projectionId": "18393856",
+      "playerId": "210642",
       "status": "pre_game",
-      "player": "Roman Wilson",
-      "stat": "Rec Targets",
+      "player": "Pat Freiermuth",
+      "stat": "Receptions",
       "line": "2.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
@@ -730,9 +793,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5235,
+      "rank": 5811,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423886",
@@ -751,9 +814,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5236,
+      "rank": 5818,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18465494",
@@ -772,9 +835,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5241,
+      "rank": 5824,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18473887",
@@ -793,9 +856,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5243,
+      "rank": 5826,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423881",
@@ -814,9 +877,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5244,
+      "rank": 5831,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18393881",
@@ -835,9 +898,30 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5257,
+      "rank": 5844,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18423885",
+      "playerId": "216917",
+      "status": "pre_game",
+      "player": "Roman Wilson",
+      "stat": "Rec Targets",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 5849,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18471270",
@@ -856,9 +940,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5267,
+      "rank": 5866,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18399541",
@@ -877,9 +961,9 @@
       "teamCode": "PIT",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 5295,
+      "rank": 5896,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     }
   ]
 }

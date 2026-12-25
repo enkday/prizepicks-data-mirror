@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-24T12:05:37.802Z",
-  "scrapedDate": "Thursday, December 24, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-25T12:05:38.136Z",
+  "scrapedDate": "Friday, December 25, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1108,
-    "sourceCount": 7338,
-    "acceptedCount": 1108,
-    "excludedCount": 6230,
+    "count": 1260,
+    "sourceCount": 8430,
+    "acceptedCount": 1260,
+    "excludedCount": 7170,
     "rejectedCount": 0,
-    "publishedCount": 1108,
-    "providerFetchedAt": "2026-12-24T12:04:27.289Z",
+    "publishedCount": 1260,
+    "providerFetchedAt": "2026-12-25T12:04:28.712Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Cincinnati Bengals",
-  "totalProps": 39,
+  "totalProps": 49,
   "props": [
     {
       "projectionId": "18445347",
@@ -37,17 +37,17 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2428,
+      "rank": 2147,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
-      "projectionId": "18388151",
-      "playerId": "210964",
+      "projectionId": "18485425",
+      "playerId": "211234",
       "status": "pre_game",
-      "player": "Joe Burrow",
-      "stat": "Pass Yards",
-      "line": "293.5",
+      "player": "Chase Brown",
+      "stat": "Rush TDs",
+      "line": "0.5",
       "sport": "NFL",
       "startTime": "12/26/26 03:30 PM CST",
       "startTimeCST": "12/26/26 03:30 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2449,
+      "rank": 2148,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18388151",
+      "playerId": "210964",
+      "status": "pre_game",
+      "player": "Joe Burrow",
+      "stat": "Pass Yards",
+      "line": "296.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2169,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18419937",
@@ -79,9 +100,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2477,
+      "rank": 2199,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388539",
@@ -100,30 +121,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2486,
+      "rank": 2211,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18402821",
-      "playerId": "210964",
-      "status": "pre_game",
-      "player": "Joe Burrow",
-      "stat": "Completion Percentage",
-      "line": "72.6",
-      "sport": "NFL",
-      "startTime": "12/26/26 03:30 PM CST",
-      "startTimeCST": "12/26/26 03:30 PM CST",
-      "startDateCST": "2026-12-26",
-      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Cincinnati Bengals",
-      "teamCode": "CIN",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 2500,
-      "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388540",
@@ -142,9 +142,51 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2501,
+      "rank": 2227,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18402821",
+      "playerId": "210964",
+      "status": "pre_game",
+      "player": "Joe Burrow",
+      "stat": "Completion Percentage",
+      "line": "71.6",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2228,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18466809",
+      "playerId": "211234",
+      "status": "pre_game",
+      "player": "Chase Brown",
+      "stat": "Rush Yards",
+      "line": "55.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2254,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18414418",
@@ -163,9 +205,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2553,
+      "rank": 2303,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18402808",
@@ -184,9 +226,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2554,
+      "rank": 2304,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18439788",
@@ -194,7 +236,7 @@
       "status": "pre_game",
       "player": "Ja'Marr Chase",
       "stat": "Longest Reception",
-      "line": "25.5",
+      "line": "26.5",
       "sport": "NFL",
       "startTime": "12/26/26 03:30 PM CST",
       "startTimeCST": "12/26/26 03:30 PM CST",
@@ -205,9 +247,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2604,
+      "rank": 2358,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18439791",
@@ -226,9 +268,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2605,
+      "rank": 2363,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18480436",
+      "playerId": "249686",
+      "status": "pre_game",
+      "player": "Samaje Perine",
+      "stat": "Rush Yards",
+      "line": "23.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2378,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388648",
@@ -247,9 +310,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2621,
+      "rank": 2379,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18466808",
+      "playerId": "211234",
+      "status": "pre_game",
+      "player": "Chase Brown",
+      "stat": "Receiving Yards",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2421,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18439792",
@@ -268,9 +352,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2691,
+      "rank": 2460,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18482190",
+      "playerId": "211234",
+      "status": "pre_game",
+      "player": "Chase Brown",
+      "stat": "Longest Rush",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2465,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18466113",
@@ -289,30 +394,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2700,
+      "rank": 2474,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18388680",
-      "playerId": "174609",
-      "status": "pre_game",
-      "player": "Andrei Iosivas",
-      "stat": "Receiving Yards",
-      "line": "11.5",
-      "sport": "NFL",
-      "startTime": "12/26/26 03:30 PM CST",
-      "startTimeCST": "12/26/26 03:30 PM CST",
-      "startDateCST": "2026-12-26",
-      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Cincinnati Bengals",
-      "teamCode": "CIN",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 2703,
-      "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388673",
@@ -331,9 +415,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2713,
+      "rank": 2488,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18388680",
+      "playerId": "174609",
+      "status": "pre_game",
+      "player": "Andrei Iosivas",
+      "stat": "Receiving Yards",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2489,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423281",
@@ -352,9 +457,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2714,
+      "rank": 2490,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18466112",
@@ -373,9 +478,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2715,
+      "rank": 2491,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18440575",
@@ -394,15 +499,57 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2739,
+      "rank": 2519,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
-      "projectionId": "18388682",
-      "playerId": "336290",
+      "projectionId": "18482193",
+      "playerId": "211234",
       "status": "pre_game",
-      "player": "Colbie Young",
+      "player": "Chase Brown",
+      "stat": "Longest Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2530,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18482076",
+      "playerId": "211165",
+      "status": "pre_game",
+      "player": "Evan McPherson",
+      "stat": "Kicking Points",
+      "line": "9",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2533,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18388663",
+      "playerId": "214063",
+      "status": "pre_game",
+      "player": "Drew Sample",
       "stat": "Receiving Yards",
       "line": "8.5",
       "sport": "NFL",
@@ -415,16 +562,16 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2741,
+      "rank": 2534,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
-      "projectionId": "18440573",
-      "playerId": "339855",
+      "projectionId": "18480435",
+      "playerId": "249686",
       "status": "pre_game",
-      "player": "Jack Endries",
-      "stat": "Longest Reception",
+      "player": "Samaje Perine",
+      "stat": "Receiving Yards",
       "line": "8.5",
       "sport": "NFL",
       "startTime": "12/26/26 03:30 PM CST",
@@ -436,9 +583,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2744,
+      "rank": 2539,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388136",
@@ -457,9 +604,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2748,
+      "rank": 2542,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388664",
@@ -478,37 +625,16 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2749,
+      "rank": 2543,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
-      "projectionId": "18402817",
-      "playerId": "210964",
-      "status": "pre_game",
-      "player": "Joe Burrow",
-      "stat": "Completions in First 10 Pass Attempts",
-      "line": "7.5",
-      "sport": "NFL",
-      "startTime": "12/26/26 03:30 PM CST",
-      "startTimeCST": "12/26/26 03:30 PM CST",
-      "startDateCST": "2026-12-26",
-      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Cincinnati Bengals",
-      "teamCode": "CIN",
-      "Opponent": "Indianapolis Colts",
-      "opponentCode": "IND",
-      "rank": 2752,
-      "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
-    },
-    {
-      "projectionId": "18440574",
+      "projectionId": "18388682",
       "playerId": "336290",
       "status": "pre_game",
       "player": "Colbie Young",
-      "stat": "Longest Reception",
+      "stat": "Receiving Yards",
       "line": "7.5",
       "sport": "NFL",
       "startTime": "12/26/26 03:30 PM CST",
@@ -520,9 +646,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2753,
+      "rank": 2544,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18440576",
@@ -541,9 +667,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2754,
+      "rank": 2549,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18478819",
+      "playerId": "339855",
+      "status": "pre_game",
+      "player": "Jack Endries",
+      "stat": "Longest Reception",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2553,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388710",
@@ -562,9 +709,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2758,
+      "rank": 2555,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18402817",
+      "playerId": "210964",
+      "status": "pre_game",
+      "player": "Joe Burrow",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "7",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2558,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423933",
@@ -583,9 +751,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2762,
+      "rank": 2560,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18460445",
@@ -604,9 +772,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2763,
+      "rank": 2561,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18392295",
@@ -625,9 +793,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2784,
+      "rank": 2586,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18485423",
+      "playerId": "211234",
+      "status": "pre_game",
+      "player": "Chase Brown",
+      "stat": "Rec Targets",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2616,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18466195",
@@ -646,9 +835,30 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2829,
+      "rank": 2642,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
+    },
+    {
+      "projectionId": "18468357",
+      "playerId": "211234",
+      "status": "pre_game",
+      "player": "Chase Brown",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "12/26/26 03:30 PM CST",
+      "startTimeCST": "12/26/26 03:30 PM CST",
+      "startDateCST": "2026-12-26",
+      "startTimeIso": "2026-12-26T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Cincinnati Bengals",
+      "teamCode": "CIN",
+      "Opponent": "Indianapolis Colts",
+      "opponentCode": "IND",
+      "rank": 2644,
+      "gameId": "211120",
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423282",
@@ -667,9 +877,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2857,
+      "rank": 2672,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423283",
@@ -688,9 +898,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2858,
+      "rank": 2673,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18460008",
@@ -709,9 +919,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2861,
+      "rank": 2677,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18388699",
@@ -730,9 +940,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2862,
+      "rank": 2682,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18419949",
@@ -751,9 +961,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2864,
+      "rank": 2684,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18392878",
@@ -772,9 +982,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2884,
+      "rank": 2706,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423280",
@@ -793,9 +1003,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2887,
+      "rank": 2710,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
       "projectionId": "18423284",
@@ -814,16 +1024,16 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2888,
+      "rank": 2711,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     },
     {
-      "projectionId": "18471679",
-      "playerId": "336290",
+      "projectionId": "18481827",
+      "playerId": "249686",
       "status": "pre_game",
-      "player": "Colbie Young",
-      "stat": "Rec Targets",
+      "player": "Samaje Perine",
+      "stat": "Receptions",
       "line": "1.5",
       "sport": "NFL",
       "startTime": "12/26/26 03:30 PM CST",
@@ -835,9 +1045,9 @@
       "teamCode": "CIN",
       "Opponent": "Indianapolis Colts",
       "opponentCode": "IND",
-      "rank": 2894,
+      "rank": 2724,
       "gameId": "211120",
-      "providerFetchedAt": "2026-12-24T12:04:27.289Z"
+      "providerFetchedAt": "2026-12-25T12:04:28.712Z"
     }
   ]
 }

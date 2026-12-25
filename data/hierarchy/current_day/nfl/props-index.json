@@ -1,34 +1,65 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "36a5d5496916e39a4f259f4c314a5c6ad40a384027adbe04ce173a0e0e493667",
-  "sourceScrapedAt": "2026-12-24T12:05:37.802Z",
-  "sourceScrapedDate": "Thursday, December 24, 2026 at 06:05 AM CST",
-  "observedDate": "2026-12-24",
+  "sourcePayloadHash": "f7b654aefab2d931da07c4ae8960c06be4df3cec7c22f8a109c8397a3ef12984",
+  "sourceScrapedAt": "2026-12-25T12:05:38.136Z",
+  "sourceScrapedDate": "Friday, December 25, 2026 at 06:05 AM CST",
+  "observedDate": "2026-12-25",
   "completeness": "reported",
   "sport": "NFL",
   "sportSlug": "nfl",
   "dayBranch": "current_day",
-  "gameCount": 1,
-  "propCount": 83,
+  "gameCount": 3,
+  "propCount": 309,
   "games": [
     {
-      "gameId": "206702",
-      "slate": "Late",
-      "startTime": "12/24/26 07:15 PM CST",
-      "startTimeIso": "2026-12-24T19:15:00-06:00",
+      "gameId": "206894",
+      "slate": "Early",
+      "startTime": "12/25/26 12:00 PM CST",
+      "startTimeIso": "2026-12-25T12:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Houston Texans",
-        "Philadelphia Eagles"
+        "Chicago Bears",
+        "Green Bay Packers"
       ],
-      "propCount": 83,
-      "path": "/data/hierarchy/current_day/nfl/props-by-game/206702.json"
+      "propCount": 114,
+      "path": "/data/hierarchy/current_day/nfl/props-by-game/206894.json"
+    },
+    {
+      "gameId": "206895",
+      "slate": "Late",
+      "startTime": "12/25/26 03:30 PM CST",
+      "startTimeIso": "2026-12-25T15:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Buffalo Bills",
+        "Denver Broncos"
+      ],
+      "propCount": 103,
+      "path": "/data/hierarchy/current_day/nfl/props-by-game/206895.json"
+    },
+    {
+      "gameId": "207011",
+      "slate": "Late",
+      "startTime": "12/25/26 07:15 PM CST",
+      "startTimeIso": "2026-12-25T19:15:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Los Angeles Rams",
+        "Seattle Seahawks"
+      ],
+      "propCount": 92,
+      "path": "/data/hierarchy/current_day/nfl/props-by-game/207011.json"
     }
   ],
   "slates": [
     {
+      "slate": "early",
+      "propCount": 114,
+      "path": "/data/hierarchy/current_day/nfl/props-by-slate/early.json"
+    },
+    {
       "slate": "late",
-      "propCount": 83,
+      "propCount": 195,
       "path": "/data/hierarchy/current_day/nfl/props-by-slate/late.json"
     }
   ]
