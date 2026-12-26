@@ -1,47 +1,143 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "f7b654aefab2d931da07c4ae8960c06be4df3cec7c22f8a109c8397a3ef12984",
-  "sourceScrapedAt": "2026-12-25T12:05:38.136Z",
-  "sourceScrapedDate": "Friday, December 25, 2026 at 06:05 AM CST",
-  "observedDate": "2026-12-26",
+  "sourcePayloadHash": "9a1820ea4271e6607a3112ab3c2c74a83ef361a41cfe273845cc3159482bb761",
+  "sourceScrapedAt": "2026-12-26T12:06:04.121Z",
+  "sourceScrapedDate": "Saturday, December 26, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-27",
   "completeness": "reported",
   "sport": "NFL",
   "sportSlug": "nfl",
   "dayBranch": "tomorrow",
-  "gameCount": 2,
-  "propCount": 194,
+  "gameCount": 9,
+  "propCount": 703,
   "games": [
     {
-      "gameId": "211120",
-      "slate": "Late",
-      "startTime": "12/26/26 03:30 PM CST",
-      "startTimeIso": "2026-12-26T15:30:00-06:00",
+      "gameId": "207136",
+      "slate": "Early",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeIso": "2026-12-27T12:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Cincinnati Bengals",
-        "Indianapolis Colts"
+        "New England Patriots",
+        "New York Jets"
       ],
-      "propCount": 95,
-      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/211120.json"
+      "propCount": 83,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/207136.json"
     },
     {
-      "gameId": "211121",
-      "slate": "Late",
-      "startTime": "12/26/26 07:00 PM CST",
-      "startTimeIso": "2026-12-26T19:00:00-06:00",
+      "gameId": "207137",
+      "slate": "Early",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeIso": "2026-12-27T12:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Minnesota Vikings",
-        "Washington Commanders"
+        "Los Angeles Chargers",
+        "Miami Dolphins"
       ],
-      "propCount": 99,
-      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/211121.json"
+      "propCount": 62,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/207137.json"
+    },
+    {
+      "gameId": "207138",
+      "slate": "Early",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeIso": "2026-12-27T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Arizona Cardinals",
+        "New Orleans Saints"
+      ],
+      "propCount": 81,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/207138.json"
+    },
+    {
+      "gameId": "207139",
+      "slate": "Early",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeIso": "2026-12-27T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Baltimore Ravens",
+        "Cleveland Browns"
+      ],
+      "propCount": 83,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/207139.json"
+    },
+    {
+      "gameId": "211122",
+      "slate": "Early",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeIso": "2026-12-27T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Atlanta Falcons",
+        "Tampa Bay Buccaneers"
+      ],
+      "propCount": 78,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/211122.json"
+    },
+    {
+      "gameId": "211123",
+      "slate": "Early",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeIso": "2026-12-27T12:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Carolina Panthers",
+        "Pittsburgh Steelers"
+      ],
+      "propCount": 84,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/211123.json"
+    },
+    {
+      "gameId": "207183",
+      "slate": "Late",
+      "startTime": "12/27/26 03:05 PM CST",
+      "startTimeIso": "2026-12-27T15:05:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Las Vegas Raiders",
+        "Tennessee Titans"
+      ],
+      "propCount": 64,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/207183.json"
+    },
+    {
+      "gameId": "207140",
+      "slate": "Late",
+      "startTime": "12/27/26 03:25 PM CST",
+      "startTimeIso": "2026-12-27T15:25:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Kansas City Chiefs",
+        "San Francisco 49ers"
+      ],
+      "propCount": 81,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/207140.json"
+    },
+    {
+      "gameId": "207256",
+      "slate": "Late",
+      "startTime": "12/27/26 07:20 PM CST",
+      "startTimeIso": "2026-12-27T19:20:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Dallas Cowboys",
+        "Jacksonville Jaguars"
+      ],
+      "propCount": 87,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/207256.json"
     }
   ],
   "slates": [
     {
+      "slate": "early",
+      "propCount": 471,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-slate/early.json"
+    },
+    {
       "slate": "late",
-      "propCount": 194,
+      "propCount": 232,
       "path": "/data/hierarchy/tomorrow/nfl/props-by-slate/late.json"
     }
   ]

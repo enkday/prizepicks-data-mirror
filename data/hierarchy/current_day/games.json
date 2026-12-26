@@ -1,22 +1,70 @@
 [
   {
-    "gameId": "206894",
+    "gameId": "211120",
     "sport": "NFL",
-    "startTime": "12/25/26 12:00 PM CST",
-    "startTimeIso": "2026-12-25T12:00:00-06:00",
+    "startTime": "12/26/26 03:30 PM CST",
+    "startTimeIso": "2026-12-26T15:30:00-06:00",
     "teams": [
-      "Chicago Bears",
-      "Green Bay Packers"
+      "Cincinnati Bengals",
+      "Indianapolis Colts"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T15:30:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Cincinnati Bengals",
+        "Indianapolis Colts"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "211121",
+    "sport": "NFL",
+    "startTime": "12/26/26 07:00 PM CST",
+    "startTimeIso": "2026-12-26T19:00:00-06:00",
+    "teams": [
+      "Minnesota Vikings",
+      "Washington Commanders"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T19:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Minnesota Vikings",
+        "Washington Commanders"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207867",
+    "sport": "NCAAF",
+    "startTime": "12/26/26 11:00 AM CST",
+    "startTimeIso": "2026-12-26T11:00:00-06:00",
+    "teams": [
+      "Northwestern Wildcats",
+      "Virginia Cavaliers"
     ],
     "slate": "Early",
     "dayBranch": "current_day",
     "startTimeObservations": [
-      "2026-12-25T12:00:00-06:00"
+      "2026-12-26T11:00:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Chicago Bears",
-        "Green Bay Packers"
+        "Northwestern Wildcats",
+        "Virginia Cavaliers"
       ]
     ],
     "sourceEventConflict": false,
@@ -24,95 +72,23 @@
     "startTimeSelectionRule": "linked-provider-game"
   },
   {
-    "gameId": "206895",
-    "sport": "NFL",
-    "startTime": "12/25/26 03:30 PM CST",
-    "startTimeIso": "2026-12-25T15:30:00-06:00",
+    "gameId": "207868",
+    "sport": "NCAAF",
+    "startTime": "12/26/26 01:00 PM CST",
+    "startTimeIso": "2026-12-26T13:00:00-06:00",
     "teams": [
-      "Buffalo Bills",
-      "Denver Broncos"
-    ],
-    "slate": "Late",
-    "dayBranch": "current_day",
-    "startTimeObservations": [
-      "2026-12-25T15:30:00-06:00"
-    ],
-    "teamPairObservations": [
-      [
-        "Buffalo Bills",
-        "Denver Broncos"
-      ]
-    ],
-    "sourceEventConflict": false,
-    "eventTimeVerified": true,
-    "startTimeSelectionRule": "linked-provider-game"
-  },
-  {
-    "gameId": "207011",
-    "sport": "NFL",
-    "startTime": "12/25/26 07:15 PM CST",
-    "startTimeIso": "2026-12-25T19:15:00-06:00",
-    "teams": [
-      "Los Angeles Rams",
-      "Seattle Seahawks"
-    ],
-    "slate": "Late",
-    "dayBranch": "current_day",
-    "startTimeObservations": [
-      "2026-12-25T19:15:00-06:00"
-    ],
-    "teamPairObservations": [
-      [
-        "Los Angeles Rams",
-        "Seattle Seahawks"
-      ]
-    ],
-    "sourceEventConflict": false,
-    "eventTimeVerified": true,
-    "startTimeSelectionRule": "linked-provider-game"
-  },
-  {
-    "gameId": "207022",
-    "sport": "NBA",
-    "startTime": "12/25/26 09:30 PM CST",
-    "startTimeIso": "2026-12-25T21:30:00-06:00",
-    "teams": [
-      "Denver Nuggets",
-      "Golden State Warriors"
-    ],
-    "slate": "Late",
-    "dayBranch": "current_day",
-    "startTimeObservations": [
-      "2026-12-25T21:30:00-06:00"
-    ],
-    "teamPairObservations": [
-      [
-        "Denver Nuggets",
-        "Golden State Warriors"
-      ]
-    ],
-    "sourceEventConflict": false,
-    "eventTimeVerified": true,
-    "startTimeSelectionRule": "linked-provider-game"
-  },
-  {
-    "gameId": "206842",
-    "sport": "NBA",
-    "startTime": "12/25/26 11:00 AM CST",
-    "startTimeIso": "2026-12-25T11:00:00-06:00",
-    "teams": [
-      "New York Knicks",
-      "San Antonio Spurs"
+      "James Madison Dukes",
+      "Pittsburgh Panthers"
     ],
     "slate": "Early",
     "dayBranch": "current_day",
     "startTimeObservations": [
-      "2026-12-25T11:00:00-06:00"
+      "2026-12-26T13:00:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "New York Knicks",
-        "San Antonio Spurs"
+        "James Madison Dukes",
+        "Pittsburgh Panthers"
       ]
     ],
     "sourceEventConflict": false,
@@ -120,23 +96,23 @@
     "startTimeSelectionRule": "linked-provider-game"
   },
   {
-    "gameId": "206843",
-    "sport": "NBA",
-    "startTime": "12/25/26 01:30 PM CST",
-    "startTimeIso": "2026-12-25T13:30:00-06:00",
+    "gameId": "207869",
+    "sport": "NCAAF",
+    "startTime": "12/26/26 02:30 PM CST",
+    "startTimeIso": "2026-12-26T14:30:00-06:00",
     "teams": [
-      "Boston Celtics",
-      "Miami Heat"
+      "Illinois Fighting Illini",
+      "North Carolina Tar Heels"
     ],
     "slate": "Early",
     "dayBranch": "current_day",
     "startTimeObservations": [
-      "2026-12-25T13:30:00-06:00"
+      "2026-12-26T14:30:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Boston Celtics",
-        "Miami Heat"
+        "Illinois Fighting Illini",
+        "North Carolina Tar Heels"
       ]
     ],
     "sourceEventConflict": false,
@@ -144,23 +120,23 @@
     "startTimeSelectionRule": "linked-provider-game"
   },
   {
-    "gameId": "206844",
-    "sport": "NBA",
-    "startTime": "12/25/26 04:00 PM CST",
-    "startTimeIso": "2026-12-25T16:00:00-06:00",
+    "gameId": "207870",
+    "sport": "NCAAF",
+    "startTime": "12/26/26 04:30 PM CST",
+    "startTimeIso": "2026-12-26T16:30:00-06:00",
     "teams": [
-      "Los Angeles Lakers",
-      "Philadelphia 76ers"
+      "Central Michigan Chippewas",
+      "Marshall Thundering Herd"
     ],
     "slate": "Late",
     "dayBranch": "current_day",
     "startTimeObservations": [
-      "2026-12-25T16:00:00-06:00"
+      "2026-12-26T16:30:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Los Angeles Lakers",
-        "Philadelphia 76ers"
+        "Central Michigan Chippewas",
+        "Marshall Thundering Herd"
       ]
     ],
     "sourceEventConflict": false,
@@ -168,23 +144,215 @@
     "startTimeSelectionRule": "linked-provider-game"
   },
   {
-    "gameId": "207021",
-    "sport": "NBA",
-    "startTime": "12/25/26 07:00 PM CST",
-    "startTimeIso": "2026-12-25T19:00:00-06:00",
+    "gameId": "207871",
+    "sport": "NCAAF",
+    "startTime": "12/26/26 06:30 PM CST",
+    "startTimeIso": "2026-12-26T18:30:00-06:00",
     "teams": [
-      "Minnesota Timberwolves",
-      "Oklahoma City Thunder"
+      "Minnesota Golden Gophers",
+      "UCF Knights"
     ],
     "slate": "Late",
     "dayBranch": "current_day",
     "startTimeObservations": [
-      "2026-12-25T19:00:00-06:00"
+      "2026-12-26T18:30:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Minnesota Timberwolves",
-        "Oklahoma City Thunder"
+        "Minnesota Golden Gophers",
+        "UCF Knights"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207023",
+    "sport": "NBA",
+    "startTime": "12/26/26 12:00 PM CST",
+    "startTimeIso": "2026-12-26T12:00:00-06:00",
+    "teams": [
+      "Portland Trail Blazers",
+      "Washington Wizards"
+    ],
+    "slate": "Early",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T12:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Portland Trail Blazers",
+        "Washington Wizards"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207024",
+    "sport": "NBA",
+    "startTime": "12/26/26 02:30 PM CST",
+    "startTimeIso": "2026-12-26T14:30:00-06:00",
+    "teams": [
+      "Atlanta Hawks",
+      "Charlotte Hornets"
+    ],
+    "slate": "Early",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T14:30:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Atlanta Hawks",
+        "Charlotte Hornets"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207025",
+    "sport": "NBA",
+    "startTime": "12/26/26 04:00 PM CST",
+    "startTimeIso": "2026-12-26T16:00:00-06:00",
+    "teams": [
+      "Indiana Pacers",
+      "Utah Jazz"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T16:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Indiana Pacers",
+        "Utah Jazz"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207026",
+    "sport": "NBA",
+    "startTime": "12/26/26 05:00 PM CST",
+    "startTimeIso": "2026-12-26T17:00:00-06:00",
+    "teams": [
+      "Brooklyn Nets",
+      "New Orleans Pelicans"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T17:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Brooklyn Nets",
+        "New Orleans Pelicans"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207027",
+    "sport": "NBA",
+    "startTime": "12/26/26 06:00 PM CST",
+    "startTimeIso": "2026-12-26T18:00:00-06:00",
+    "teams": [
+      "Orlando Magic",
+      "Toronto Raptors"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T18:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Orlando Magic",
+        "Toronto Raptors"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207154",
+    "sport": "NBA",
+    "startTime": "12/26/26 07:00 PM CST",
+    "startTimeIso": "2026-12-26T19:00:00-06:00",
+    "teams": [
+      "Chicago Bulls",
+      "Detroit Pistons"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T19:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Chicago Bulls",
+        "Detroit Pistons"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207155",
+    "sport": "NBA",
+    "startTime": "12/26/26 07:00 PM CST",
+    "startTimeIso": "2026-12-26T19:00:00-06:00",
+    "teams": [
+      "Dallas Mavericks",
+      "Phoenix Suns"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T19:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Dallas Mavericks",
+        "Phoenix Suns"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "207156",
+    "sport": "NBA",
+    "startTime": "12/26/26 09:30 PM CST",
+    "startTimeIso": "2026-12-26T21:30:00-06:00",
+    "teams": [
+      "LA Clippers",
+      "Memphis Grizzlies"
+    ],
+    "slate": "Late",
+    "dayBranch": "current_day",
+    "startTimeObservations": [
+      "2026-12-26T21:30:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "LA Clippers",
+        "Memphis Grizzlies"
       ]
     ],
     "sourceEventConflict": false,
