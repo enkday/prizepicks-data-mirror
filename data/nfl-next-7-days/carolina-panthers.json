@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-26T12:06:04.121Z",
-  "scrapedDate": "Saturday, December 26, 2026 at 06:06 AM CST",
+  "scrapedAt": "2026-12-27T12:06:33.904Z",
+  "scrapedDate": "Sunday, December 27, 2026 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 967,
-    "sourceCount": 6747,
-    "acceptedCount": 967,
-    "excludedCount": 5780,
+    "count": 843,
+    "sourceCount": 6169,
+    "acceptedCount": 843,
+    "excludedCount": 5326,
     "rejectedCount": 0,
-    "publishedCount": 967,
-    "providerFetchedAt": "2026-12-26T12:04:14.862Z",
+    "publishedCount": 843,
+    "providerFetchedAt": "2026-12-27T12:04:58.094Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Carolina Panthers",
-  "totalProps": 40,
+  "totalProps": 42,
   "props": [
     {
       "projectionId": "18387719",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Bryce Young",
       "stat": "Pass Yards",
-      "line": "230.5",
+      "line": "228.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3542,
+      "rank": 2500,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18473868",
@@ -58,9 +58,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3582,
+      "rank": 2541,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18388413",
@@ -79,9 +79,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3588,
+      "rank": 2544,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18387715",
@@ -89,7 +89,7 @@
       "status": "pre_game",
       "player": "Tetairoa McMillan",
       "stat": "Receiving Yards",
-      "line": "72.5",
+      "line": "67.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -100,9 +100,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3596,
+      "rank": 2565,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18409002",
@@ -110,7 +110,7 @@
       "status": "pre_game",
       "player": "Bryce Young",
       "stat": "Completion Percentage",
-      "line": "63.1",
+      "line": "66.2",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -121,9 +121,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3606,
+      "rank": 2566,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18387717",
@@ -142,9 +142,30 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3643,
+      "rank": 2604,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
+    },
+    {
+      "projectionId": "18481706",
+      "playerId": "213065",
+      "status": "pre_game",
+      "player": "Tommy Tremble",
+      "stat": "Receiving Yards",
+      "line": "37.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2630,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18479002",
@@ -163,30 +184,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3672,
+      "rank": 2632,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
-    },
-    {
-      "projectionId": "18481706",
-      "playerId": "213065",
-      "status": "pre_game",
-      "player": "Tommy Tremble",
-      "stat": "Receiving Yards",
-      "line": "35.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Carolina Panthers",
-      "teamCode": "CAR",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 3673,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18408973",
@@ -205,9 +205,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3679,
+      "rank": 2638,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18442251",
@@ -215,7 +215,7 @@
       "status": "pre_game",
       "player": "Tetairoa McMillan",
       "stat": "Longest Reception",
-      "line": "25.5",
+      "line": "24.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -226,9 +226,30 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3723,
+      "rank": 2685,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
+    },
+    {
+      "projectionId": "18408972",
+      "playerId": "210975",
+      "status": "pre_game",
+      "player": "Bryce Young",
+      "stat": "Pass Completions",
+      "line": "21.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2692,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18442248",
@@ -247,30 +268,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3738,
+      "rank": 2696,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
-    },
-    {
-      "projectionId": "18408972",
-      "playerId": "210975",
-      "status": "pre_game",
-      "player": "Bryce Young",
-      "stat": "Pass Completions",
-      "line": "20.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Carolina Panthers",
-      "teamCode": "CAR",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 3741,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18408983",
@@ -289,9 +289,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3742,
+      "rank": 2699,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18388423",
@@ -310,16 +310,37 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3749,
+      "rank": 2706,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
-      "projectionId": "18425494",
-      "playerId": "220222",
+      "projectionId": "18408987",
+      "playerId": "210782",
       "status": "pre_game",
-      "player": "Jonathon Brooks",
-      "stat": "Rush Yards",
+      "player": "Chuba Hubbard",
+      "stat": "Rush Attempts",
+      "line": "19",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2740,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
+    },
+    {
+      "projectionId": "18504037",
+      "playerId": "213065",
+      "status": "pre_game",
+      "player": "Tommy Tremble",
+      "stat": "Longest Reception",
       "line": "17.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
@@ -331,9 +352,30 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3785,
+      "rank": 2748,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
+    },
+    {
+      "projectionId": "18425494",
+      "playerId": "220222",
+      "status": "pre_game",
+      "player": "Jonathon Brooks",
+      "stat": "Rush Yards",
+      "line": "16.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2751,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18425484",
@@ -341,7 +383,7 @@
       "status": "pre_game",
       "player": "Chuba Hubbard",
       "stat": "Longest Rush",
-      "line": "16.5",
+      "line": "15.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -352,30 +394,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3789,
+      "rank": 2755,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
-    },
-    {
-      "projectionId": "18504037",
-      "playerId": "213065",
-      "status": "pre_game",
-      "player": "Tommy Tremble",
-      "stat": "Longest Reception",
-      "line": "16.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Carolina Panthers",
-      "teamCode": "CAR",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 3790,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18481697",
@@ -394,9 +415,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3814,
+      "rank": 2773,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18425507",
@@ -404,7 +425,7 @@
       "status": "pre_game",
       "player": "Chuba Hubbard",
       "stat": "Longest Reception",
-      "line": "10.5",
+      "line": "11.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -415,9 +436,30 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3836,
+      "rank": 2799,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
+    },
+    {
+      "projectionId": "18504036",
+      "playerId": "247498",
+      "status": "pre_game",
+      "player": "Mitchell Evans",
+      "stat": "Longest Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2800,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18480091",
@@ -436,30 +478,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3837,
+      "rank": 2805,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
-    },
-    {
-      "projectionId": "18504036",
-      "playerId": "247498",
-      "status": "pre_game",
-      "player": "Mitchell Evans",
-      "stat": "Longest Reception",
-      "line": "10.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Carolina Panthers",
-      "teamCode": "CAR",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 3840,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18480092",
@@ -478,9 +499,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3862,
+      "rank": 2830,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18423876",
@@ -488,7 +509,7 @@
       "status": "pre_game",
       "player": "Tetairoa McMillan",
       "stat": "Rec Targets",
-      "line": "8",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "12/27/26 12:00 PM CST",
       "startTimeCST": "12/27/26 12:00 PM CST",
@@ -499,9 +520,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3878,
+      "rank": 2849,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18478986",
@@ -520,9 +541,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3889,
+      "rank": 2870,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18409003",
@@ -541,9 +562,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3892,
+      "rank": 2874,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18393784",
@@ -562,9 +583,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3907,
+      "rank": 2895,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18423875",
@@ -583,9 +604,30 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3916,
+      "rank": 2903,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
+    },
+    {
+      "projectionId": "18507073",
+      "playerId": "213065",
+      "status": "pre_game",
+      "player": "Tommy Tremble",
+      "stat": "Rec Targets",
+      "line": "5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 2914,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18480090",
@@ -604,9 +646,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3929,
+      "rank": 2924,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18408982",
@@ -625,9 +667,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3941,
+      "rank": 2939,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18485266",
@@ -646,9 +688,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3943,
+      "rank": 2940,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18387713",
@@ -667,9 +709,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3944,
+      "rank": 2942,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18393821",
@@ -688,9 +730,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3949,
+      "rank": 2947,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18423874",
@@ -709,9 +751,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3960,
+      "rank": 2956,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18425495",
@@ -730,9 +772,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3962,
+      "rank": 2959,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18460732",
@@ -751,9 +793,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3964,
+      "rank": 2961,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18393844",
@@ -772,9 +814,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3976,
+      "rank": 2979,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18473886",
@@ -793,9 +835,30 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 3996,
+      "rank": 2998,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
+    },
+    {
+      "projectionId": "18507074",
+      "playerId": "247498",
+      "status": "pre_game",
+      "player": "Mitchell Evans",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "12/27/26 12:00 PM CST",
+      "startTimeCST": "12/27/26 12:00 PM CST",
+      "startDateCST": "2026-12-27",
+      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Carolina Panthers",
+      "teamCode": "CAR",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 3006,
+      "gameId": "211123",
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18387716",
@@ -814,9 +877,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4007,
+      "rank": 3019,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     },
     {
       "projectionId": "18485281",
@@ -835,30 +898,9 @@
       "teamCode": "CAR",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4034,
+      "rank": 3040,
       "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
-    },
-    {
-      "projectionId": "18393783",
-      "playerId": "210975",
-      "status": "pre_game",
-      "player": "Bryce Young",
-      "stat": "INT",
-      "line": "0.5",
-      "sport": "NFL",
-      "startTime": "12/27/26 12:00 PM CST",
-      "startTimeCST": "12/27/26 12:00 PM CST",
-      "startDateCST": "2026-12-27",
-      "startTimeIso": "2026-12-27T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Carolina Panthers",
-      "teamCode": "CAR",
-      "Opponent": "Pittsburgh Steelers",
-      "opponentCode": "PIT",
-      "rank": 4066,
-      "gameId": "211123",
-      "providerFetchedAt": "2026-12-26T12:04:14.862Z"
+      "providerFetchedAt": "2026-12-27T12:04:58.094Z"
     }
   ]
 }

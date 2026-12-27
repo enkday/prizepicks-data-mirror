@@ -1,0 +1,53 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "d16a6dc38227996abe44db3d3fc6b8f54ecdc064d51fa31b8cf21b758cbbccbd",
+  "sourceScrapedAt": "2026-12-27T12:06:33.904Z",
+  "sourceScrapedDate": "Sunday, December 27, 2026 at 06:06 AM CST",
+  "observedDate": "2026-12-28",
+  "completeness": "reported",
+  "sport": "NCAAF",
+  "sportSlug": "ncaaf",
+  "dayBranch": "tomorrow",
+  "gameCount": 2,
+  "propCount": 16,
+  "games": [
+    {
+      "gameId": "207872",
+      "slate": "Early",
+      "startTime": "12/28/26 01:00 PM CST",
+      "startTimeIso": "2026-12-28T13:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Army Black Knights",
+        "Virginia Tech Hokies"
+      ],
+      "propCount": 5,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207872.json"
+    },
+    {
+      "gameId": "207263",
+      "slate": "Late",
+      "startTime": "12/28/26 04:00 PM CST",
+      "startTimeIso": "2026-12-28T16:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Arizona Wildcats",
+        "Duke Blue Devils"
+      ],
+      "propCount": 11,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207263.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "early",
+      "propCount": 5,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/early.json"
+    },
+    {
+      "slate": "late",
+      "propCount": 11,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/late.json"
+    }
+  ]
+}
