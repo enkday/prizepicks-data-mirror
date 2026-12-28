@@ -1,52 +1,65 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "d16a6dc38227996abe44db3d3fc6b8f54ecdc064d51fa31b8cf21b758cbbccbd",
-  "sourceScrapedAt": "2026-12-27T12:06:33.904Z",
-  "sourceScrapedDate": "Sunday, December 27, 2026 at 06:06 AM CST",
-  "observedDate": "2026-12-28",
+  "sourcePayloadHash": "34b94c699f14e9e33d2db9efad9e193ac1972f4073e558ab71a53f93f4715ba7",
+  "sourceScrapedAt": "2026-12-28T12:05:43.030Z",
+  "sourceScrapedDate": "Monday, December 28, 2026 at 06:05 AM CST",
+  "observedDate": "2026-12-29",
   "completeness": "reported",
   "sport": "NCAAF",
   "sportSlug": "ncaaf",
   "dayBranch": "tomorrow",
-  "gameCount": 2,
-  "propCount": 16,
+  "gameCount": 3,
+  "propCount": 52,
   "games": [
     {
-      "gameId": "207872",
+      "gameId": "207873",
       "slate": "Early",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeIso": "2026-12-28T13:00:00-06:00",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeIso": "2026-12-29T13:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Army Black Knights",
-        "Virginia Tech Hokies"
+        "East Carolina Pirates",
+        "South Carolina Gamecocks"
       ],
-      "propCount": 5,
-      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207872.json"
+      "propCount": 28,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207873.json"
     },
     {
-      "gameId": "207263",
+      "gameId": "207874",
       "slate": "Late",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeIso": "2026-12-28T16:00:00-06:00",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeIso": "2026-12-29T16:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Arizona Wildcats",
-        "Duke Blue Devils"
+        "Clemson Tigers",
+        "Oklahoma State Cowboys"
       ],
-      "propCount": 11,
-      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207263.json"
+      "propCount": 3,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207874.json"
+    },
+    {
+      "gameId": "207695",
+      "slate": "Late",
+      "startTime": "12/29/26 08:00 PM CST",
+      "startTimeIso": "2026-12-29T20:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Houston Cougars",
+        "Oregon Ducks"
+      ],
+      "propCount": 21,
+      "path": "/data/hierarchy/tomorrow/ncaaf/props-by-game/207695.json"
     }
   ],
   "slates": [
     {
       "slate": "early",
-      "propCount": 5,
+      "propCount": 28,
       "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/early.json"
     },
     {
       "slate": "late",
-      "propCount": 11,
+      "propCount": 24,
       "path": "/data/hierarchy/tomorrow/ncaaf/props-by-slate/late.json"
     }
   ]
