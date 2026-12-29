@@ -1,843 +1,24 @@
 {
-  "scrapedAt": "2026-12-28T12:05:43.030Z",
-  "scrapedDate": "Monday, December 28, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-29T12:05:33.396Z",
+  "scrapedDate": "Tuesday, December 29, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NCAAF",
     "ok": true,
     "status": 200,
-    "count": 296,
-    "sourceCount": 3140,
-    "acceptedCount": 296,
-    "excludedCount": 2844,
+    "count": 294,
+    "sourceCount": 3172,
+    "acceptedCount": 294,
+    "excludedCount": 2878,
     "rejectedCount": 0,
-    "publishedCount": 296,
-    "providerFetchedAt": "2026-12-28T12:04:35.694Z",
+    "publishedCount": 294,
+    "providerFetchedAt": "2026-12-29T12:04:26.829Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NCAAF",
   "day": "next-7-days",
-  "totalProps": 296,
+  "totalProps": 294,
   "props": [
-    {
-      "projectionId": "18420478",
-      "playerId": "342803",
-      "status": "pre_game",
-      "player": "Ethan Grunkemeyer",
-      "stat": "Pass Yards",
-      "line": "193.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 5,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18420473",
-      "playerId": "282532",
-      "status": "pre_game",
-      "player": "Jeffrey Overton Jr.",
-      "stat": "Rush Yards",
-      "line": "77.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 29,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18420472",
-      "playerId": "263894",
-      "status": "pre_game",
-      "player": "Cale Hellums",
-      "stat": "Rush Yards",
-      "line": "74.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Army Black Knights",
-      "teamCode": "ARMY",
-      "Opponent": "Virginia Tech Hokies",
-      "opponentCode": "VT",
-      "rank": 30,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18420471",
-      "playerId": "342700",
-      "status": "pre_game",
-      "player": "Godspower Nwawuihe",
-      "stat": "Rush Yards",
-      "line": "61.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Army Black Knights",
-      "teamCode": "ARMY",
-      "Opponent": "Virginia Tech Hokies",
-      "opponentCode": "VT",
-      "rank": 36,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18420477",
-      "playerId": "342809",
-      "status": "pre_game",
-      "player": "Que'Sean Brown",
-      "stat": "Receiving Yards",
-      "line": "55.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 41,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18542692",
-      "playerId": "372054",
-      "status": "pre_game",
-      "player": "Bryson Luter",
-      "stat": "Rush Yards",
-      "line": "54.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Army Black Knights",
-      "teamCode": "ARMY",
-      "Opponent": "Virginia Tech Hokies",
-      "opponentCode": "VT",
-      "rank": 42,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18420474",
-      "playerId": "263894",
-      "status": "pre_game",
-      "player": "Cale Hellums",
-      "stat": "Pass Yards",
-      "line": "51.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Army Black Knights",
-      "teamCode": "ARMY",
-      "Opponent": "Virginia Tech Hokies",
-      "opponentCode": "VT",
-      "rank": 43,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18420468",
-      "playerId": "342807",
-      "status": "pre_game",
-      "player": "Luke Reynolds",
-      "stat": "Receiving Yards",
-      "line": "49.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 48,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18547734",
-      "playerId": "344305",
-      "status": "pre_game",
-      "player": "Marlion Jackson",
-      "stat": "Receiving Yards",
-      "line": "25.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 62,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18548047",
-      "playerId": "265124",
-      "status": "pre_game",
-      "player": "Parker Poloskey",
-      "stat": "Receiving Yards",
-      "line": "15.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Army Black Knights",
-      "teamCode": "ARMY",
-      "Opponent": "Virginia Tech Hokies",
-      "opponentCode": "VT",
-      "rank": 70,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18547888",
-      "playerId": "282532",
-      "status": "pre_game",
-      "player": "Jeffrey Overton Jr.",
-      "stat": "Receiving Yards",
-      "line": "10.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 74,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18543579",
-      "playerId": "342809",
-      "status": "pre_game",
-      "player": "Que'Sean Brown",
-      "stat": "Receptions",
-      "line": "5.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 81,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18567599",
-      "playerId": "258972",
-      "status": "pre_game",
-      "player": "John Love",
-      "stat": "Kicking Points",
-      "line": "5.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 86,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18567601",
-      "playerId": "265388",
-      "status": "pre_game",
-      "player": "Dawson Jones",
-      "stat": "Kicking Points",
-      "line": "5.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Army Black Knights",
-      "teamCode": "ARMY",
-      "Opponent": "Virginia Tech Hokies",
-      "opponentCode": "VT",
-      "rank": 87,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18543111",
-      "playerId": "342807",
-      "status": "pre_game",
-      "player": "Luke Reynolds",
-      "stat": "Receptions",
-      "line": "4.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 88,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18567602",
-      "playerId": "265388",
-      "status": "pre_game",
-      "player": "Dawson Jones",
-      "stat": "PAT Made",
-      "line": "2.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Army Black Knights",
-      "teamCode": "ARMY",
-      "Opponent": "Virginia Tech Hokies",
-      "opponentCode": "VT",
-      "rank": 102,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18568785",
-      "playerId": "258972",
-      "status": "pre_game",
-      "player": "John Love",
-      "stat": "PAT Made",
-      "line": "2.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 01:00 PM CST",
-      "startTimeCST": "12/28/26 01:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Virginia Tech Hokies",
-      "teamCode": "VT",
-      "Opponent": "Army Black Knights",
-      "opponentCode": "ARMY",
-      "rank": 104,
-      "gameId": "207872",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18492377",
-      "playerId": "342758",
-      "status": "pre_game",
-      "player": "Isaiah Mizell",
-      "stat": "Anytime TDs",
-      "line": "0.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 171,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402775",
-      "playerId": "257389",
-      "status": "pre_game",
-      "player": "Noah Fifita",
-      "stat": "Pass Yards",
-      "line": "298.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 181,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18549730",
-      "playerId": "376787",
-      "status": "pre_game",
-      "player": "Dan Mahan",
-      "stat": "Pass Yards",
-      "line": "170.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 190,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402766",
-      "playerId": "262274",
-      "status": "pre_game",
-      "player": "Nate Sheppard",
-      "stat": "Rush Yards",
-      "line": "88.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 209,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402764",
-      "playerId": "268461",
-      "status": "pre_game",
-      "player": "Giovanni Richardson",
-      "stat": "Receiving Yards",
-      "line": "79.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 210,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18551291",
-      "playerId": "342758",
-      "status": "pre_game",
-      "player": "Isaiah Mizell",
-      "stat": "Receiving Yards",
-      "line": "73.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 213,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18551288",
-      "playerId": "257387",
-      "status": "pre_game",
-      "player": "Kedrick Reescano",
-      "stat": "Rush Yards",
-      "line": "33.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 234,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402762",
-      "playerId": "257386",
-      "status": "pre_game",
-      "player": "Chris Hunter III",
-      "stat": "Receiving Yards",
-      "line": "32.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 235,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402769",
-      "playerId": "339776",
-      "status": "pre_game",
-      "player": "Jonah Burton",
-      "stat": "Receiving Yards",
-      "line": "28.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 244,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18550971",
-      "playerId": "260025",
-      "status": "pre_game",
-      "player": "Jeremiah Hasley",
-      "stat": "Receiving Yards",
-      "line": "28.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 245,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402773",
-      "playerId": "339775",
-      "status": "pre_game",
-      "player": "Javen Nicholas",
-      "stat": "Receiving Yards",
-      "line": "22.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 247,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18551300",
-      "playerId": "262274",
-      "status": "pre_game",
-      "player": "Nate Sheppard",
-      "stat": "Receiving Yards",
-      "line": "22.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 248,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402746",
-      "playerId": "257389",
-      "status": "pre_game",
-      "player": "Noah Fifita",
-      "stat": "Rush Yards",
-      "line": "15.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 260,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402754",
-      "playerId": "362088",
-      "status": "pre_game",
-      "player": "Brody Keefe",
-      "stat": "Receiving Yards",
-      "line": "9.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 272,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18567671",
-      "playerId": "258790",
-      "status": "pre_game",
-      "player": "Michael Salgado-Medina",
-      "stat": "Kicking Points",
-      "line": "7.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 281,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18556320",
-      "playerId": "268461",
-      "status": "pre_game",
-      "player": "Giovanni Richardson",
-      "stat": "Receptions",
-      "line": "6.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 284,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18567672",
-      "playerId": "258790",
-      "status": "pre_game",
-      "player": "Michael Salgado-Medina",
-      "stat": "PAT Made",
-      "line": "3.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 303,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18402756",
-      "playerId": "257386",
-      "status": "pre_game",
-      "player": "Chris Hunter III",
-      "stat": "Receptions",
-      "line": "2.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Wildcats",
-      "teamCode": "ARIZ",
-      "Opponent": "Duke Blue Devils",
-      "opponentCode": "DUKE",
-      "rank": 306,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18552965",
-      "playerId": "262274",
-      "status": "pre_game",
-      "player": "Nate Sheppard",
-      "stat": "Receptions",
-      "line": "2.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 308,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18567698",
-      "playerId": "339776",
-      "status": "pre_game",
-      "player": "Jonah Burton",
-      "stat": "Receptions",
-      "line": "2.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 309,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18549620",
-      "playerId": "359980",
-      "status": "pre_game",
-      "player": "Gavin Strange",
-      "stat": "PAT Made",
-      "line": "1.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 320,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18549720",
-      "playerId": "376787",
-      "status": "pre_game",
-      "player": "Dan Mahan",
-      "stat": "INT",
-      "line": "0.5",
-      "sport": "NCAAF",
-      "startTime": "12/28/26 04:00 PM CST",
-      "startTimeCST": "12/28/26 04:00 PM CST",
-      "startDateCST": "2026-12-28",
-      "startTimeIso": "2026-12-28T17:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Duke Blue Devils",
-      "teamCode": "DUKE",
-      "Opponent": "Arizona Wildcats",
-      "opponentCode": "ARIZ",
-      "rank": 360,
-      "gameId": "207263",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
     {
       "projectionId": "18530203",
       "playerId": "256594",
@@ -855,9 +36,9 @@
       "teamCode": "ECU",
       "Opponent": "South Carolina Gamecocks",
       "opponentCode": "SCAR",
-      "rank": 366,
+      "rank": 1,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515587",
@@ -865,7 +46,7 @@
       "status": "pre_game",
       "player": "LaNorris Sellers",
       "stat": "Pass Yards",
-      "line": "223.5",
+      "line": "221.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -876,30 +57,9 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 374,
+      "rank": 9,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18515576",
-      "playerId": "337527",
-      "status": "pre_game",
-      "player": "DJ Black",
-      "stat": "Receiving Yards",
-      "line": "51.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "South Carolina Gamecocks",
-      "teamCode": "SCAR",
-      "Opponent": "East Carolina Pirates",
-      "opponentCode": "ECU",
-      "rank": 403,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515569",
@@ -907,7 +67,7 @@
       "status": "pre_game",
       "player": "LaNorris Sellers",
       "stat": "Rush Yards",
-      "line": "47.5",
+      "line": "49.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -918,9 +78,30 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 413,
+      "rank": 51,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18515576",
+      "playerId": "337527",
+      "status": "pre_game",
+      "player": "DJ Black",
+      "stat": "Receiving Yards",
+      "line": "49.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "South Carolina Gamecocks",
+      "teamCode": "SCAR",
+      "Opponent": "East Carolina Pirates",
+      "opponentCode": "ECU",
+      "rank": 52,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515573",
@@ -939,9 +120,9 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 414,
+      "rank": 56,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18437332",
@@ -949,7 +130,7 @@
       "status": "pre_game",
       "player": "TJ Engleman Jr.",
       "stat": "Rush Yards",
-      "line": "39.5",
+      "line": "43.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -960,51 +141,9 @@
       "teamCode": "ECU",
       "Opponent": "South Carolina Gamecocks",
       "opponentCode": "SCAR",
-      "rank": 421,
+      "rank": 57,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18437324",
-      "playerId": "256569",
-      "status": "pre_game",
-      "player": "Tyler Johnson",
-      "stat": "Receiving Yards",
-      "line": "37.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "East Carolina Pirates",
-      "teamCode": "ECU",
-      "Opponent": "South Carolina Gamecocks",
-      "opponentCode": "SCAR",
-      "rank": 429,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18437319",
-      "playerId": "344674",
-      "status": "pre_game",
-      "player": "Jason Dickerson",
-      "stat": "Receiving Yards",
-      "line": "33.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "East Carolina Pirates",
-      "teamCode": "ECU",
-      "Opponent": "South Carolina Gamecocks",
-      "opponentCode": "SCAR",
-      "rank": 430,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18437333",
@@ -1012,7 +151,7 @@
       "status": "pre_game",
       "player": "Landon Sides",
       "stat": "Receiving Yards",
-      "line": "33.5",
+      "line": "34.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -1023,9 +162,30 @@
       "teamCode": "ECU",
       "Opponent": "South Carolina Gamecocks",
       "opponentCode": "SCAR",
-      "rank": 431,
+      "rank": 73,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18587316",
+      "playerId": "262870",
+      "status": "pre_game",
+      "player": "Donovan Murph",
+      "stat": "Receiving Yards",
+      "line": "33.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "South Carolina Gamecocks",
+      "teamCode": "SCAR",
+      "Opponent": "East Carolina Pirates",
+      "opponentCode": "ECU",
+      "rank": 76,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515485",
@@ -1044,38 +204,17 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 434,
+      "rank": 77,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18515583",
-      "playerId": "337525",
+      "projectionId": "18437324",
+      "playerId": "256569",
       "status": "pre_game",
-      "player": "Christian Clark",
-      "stat": "Rush Yards",
-      "line": "28.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "South Carolina Gamecocks",
-      "teamCode": "SCAR",
-      "Opponent": "East Carolina Pirates",
-      "opponentCode": "ECU",
-      "rank": 453,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18437330",
-      "playerId": "336865",
-      "status": "pre_game",
-      "player": "Ashton Gray",
-      "stat": "Rush Yards",
-      "line": "23.5",
+      "player": "Tyler Johnson",
+      "stat": "Receiving Yards",
+      "line": "29.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -1086,9 +225,30 @@
       "teamCode": "ECU",
       "Opponent": "South Carolina Gamecocks",
       "opponentCode": "SCAR",
-      "rank": 464,
+      "rank": 84,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18437330",
+      "playerId": "336865",
+      "status": "pre_game",
+      "player": "Ashton Gray",
+      "stat": "Rush Yards",
+      "line": "29.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "East Carolina Pirates",
+      "teamCode": "ECU",
+      "Opponent": "South Carolina Gamecocks",
+      "opponentCode": "SCAR",
+      "rank": 85,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515582",
@@ -1096,7 +256,7 @@
       "status": "pre_game",
       "player": "Brady Hunt",
       "stat": "Receiving Yards",
-      "line": "21.5",
+      "line": "27.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -1107,9 +267,51 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 466,
+      "rank": 100,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18437319",
+      "playerId": "344674",
+      "status": "pre_game",
+      "player": "Jason Dickerson",
+      "stat": "Receiving Yards",
+      "line": "24.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "East Carolina Pirates",
+      "teamCode": "ECU",
+      "Opponent": "South Carolina Gamecocks",
+      "opponentCode": "SCAR",
+      "rank": 104,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18515583",
+      "playerId": "337525",
+      "status": "pre_game",
+      "player": "Christian Clark",
+      "stat": "Rush Yards",
+      "line": "23.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "South Carolina Gamecocks",
+      "teamCode": "SCAR",
+      "Opponent": "East Carolina Pirates",
+      "opponentCode": "ECU",
+      "rank": 106,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18437328",
@@ -1128,9 +330,9 @@
       "teamCode": "ECU",
       "Opponent": "South Carolina Gamecocks",
       "opponentCode": "SCAR",
-      "rank": 474,
+      "rank": 116,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515477",
@@ -1149,9 +351,9 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 475,
+      "rank": 117,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515542",
@@ -1159,7 +361,7 @@
       "status": "pre_game",
       "player": "LaNorris Sellers",
       "stat": "Rush Attempts",
-      "line": "13",
+      "line": "12.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -1170,9 +372,9 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 492,
+      "rank": 142,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515487",
@@ -1191,9 +393,30 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 504,
+      "rank": 151,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18515589",
+      "playerId": "344642",
+      "status": "pre_game",
+      "player": "Jabree Coleman",
+      "stat": "Receiving Yards",
+      "line": "9.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "South Carolina Gamecocks",
+      "teamCode": "SCAR",
+      "Opponent": "East Carolina Pirates",
+      "opponentCode": "ECU",
+      "rank": 153,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515570",
@@ -1212,51 +435,9 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 506,
+      "rank": 157,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18515589",
-      "playerId": "344642",
-      "status": "pre_game",
-      "player": "Jabree Coleman",
-      "stat": "Receiving Yards",
-      "line": "8.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "South Carolina Gamecocks",
-      "teamCode": "SCAR",
-      "Opponent": "East Carolina Pirates",
-      "opponentCode": "ECU",
-      "rank": 507,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18437329",
-      "playerId": "256594",
-      "status": "pre_game",
-      "player": "TJ Engleman Jr.",
-      "stat": "Receiving Yards",
-      "line": "6.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "East Carolina Pirates",
-      "teamCode": "ECU",
-      "Opponent": "South Carolina Gamecocks",
-      "opponentCode": "SCAR",
-      "rank": 514,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515474",
@@ -1275,9 +456,9 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 515,
+      "rank": 166,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18543477",
@@ -1296,17 +477,17 @@
       "teamCode": "ECU",
       "Opponent": "South Carolina Gamecocks",
       "opponentCode": "SCAR",
-      "rank": 516,
+      "rank": 169,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18437325",
-      "playerId": "336865",
+      "projectionId": "18437329",
+      "playerId": "256594",
       "status": "pre_game",
-      "player": "Ashton Gray",
+      "player": "TJ Engleman Jr.",
       "stat": "Receiving Yards",
-      "line": "4.5",
+      "line": "5.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 01:00 PM CST",
       "startTimeCST": "12/29/26 01:00 PM CST",
@@ -1317,9 +498,72 @@
       "teamCode": "ECU",
       "Opponent": "South Carolina Gamecocks",
       "opponentCode": "SCAR",
-      "rank": 526,
+      "rank": 171,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18437325",
+      "playerId": "336865",
+      "status": "pre_game",
+      "player": "Ashton Gray",
+      "stat": "Receiving Yards",
+      "line": "3.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "East Carolina Pirates",
+      "teamCode": "ECU",
+      "Opponent": "South Carolina Gamecocks",
+      "opponentCode": "SCAR",
+      "rank": 187,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18591568",
+      "playerId": "337527",
+      "status": "pre_game",
+      "player": "DJ Black",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "South Carolina Gamecocks",
+      "teamCode": "SCAR",
+      "Opponent": "East Carolina Pirates",
+      "opponentCode": "ECU",
+      "rank": 194,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18599331",
+      "playerId": "336866",
+      "status": "pre_game",
+      "player": "Landon Sides",
+      "stat": "Receptions",
+      "line": "3",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "East Carolina Pirates",
+      "teamCode": "ECU",
+      "Opponent": "South Carolina Gamecocks",
+      "opponentCode": "SCAR",
+      "rank": 195,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515588",
@@ -1338,9 +582,30 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 544,
+      "rank": 201,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18587987",
+      "playerId": "354748",
+      "status": "pre_game",
+      "player": "Ray Ray Joseph Jr.",
+      "stat": "Receptions",
+      "line": "2.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 01:00 PM CST",
+      "startTimeCST": "12/29/26 01:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "East Carolina Pirates",
+      "teamCode": "ECU",
+      "Opponent": "South Carolina Gamecocks",
+      "opponentCode": "SCAR",
+      "rank": 203,
+      "gameId": "207873",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515590",
@@ -1359,51 +624,9 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 559,
+      "rank": 215,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18515591",
-      "playerId": "255294",
-      "status": "pre_game",
-      "player": "LaNorris Sellers",
-      "stat": "Pass TDs",
-      "line": "1.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "South Carolina Gamecocks",
-      "teamCode": "SCAR",
-      "Opponent": "East Carolina Pirates",
-      "opponentCode": "ECU",
-      "rank": 560,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18523538",
-      "playerId": "344642",
-      "status": "pre_game",
-      "player": "Jabree Coleman",
-      "stat": "Receptions",
-      "line": "1.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeCST": "12/29/26 01:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T14:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "South Carolina Gamecocks",
-      "teamCode": "SCAR",
-      "Opponent": "East Carolina Pirates",
-      "opponentCode": "ECU",
-      "rank": 562,
-      "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18515592",
@@ -1422,17 +645,38 @@
       "teamCode": "SCAR",
       "Opponent": "East Carolina Pirates",
       "opponentCode": "ECU",
-      "rank": 608,
+      "rank": 265,
       "gameId": "207873",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18400898",
-      "playerId": "258081",
+      "projectionId": "18592680",
+      "playerId": "374967",
       "status": "pre_game",
-      "player": "Nolan Hauser",
-      "stat": "Kicking Points",
-      "line": "7.5",
+      "player": "Broderick Vehrs",
+      "stat": "Pass Yards",
+      "line": "216.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma State Cowboys",
+      "teamCode": "OKST",
+      "Opponent": "Clemson Tigers",
+      "opponentCode": "CLEM",
+      "rank": 279,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18593016",
+      "playerId": "365087",
+      "status": "pre_game",
+      "player": "Trent Pearman",
+      "stat": "Pass Yards",
+      "line": "186.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 04:30 PM CST",
       "startTimeCST": "12/29/26 04:30 PM CST",
@@ -1443,9 +687,177 @@
       "teamCode": "CLEM",
       "Opponent": "Oklahoma State Cowboys",
       "opponentCode": "OKST",
-      "rank": 628,
+      "rank": 284,
       "gameId": "207874",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18592679",
+      "playerId": "329744",
+      "status": "pre_game",
+      "player": "Caleb Hawkins",
+      "stat": "Rush Yards",
+      "line": "94.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma State Cowboys",
+      "teamCode": "OKST",
+      "Opponent": "Clemson Tigers",
+      "opponentCode": "CLEM",
+      "rank": 297,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18592685",
+      "playerId": "337016",
+      "status": "pre_game",
+      "player": "Justin Bowick",
+      "stat": "Receiving Yards",
+      "line": "55.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma State Cowboys",
+      "teamCode": "OKST",
+      "Opponent": "Clemson Tigers",
+      "opponentCode": "CLEM",
+      "rank": 310,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18592673",
+      "playerId": "337018",
+      "status": "pre_game",
+      "player": "Wyatt Young",
+      "stat": "Receiving Yards",
+      "line": "53.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma State Cowboys",
+      "teamCode": "OKST",
+      "Opponent": "Clemson Tigers",
+      "opponentCode": "CLEM",
+      "rank": 311,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18592681",
+      "playerId": "329744",
+      "status": "pre_game",
+      "player": "Caleb Hawkins",
+      "stat": "Receiving Yards",
+      "line": "32.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma State Cowboys",
+      "teamCode": "OKST",
+      "Opponent": "Clemson Tigers",
+      "opponentCode": "CLEM",
+      "rank": 324,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18593021",
+      "playerId": "365087",
+      "status": "pre_game",
+      "player": "Trent Pearman",
+      "stat": "Rush Yards",
+      "line": "32.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Clemson Tigers",
+      "teamCode": "CLEM",
+      "Opponent": "Oklahoma State Cowboys",
+      "opponentCode": "OKST",
+      "rank": 325,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18592676",
+      "playerId": "340589",
+      "status": "pre_game",
+      "player": "Miles Coleman",
+      "stat": "Receiving Yards",
+      "line": "26.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma State Cowboys",
+      "teamCode": "OKST",
+      "Opponent": "Clemson Tigers",
+      "opponentCode": "CLEM",
+      "rank": 331,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18601061",
+      "playerId": "258081",
+      "status": "pre_game",
+      "player": "Nolan Hauser",
+      "stat": "Kicking Points",
+      "line": "8.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Clemson Tigers",
+      "teamCode": "CLEM",
+      "Opponent": "Oklahoma State Cowboys",
+      "opponentCode": "OKST",
+      "rank": 357,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18592659",
+      "playerId": "337016",
+      "status": "pre_game",
+      "player": "Justin Bowick",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 04:30 PM CST",
+      "startTimeCST": "12/29/26 04:30 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma State Cowboys",
+      "teamCode": "OKST",
+      "Opponent": "Clemson Tigers",
+      "opponentCode": "CLEM",
+      "rank": 370,
+      "gameId": "207874",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18400893",
@@ -1464,30 +876,9 @@
       "teamCode": "CLEM",
       "Opponent": "Oklahoma State Cowboys",
       "opponentCode": "OKST",
-      "rank": 634,
+      "rank": 374,
       "gameId": "207874",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18400887",
-      "playerId": "258081",
-      "status": "pre_game",
-      "player": "Nolan Hauser",
-      "stat": "FG Made",
-      "line": "1.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 04:30 PM CST",
-      "startTimeCST": "12/29/26 04:30 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T17:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Clemson Tigers",
-      "teamCode": "CLEM",
-      "Opponent": "Oklahoma State Cowboys",
-      "opponentCode": "OKST",
-      "rank": 644,
-      "gameId": "207874",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423372",
@@ -1495,7 +886,7 @@
       "status": "pre_game",
       "player": "Dylan Raiola",
       "stat": "Pass Yards",
-      "line": "272.5",
+      "line": "266.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 08:00 PM CST",
       "startTimeCST": "12/29/26 08:00 PM CST",
@@ -1506,9 +897,9 @@
       "teamCode": "ORE",
       "Opponent": "Houston Cougars",
       "opponentCode": "HOU",
-      "rank": 671,
+      "rank": 425,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553959",
@@ -1516,7 +907,7 @@
       "status": "pre_game",
       "player": "Keisean Henderson",
       "stat": "Pass Yards",
-      "line": "218.5",
+      "line": "227.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 08:00 PM CST",
       "startTimeCST": "12/29/26 08:00 PM CST",
@@ -1527,51 +918,9 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 677,
+      "rank": 430,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18423388",
-      "playerId": "260463",
-      "status": "pre_game",
-      "player": "Dierre Hill Jr.",
-      "stat": "Rush Yards",
-      "line": "79.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 08:00 PM CST",
-      "startTimeCST": "12/29/26 08:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Oregon Ducks",
-      "teamCode": "ORE",
-      "Opponent": "Houston Cougars",
-      "opponentCode": "HOU",
-      "rank": 704,
-      "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18423391",
-      "playerId": "329746",
-      "status": "pre_game",
-      "player": "Makhi Hughes",
-      "stat": "Rush Yards",
-      "line": "70.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 08:00 PM CST",
-      "startTimeCST": "12/29/26 08:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Houston Cougars",
-      "teamCode": "HOU",
-      "Opponent": "Oregon Ducks",
-      "opponentCode": "ORE",
-      "rank": 708,
-      "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553934",
@@ -1579,7 +928,7 @@
       "status": "pre_game",
       "player": "Amare Thomas",
       "stat": "Receiving Yards",
-      "line": "69.5",
+      "line": "74.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 08:00 PM CST",
       "startTimeCST": "12/29/26 08:00 PM CST",
@@ -1590,9 +939,30 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 714,
+      "rank": 467,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18423391",
+      "playerId": "329746",
+      "status": "pre_game",
+      "player": "Makhi Hughes",
+      "stat": "Rush Yards",
+      "line": "68.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 08:00 PM CST",
+      "startTimeCST": "12/29/26 08:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Cougars",
+      "teamCode": "HOU",
+      "Opponent": "Oregon Ducks",
+      "opponentCode": "ORE",
+      "rank": 474,
+      "gameId": "207695",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423421",
@@ -1611,9 +981,30 @@
       "teamCode": "ORE",
       "Opponent": "Houston Cougars",
       "opponentCode": "HOU",
-      "rank": 716,
+      "rank": 475,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18423388",
+      "playerId": "260463",
+      "status": "pre_game",
+      "player": "Dierre Hill Jr.",
+      "stat": "Rush Yards",
+      "line": "64.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 08:00 PM CST",
+      "startTimeCST": "12/29/26 08:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oregon Ducks",
+      "teamCode": "ORE",
+      "Opponent": "Houston Cougars",
+      "opponentCode": "HOU",
+      "rank": 476,
+      "gameId": "207695",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553910",
@@ -1621,7 +1012,7 @@
       "status": "pre_game",
       "player": "Keisean Henderson",
       "stat": "Rush Yards",
-      "line": "60.5",
+      "line": "56.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 08:00 PM CST",
       "startTimeCST": "12/29/26 08:00 PM CST",
@@ -1632,9 +1023,9 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 717,
+      "rank": 488,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553980",
@@ -1642,7 +1033,7 @@
       "status": "pre_game",
       "player": "Patrick Overmyer",
       "stat": "Receiving Yards",
-      "line": "45.5",
+      "line": "47.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 08:00 PM CST",
       "startTimeCST": "12/29/26 08:00 PM CST",
@@ -1653,9 +1044,9 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 737,
+      "rank": 500,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553976",
@@ -1674,51 +1065,9 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 738,
+      "rank": 501,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18423414",
-      "playerId": "260858",
-      "status": "pre_game",
-      "player": "Jamari Johnson",
-      "stat": "Receiving Yards",
-      "line": "43.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 08:00 PM CST",
-      "startTimeCST": "12/29/26 08:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Oregon Ducks",
-      "teamCode": "ORE",
-      "Opponent": "Houston Cougars",
-      "opponentCode": "HOU",
-      "rank": 739,
-      "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18423356",
-      "playerId": "260467",
-      "status": "pre_game",
-      "player": "Jeremiah McClellan",
-      "stat": "Receiving Yards",
-      "line": "41.5",
-      "sport": "NCAAF",
-      "startTime": "12/29/26 08:00 PM CST",
-      "startTimeCST": "12/29/26 08:00 PM CST",
-      "startDateCST": "2026-12-29",
-      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Oregon Ducks",
-      "teamCode": "ORE",
-      "Opponent": "Houston Cougars",
-      "opponentCode": "HOU",
-      "rank": 741,
-      "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423412",
@@ -1737,9 +1086,51 @@
       "teamCode": "ORE",
       "Opponent": "Houston Cougars",
       "opponentCode": "HOU",
-      "rank": 743,
+      "rank": 502,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18423356",
+      "playerId": "260467",
+      "status": "pre_game",
+      "player": "Jeremiah McClellan",
+      "stat": "Receiving Yards",
+      "line": "38.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 08:00 PM CST",
+      "startTimeCST": "12/29/26 08:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oregon Ducks",
+      "teamCode": "ORE",
+      "Opponent": "Houston Cougars",
+      "opponentCode": "HOU",
+      "rank": 512,
+      "gameId": "207695",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18423414",
+      "playerId": "260858",
+      "status": "pre_game",
+      "player": "Jamari Johnson",
+      "stat": "Receiving Yards",
+      "line": "38.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 08:00 PM CST",
+      "startTimeCST": "12/29/26 08:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oregon Ducks",
+      "teamCode": "ORE",
+      "Opponent": "Houston Cougars",
+      "opponentCode": "HOU",
+      "rank": 513,
+      "gameId": "207695",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553983",
@@ -1758,9 +1149,9 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 754,
+      "rank": 516,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18460016",
@@ -1779,9 +1170,9 @@
       "teamCode": "ORE",
       "Opponent": "Houston Cougars",
       "opponentCode": "HOU",
-      "rank": 756,
+      "rank": 517,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553917",
@@ -1800,9 +1191,9 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 765,
+      "rank": 526,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423472",
@@ -1821,9 +1212,9 @@
       "teamCode": "ORE",
       "Opponent": "Houston Cougars",
       "opponentCode": "HOU",
-      "rank": 773,
+      "rank": 532,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423386",
@@ -1831,7 +1222,7 @@
       "status": "pre_game",
       "player": "Dierre Hill Jr.",
       "stat": "Receiving Yards",
-      "line": "19.5",
+      "line": "16.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 08:00 PM CST",
       "startTimeCST": "12/29/26 08:00 PM CST",
@@ -1842,9 +1233,30 @@
       "teamCode": "ORE",
       "Opponent": "Houston Cougars",
       "opponentCode": "HOU",
-      "rank": 780,
+      "rank": 548,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18570700",
+      "playerId": "367949",
+      "status": "pre_game",
+      "player": "Keisean Henderson",
+      "stat": "Rush Attempts",
+      "line": "13.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 08:00 PM CST",
+      "startTimeCST": "12/29/26 08:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Cougars",
+      "teamCode": "HOU",
+      "Opponent": "Oregon Ducks",
+      "opponentCode": "ORE",
+      "rank": 553,
+      "gameId": "207695",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18553956",
@@ -1863,9 +1275,30 @@
       "teamCode": "HOU",
       "Opponent": "Oregon Ducks",
       "opponentCode": "ORE",
-      "rank": 808,
+      "rank": 577,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18575717",
+      "playerId": "337095",
+      "status": "pre_game",
+      "player": "Patrick Overmyer",
+      "stat": "Receptions",
+      "line": "4.5",
+      "sport": "NCAAF",
+      "startTime": "12/29/26 08:00 PM CST",
+      "startTimeCST": "12/29/26 08:00 PM CST",
+      "startDateCST": "2026-12-29",
+      "startTimeIso": "2026-12-29T21:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Houston Cougars",
+      "teamCode": "HOU",
+      "Opponent": "Oregon Ducks",
+      "opponentCode": "ORE",
+      "rank": 585,
+      "gameId": "207695",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423377",
@@ -1884,16 +1317,16 @@
       "teamCode": "ORE",
       "Opponent": "Houston Cougars",
       "opponentCode": "HOU",
-      "rank": 821,
+      "rank": 588,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18423360",
-      "playerId": "260463",
+      "projectionId": "18610069",
+      "playerId": "346114",
       "status": "pre_game",
-      "player": "Dierre Hill Jr.",
-      "stat": "Receptions",
+      "player": "Jonathan Dimas",
+      "stat": "PAT Made",
       "line": "2.5",
       "sport": "NCAAF",
       "startTime": "12/29/26 08:00 PM CST",
@@ -1901,19 +1334,19 @@
       "startDateCST": "2026-12-29",
       "startTimeIso": "2026-12-29T21:00:00.000-05:00",
       "oddsType": "standard",
-      "Team": "Oregon Ducks",
-      "teamCode": "ORE",
-      "Opponent": "Houston Cougars",
-      "opponentCode": "HOU",
-      "rank": 832,
+      "Team": "Houston Cougars",
+      "teamCode": "HOU",
+      "Opponent": "Oregon Ducks",
+      "opponentCode": "ORE",
+      "rank": 606,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18423367",
-      "playerId": "349654",
+      "projectionId": "18570686",
+      "playerId": "367949",
       "status": "pre_game",
-      "player": "Dylan Raiola",
+      "player": "Keisean Henderson",
       "stat": "INT",
       "line": "0.5",
       "sport": "NCAAF",
@@ -1922,13 +1355,13 @@
       "startDateCST": "2026-12-29",
       "startTimeIso": "2026-12-29T21:00:00.000-05:00",
       "oddsType": "standard",
-      "Team": "Oregon Ducks",
-      "teamCode": "ORE",
-      "Opponent": "Houston Cougars",
-      "opponentCode": "HOU",
-      "rank": 888,
+      "Team": "Houston Cougars",
+      "teamCode": "HOU",
+      "Opponent": "Oregon Ducks",
+      "opponentCode": "ORE",
+      "rank": 657,
       "gameId": "207695",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18430460",
@@ -1936,7 +1369,7 @@
       "status": "pre_game",
       "player": "Byrum Brown",
       "stat": "Pass Yards",
-      "line": "211.5",
+      "line": "190.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -1947,9 +1380,9 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 902,
+      "rank": 674,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18430439",
@@ -1957,7 +1390,7 @@
       "status": "pre_game",
       "player": "Byrum Brown",
       "stat": "Rush Yards",
-      "line": "95.5",
+      "line": "87.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -1968,9 +1401,9 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 915,
+      "rank": 695,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18430486",
@@ -1978,7 +1411,7 @@
       "status": "pre_game",
       "player": "Keshaun Singleton",
       "stat": "Receiving Yards",
-      "line": "63.5",
+      "line": "71.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -1989,9 +1422,30 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 925,
+      "rank": 699,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18430488",
+      "playerId": "337097",
+      "status": "pre_game",
+      "player": "Chas Nimrod",
+      "stat": "Receiving Yards",
+      "line": "57.5",
+      "sport": "NCAAF",
+      "startTime": "12/30/26 10:30 AM CST",
+      "startTimeCST": "12/30/26 10:30 AM CST",
+      "startDateCST": "2026-12-30",
+      "startTimeIso": "2026-12-30T11:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Auburn Tigers",
+      "teamCode": "AUB",
+      "Opponent": "Louisville Cardinals",
+      "opponentCode": "LOU",
+      "rank": 711,
+      "gameId": "207696",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18430506",
@@ -1999,7 +1453,7 @@
       "status": "pre_game",
       "player": "Lawayne McCoy",
       "stat": "Receiving Yards",
-      "line": "62.5",
+      "line": "56.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -2010,36 +1464,15 @@
       "teamCode": "LOU",
       "Opponent": "Auburn Tigers",
       "opponentCode": "AUB",
-      "rank": 926,
+      "rank": 712,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18430475",
-      "playerId": "259787",
+      "projectionId": "18591064",
+      "playerId": "259785",
       "status": "pre_game",
-      "player": "TreyShun Hurry",
-      "stat": "Receiving Yards",
-      "line": "52.5",
-      "sport": "NCAAF",
-      "startTime": "12/30/26 10:30 AM CST",
-      "startTimeCST": "12/30/26 10:30 AM CST",
-      "startDateCST": "2026-12-30",
-      "startTimeIso": "2026-12-30T11:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Louisville Cardinals",
-      "teamCode": "LOU",
-      "Opponent": "Auburn Tigers",
-      "opponentCode": "AUB",
-      "rank": 934,
-      "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18430478",
-      "playerId": "255472",
-      "status": "pre_game",
-      "player": "Jeremiah Cobb",
+      "player": "Keyjuan Brown",
       "stat": "Rush Yards",
       "line": "46.5",
       "sport": "NCAAF",
@@ -2048,21 +1481,21 @@
       "startDateCST": "2026-12-30",
       "startTimeIso": "2026-12-30T11:30:00.000-05:00",
       "oddsType": "standard",
-      "Team": "Auburn Tigers",
-      "teamCode": "AUB",
-      "Opponent": "Louisville Cardinals",
-      "opponentCode": "LOU",
-      "rank": 938,
+      "Team": "Louisville Cardinals",
+      "teamCode": "LOU",
+      "Opponent": "Auburn Tigers",
+      "opponentCode": "AUB",
+      "rank": 718,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18430488",
-      "playerId": "337097",
+      "projectionId": "18430478",
+      "playerId": "255472",
       "status": "pre_game",
-      "player": "Chas Nimrod",
-      "stat": "Receiving Yards",
-      "line": "45.5",
+      "player": "Jeremiah Cobb",
+      "stat": "Rush Yards",
+      "line": "42.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -2073,9 +1506,30 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 939,
+      "rank": 719,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18430475",
+      "playerId": "259787",
+      "status": "pre_game",
+      "player": "TreyShun Hurry",
+      "stat": "Receiving Yards",
+      "line": "37.5",
+      "sport": "NCAAF",
+      "startTime": "12/30/26 10:30 AM CST",
+      "startTimeCST": "12/30/26 10:30 AM CST",
+      "startDateCST": "2026-12-30",
+      "startTimeIso": "2026-12-30T11:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Louisville Cardinals",
+      "teamCode": "LOU",
+      "Opponent": "Auburn Tigers",
+      "opponentCode": "AUB",
+      "rank": 732,
+      "gameId": "207696",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18430385",
@@ -2083,7 +1537,7 @@
       "status": "pre_game",
       "player": "Byrum Brown",
       "stat": "Pass Attempts",
-      "line": "27.5",
+      "line": "27",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -2094,17 +1548,38 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 956,
+      "rank": 745,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18430379",
-      "playerId": "329537",
+      "projectionId": "18591060",
+      "playerId": "341046",
       "status": "pre_game",
-      "player": "Byrum Brown",
-      "stat": "Rush Attempts",
-      "line": "21.5",
+      "player": "Marquise Davis",
+      "stat": "Rush Yards",
+      "line": "25.5",
+      "sport": "NCAAF",
+      "startTime": "12/30/26 10:30 AM CST",
+      "startTimeCST": "12/30/26 10:30 AM CST",
+      "startDateCST": "2026-12-30",
+      "startTimeIso": "2026-12-30T11:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Louisville Cardinals",
+      "teamCode": "LOU",
+      "Opponent": "Auburn Tigers",
+      "opponentCode": "AUB",
+      "rank": 747,
+      "gameId": "207696",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18591054",
+      "playerId": "262954",
+      "status": "pre_game",
+      "player": "Omar Mabson II",
+      "stat": "Rush Yards",
+      "line": "24.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -2115,9 +1590,51 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 965,
+      "rank": 748,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18591082",
+      "playerId": "341603",
+      "status": "pre_game",
+      "player": "DeShawn Spencer",
+      "stat": "Receiving Yards",
+      "line": "24.5",
+      "sport": "NCAAF",
+      "startTime": "12/30/26 10:30 AM CST",
+      "startTimeCST": "12/30/26 10:30 AM CST",
+      "startDateCST": "2026-12-30",
+      "startTimeIso": "2026-12-30T11:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Auburn Tigers",
+      "teamCode": "AUB",
+      "Opponent": "Louisville Cardinals",
+      "opponentCode": "LOU",
+      "rank": 749,
+      "gameId": "207696",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18591028",
+      "playerId": "340538",
+      "status": "pre_game",
+      "player": "Jackson Voth",
+      "stat": "Receiving Yards",
+      "line": "22.5",
+      "sport": "NCAAF",
+      "startTime": "12/30/26 10:30 AM CST",
+      "startTimeCST": "12/30/26 10:30 AM CST",
+      "startDateCST": "2026-12-30",
+      "startTimeIso": "2026-12-30T11:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Louisville Cardinals",
+      "teamCode": "LOU",
+      "Opponent": "Auburn Tigers",
+      "opponentCode": "AUB",
+      "rank": 753,
+      "gameId": "207696",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18430496",
@@ -2125,7 +1642,7 @@
       "status": "pre_game",
       "player": "Jeremiah Cobb",
       "stat": "Receiving Yards",
-      "line": "8.5",
+      "line": "7.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -2136,9 +1653,9 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 976,
+      "rank": 780,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18430382",
@@ -2157,17 +1674,17 @@
       "teamCode": "LOU",
       "Opponent": "Auburn Tigers",
       "opponentCode": "AUB",
-      "rank": 979,
+      "rank": 783,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18430510",
-      "playerId": "337097",
+      "projectionId": "18584477",
+      "playerId": "337100",
       "status": "pre_game",
-      "player": "Chas Nimrod",
+      "player": "Keshaun Singleton",
       "stat": "Receptions",
-      "line": "3.5",
+      "line": "4.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
@@ -2178,30 +1695,30 @@
       "teamCode": "AUB",
       "Opponent": "Louisville Cardinals",
       "opponentCode": "LOU",
-      "rank": 988,
+      "rank": 787,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18487674",
-      "playerId": "255472",
+      "projectionId": "18591033",
+      "playerId": "340538",
       "status": "pre_game",
-      "player": "Jeremiah Cobb",
+      "player": "Jackson Voth",
       "stat": "Receptions",
-      "line": "1.5",
+      "line": "2.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 10:30 AM CST",
       "startTimeCST": "12/30/26 10:30 AM CST",
       "startDateCST": "2026-12-30",
       "startTimeIso": "2026-12-30T11:30:00.000-05:00",
       "oddsType": "standard",
-      "Team": "Auburn Tigers",
-      "teamCode": "AUB",
-      "Opponent": "Louisville Cardinals",
-      "opponentCode": "LOU",
-      "rank": 1002,
+      "Team": "Louisville Cardinals",
+      "teamCode": "LOU",
+      "Opponent": "Auburn Tigers",
+      "opponentCode": "AUB",
+      "rank": 798,
       "gameId": "207696",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516583",
@@ -2220,9 +1737,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1036,
+      "rank": 848,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516568",
@@ -2241,9 +1758,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1048,
+      "rank": 860,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516581",
@@ -2262,9 +1779,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1049,
+      "rank": 861,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516564",
@@ -2283,9 +1800,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1050,
+      "rank": 862,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516553",
@@ -2304,9 +1821,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1060,
+      "rank": 871,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516567",
@@ -2325,9 +1842,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1071,
+      "rank": 882,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516577",
@@ -2346,9 +1863,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1078,
+      "rank": 889,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516535",
@@ -2367,30 +1884,9 @@
       "teamCode": "UK",
       "Opponent": "Penn State Nittany Lions",
       "opponentCode": "PSU",
-      "rank": 1119,
+      "rank": 927,
       "gameId": "207697",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18397766",
-      "playerId": "262223",
-      "status": "pre_game",
-      "player": "Malachi Toney",
-      "stat": "Receptions",
-      "line": "10.5",
-      "sport": "NCAAF",
-      "startTime": "12/30/26 06:30 PM CST",
-      "startTimeCST": "12/30/26 06:30 PM CST",
-      "startDateCST": "2026-12-30",
-      "startTimeIso": "2026-12-30T19:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Miami (FL) Hurricanes",
-      "teamCode": "MIA",
-      "Opponent": "Utah Utes",
-      "opponentCode": "UTAH",
-      "rank": 1122,
-      "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378338",
@@ -2409,9 +1905,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1136,
+      "rank": 943,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378426",
@@ -2430,9 +1926,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1141,
+      "rank": 949,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378459",
@@ -2451,9 +1947,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1157,
+      "rank": 963,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378438",
@@ -2472,9 +1968,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1166,
+      "rank": 971,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378452",
@@ -2493,9 +1989,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1173,
+      "rank": 981,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378402",
@@ -2503,7 +1999,7 @@
       "status": "pre_game",
       "player": "Cooper Barkate",
       "stat": "Receiving Yards",
-      "line": "52.5",
+      "line": "54.5",
       "sport": "NCAAF",
       "startTime": "12/30/26 06:30 PM CST",
       "startTimeCST": "12/30/26 06:30 PM CST",
@@ -2514,9 +2010,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1183,
+      "rank": 990,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378399",
@@ -2535,9 +2031,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1186,
+      "rank": 994,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378353",
@@ -2556,9 +2052,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1194,
+      "rank": 1000,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18550216",
@@ -2577,9 +2073,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1205,
+      "rank": 1012,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378345",
@@ -2598,9 +2094,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1209,
+      "rank": 1017,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378367",
@@ -2619,9 +2115,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1220,
+      "rank": 1029,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18550258",
@@ -2640,9 +2136,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1221,
+      "rank": 1032,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18550218",
@@ -2661,9 +2157,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1227,
+      "rank": 1040,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18382904",
@@ -2682,9 +2178,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1230,
+      "rank": 1044,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378398",
@@ -2703,9 +2199,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1233,
+      "rank": 1050,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378445",
@@ -2724,9 +2220,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1237,
+      "rank": 1055,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18550257",
@@ -2745,9 +2241,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1247,
+      "rank": 1069,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18382903",
@@ -2766,9 +2262,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1255,
+      "rank": 1078,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18550254",
@@ -2787,9 +2283,9 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1276,
+      "rank": 1104,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378316",
@@ -2808,9 +2304,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1284,
+      "rank": 1113,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18386547",
@@ -2829,9 +2325,51 @@
       "teamCode": "MIA",
       "Opponent": "Utah Utes",
       "opponentCode": "UTAH",
-      "rank": 1289,
+      "rank": 1118,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18378295",
+      "playerId": "250392",
+      "status": "pre_game",
+      "player": "Elija Lofton",
+      "stat": "Receptions",
+      "line": "3",
+      "sport": "NCAAF",
+      "startTime": "12/30/26 06:30 PM CST",
+      "startTimeCST": "12/30/26 06:30 PM CST",
+      "startDateCST": "2026-12-30",
+      "startTimeIso": "2026-12-30T19:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Miami (FL) Hurricanes",
+      "teamCode": "MIA",
+      "Opponent": "Utah Utes",
+      "opponentCode": "UTAH",
+      "rank": 1132,
+      "gameId": "207941",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18416378",
+      "playerId": "256842",
+      "status": "pre_game",
+      "player": "Creed Whittemore",
+      "stat": "Receptions",
+      "line": "3",
+      "sport": "NCAAF",
+      "startTime": "12/30/26 06:30 PM CST",
+      "startTimeCST": "12/30/26 06:30 PM CST",
+      "startDateCST": "2026-12-30",
+      "startTimeIso": "2026-12-30T19:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Utah Utes",
+      "teamCode": "UTAH",
+      "Opponent": "Miami (FL) Hurricanes",
+      "opponentCode": "MIA",
+      "rank": 1133,
+      "gameId": "207941",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18378312",
@@ -2850,9 +2388,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1314,
+      "rank": 1144,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18474003",
@@ -2871,9 +2409,9 @@
       "teamCode": "UTAH",
       "Opponent": "Miami (FL) Hurricanes",
       "opponentCode": "MIA",
-      "rank": 1315,
+      "rank": 1145,
       "gameId": "207941",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558386",
@@ -2892,9 +2430,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1397,
+      "rank": 1226,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558406",
@@ -2902,7 +2440,7 @@
       "status": "pre_game",
       "player": "Aaron Philo",
       "stat": "Pass Yards",
-      "line": "186.5",
+      "line": "185.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 11:00 AM CST",
       "startTimeCST": "12/31/26 11:00 AM CST",
@@ -2913,9 +2451,9 @@
       "teamCode": "FLA",
       "Opponent": "Nebraska Cornhuskers",
       "opponentCode": "NEB",
-      "rank": 1399,
+      "rank": 1228,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558407",
@@ -2934,9 +2472,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1433,
+      "rank": 1262,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558422",
@@ -2955,9 +2493,9 @@
       "teamCode": "FLA",
       "Opponent": "Nebraska Cornhuskers",
       "opponentCode": "NEB",
-      "rank": 1434,
+      "rank": 1263,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558414",
@@ -2976,9 +2514,30 @@
       "teamCode": "FLA",
       "Opponent": "Nebraska Cornhuskers",
       "opponentCode": "NEB",
-      "rank": 1439,
+      "rank": 1268,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18558425",
+      "playerId": "255631",
+      "status": "pre_game",
+      "player": "Jacory Barney Jr.",
+      "stat": "Receiving Yards",
+      "line": "36.5",
+      "sport": "NCAAF",
+      "startTime": "12/31/26 11:00 AM CST",
+      "startTimeCST": "12/31/26 11:00 AM CST",
+      "startDateCST": "2026-12-31",
+      "startTimeIso": "2026-12-31T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Nebraska Cornhuskers",
+      "teamCode": "NEB",
+      "Opponent": "Florida Gators",
+      "opponentCode": "FLA",
+      "rank": 1293,
+      "gameId": "207942",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558429",
@@ -2997,30 +2556,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1464,
+      "rank": 1294,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18558425",
-      "playerId": "255631",
-      "status": "pre_game",
-      "player": "Jacory Barney Jr.",
-      "stat": "Receiving Yards",
-      "line": "35.5",
-      "sport": "NCAAF",
-      "startTime": "12/31/26 11:00 AM CST",
-      "startTimeCST": "12/31/26 11:00 AM CST",
-      "startDateCST": "2026-12-31",
-      "startTimeIso": "2026-12-31T12:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Nebraska Cornhuskers",
-      "teamCode": "NEB",
-      "Opponent": "Florida Gators",
-      "opponentCode": "FLA",
-      "rank": 1465,
-      "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558428",
@@ -3039,9 +2577,9 @@
       "teamCode": "FLA",
       "Opponent": "Nebraska Cornhuskers",
       "opponentCode": "NEB",
-      "rank": 1466,
+      "rank": 1295,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558401",
@@ -3060,9 +2598,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1467,
+      "rank": 1296,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558426",
@@ -3081,9 +2619,9 @@
       "teamCode": "FLA",
       "Opponent": "Nebraska Cornhuskers",
       "opponentCode": "NEB",
-      "rank": 1469,
+      "rank": 1298,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558405",
@@ -3102,9 +2640,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1482,
+      "rank": 1311,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558415",
@@ -3123,9 +2661,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1488,
+      "rank": 1317,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558402",
@@ -3144,9 +2682,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1501,
+      "rank": 1330,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558413",
@@ -3154,7 +2692,7 @@
       "status": "pre_game",
       "player": "Luke Harpring",
       "stat": "Receiving Yards",
-      "line": "17.5",
+      "line": "16.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 11:00 AM CST",
       "startTimeCST": "12/31/26 11:00 AM CST",
@@ -3165,9 +2703,9 @@
       "teamCode": "FLA",
       "Opponent": "Nebraska Cornhuskers",
       "opponentCode": "NEB",
-      "rank": 1506,
+      "rank": 1335,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558399",
@@ -3186,9 +2724,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1519,
+      "rank": 1348,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558404",
@@ -3207,9 +2745,9 @@
       "teamCode": "FLA",
       "Opponent": "Nebraska Cornhuskers",
       "opponentCode": "NEB",
-      "rank": 1527,
+      "rank": 1356,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558292",
@@ -3228,9 +2766,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1538,
+      "rank": 1367,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558384",
@@ -3249,9 +2787,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1558,
+      "rank": 1387,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558389",
@@ -3270,9 +2808,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1559,
+      "rank": 1388,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558408",
@@ -3291,9 +2829,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1560,
+      "rank": 1389,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558290",
@@ -3312,9 +2850,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1568,
+      "rank": 1395,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558397",
@@ -3333,9 +2871,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1569,
+      "rank": 1396,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558409",
@@ -3354,9 +2892,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1570,
+      "rank": 1397,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18558391",
@@ -3375,9 +2913,9 @@
       "teamCode": "NEB",
       "Opponent": "Florida Gators",
       "opponentCode": "FLA",
-      "rank": 1632,
+      "rank": 1453,
       "gameId": "207942",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506427",
@@ -3396,9 +2934,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1644,
+      "rank": 1465,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506416",
@@ -3417,9 +2955,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1659,
+      "rank": 1480,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506420",
@@ -3438,9 +2976,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1667,
+      "rank": 1488,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506429",
@@ -3459,9 +2997,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1673,
+      "rank": 1494,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18507799",
@@ -3480,9 +3018,9 @@
       "teamCode": "SMU",
       "Opponent": "UCLA Bruins",
       "opponentCode": "UCLA",
-      "rank": 1679,
+      "rank": 1500,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18507842",
@@ -3501,9 +3039,9 @@
       "teamCode": "SMU",
       "Opponent": "UCLA Bruins",
       "opponentCode": "UCLA",
-      "rank": 1680,
+      "rank": 1501,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506423",
@@ -3522,9 +3060,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1697,
+      "rank": 1518,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506404",
@@ -3543,9 +3081,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1699,
+      "rank": 1520,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506311",
@@ -3564,9 +3102,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1700,
+      "rank": 1521,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506399",
@@ -3585,9 +3123,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1703,
+      "rank": 1524,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506377",
@@ -3606,9 +3144,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1716,
+      "rank": 1537,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506406",
@@ -3627,9 +3165,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1719,
+      "rank": 1540,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506419",
@@ -3648,9 +3186,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1726,
+      "rank": 1547,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18506394",
@@ -3669,9 +3207,9 @@
       "teamCode": "UCLA",
       "Opponent": "SMU Mustangs",
       "opponentCode": "SMU",
-      "rank": 1773,
+      "rank": 1593,
       "gameId": "209822",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512441",
@@ -3679,7 +3217,7 @@
       "status": "pre_game",
       "player": "Trinidad Chambliss",
       "stat": "Pass Yards",
-      "line": "276.5",
+      "line": "269.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
@@ -3690,9 +3228,9 @@
       "teamCode": "MISS",
       "Opponent": "USC Trojans",
       "opponentCode": "USC",
-      "rank": 1792,
+      "rank": 1612,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512418",
@@ -3700,7 +3238,7 @@
       "status": "pre_game",
       "player": "Waymond Jordan",
       "stat": "Rush Yards",
-      "line": "71.5",
+      "line": "73.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
@@ -3711,30 +3249,9 @@
       "teamCode": "USC",
       "Opponent": "Ole Miss Rebels",
       "opponentCode": "MISS",
-      "rank": 1816,
+      "rank": 1635,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18512415",
-      "playerId": "258434",
-      "status": "pre_game",
-      "player": "Deuce Alexander",
-      "stat": "Receiving Yards",
-      "line": "69.5",
-      "sport": "NCAAF",
-      "startTime": "12/31/26 02:45 PM CST",
-      "startTimeCST": "12/31/26 02:45 PM CST",
-      "startDateCST": "2026-12-31",
-      "startTimeIso": "2026-12-31T15:45:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Ole Miss Rebels",
-      "teamCode": "MISS",
-      "Opponent": "USC Trojans",
-      "opponentCode": "USC",
-      "rank": 1818,
-      "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512417",
@@ -3742,7 +3259,7 @@
       "status": "pre_game",
       "player": "Trent Mosley",
       "stat": "Receiving Yards",
-      "line": "67.5",
+      "line": "68.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
@@ -3753,17 +3270,17 @@
       "teamCode": "USC",
       "Opponent": "Ole Miss Rebels",
       "opponentCode": "MISS",
-      "rank": 1819,
+      "rank": 1639,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18512405",
-      "playerId": "341044",
+      "projectionId": "18512415",
+      "playerId": "258434",
       "status": "pre_game",
-      "player": "Horatio Fields",
+      "player": "Deuce Alexander",
       "stat": "Receiving Yards",
-      "line": "52.5",
+      "line": "65.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
@@ -3774,15 +3291,36 @@
       "teamCode": "MISS",
       "Opponent": "USC Trojans",
       "opponentCode": "USC",
-      "rank": 1827,
+      "rank": 1640,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18512426",
-      "playerId": "258431",
+      "projectionId": "18512405",
+      "playerId": "341044",
       "status": "pre_game",
-      "player": "Caleb Odom",
+      "player": "Horatio Fields",
+      "stat": "Receiving Yards",
+      "line": "51.5",
+      "sport": "NCAAF",
+      "startTime": "12/31/26 02:45 PM CST",
+      "startTimeCST": "12/31/26 02:45 PM CST",
+      "startDateCST": "2026-12-31",
+      "startTimeIso": "2026-12-31T15:45:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Ole Miss Rebels",
+      "teamCode": "MISS",
+      "Opponent": "USC Trojans",
+      "opponentCode": "USC",
+      "rank": 1648,
+      "gameId": "209823",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18512439",
+      "playerId": "338862",
+      "status": "pre_game",
+      "player": "Kayden Dixon-Wyatt",
       "stat": "Receiving Yards",
       "line": "44.5",
       "sport": "NCAAF",
@@ -3791,34 +3329,34 @@
       "startDateCST": "2026-12-31",
       "startTimeIso": "2026-12-31T15:45:00.000-05:00",
       "oddsType": "standard",
-      "Team": "Ole Miss Rebels",
-      "teamCode": "MISS",
-      "Opponent": "USC Trojans",
-      "opponentCode": "USC",
-      "rank": 1837,
+      "Team": "USC Trojans",
+      "teamCode": "USC",
+      "Opponent": "Ole Miss Rebels",
+      "opponentCode": "MISS",
+      "rank": 1658,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
-      "projectionId": "18512439",
-      "playerId": "338862",
+      "projectionId": "18512426",
+      "playerId": "258431",
       "status": "pre_game",
-      "player": "Kayden Dixon-Wyatt",
+      "player": "Caleb Odom",
       "stat": "Receiving Yards",
-      "line": "41.5",
+      "line": "43.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
       "startDateCST": "2026-12-31",
       "startTimeIso": "2026-12-31T15:45:00.000-05:00",
       "oddsType": "standard",
-      "Team": "USC Trojans",
-      "teamCode": "USC",
-      "Opponent": "Ole Miss Rebels",
-      "opponentCode": "MISS",
-      "rank": 1838,
+      "Team": "Ole Miss Rebels",
+      "teamCode": "MISS",
+      "Opponent": "USC Trojans",
+      "opponentCode": "USC",
+      "rank": 1659,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512431",
@@ -3826,7 +3364,7 @@
       "status": "pre_game",
       "player": "Mark Bowman",
       "stat": "Receiving Yards",
-      "line": "36.5",
+      "line": "38.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
@@ -3837,9 +3375,9 @@
       "teamCode": "USC",
       "Opponent": "Ole Miss Rebels",
       "opponentCode": "MISS",
-      "rank": 1848,
+      "rank": 1669,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512430",
@@ -3847,7 +3385,7 @@
       "status": "pre_game",
       "player": "Tanook Hines",
       "stat": "Receiving Yards",
-      "line": "33.5",
+      "line": "35.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
@@ -3858,9 +3396,9 @@
       "teamCode": "USC",
       "Opponent": "Ole Miss Rebels",
       "opponentCode": "MISS",
-      "rank": 1849,
+      "rank": 1670,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512419",
@@ -3868,7 +3406,7 @@
       "status": "pre_game",
       "player": "Trinidad Chambliss",
       "stat": "Rush Yards",
-      "line": "18.5",
+      "line": "27.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 02:45 PM CST",
       "startTimeCST": "12/31/26 02:45 PM CST",
@@ -3879,9 +3417,9 @@
       "teamCode": "MISS",
       "Opponent": "USC Trojans",
       "opponentCode": "USC",
-      "rank": 1870,
+      "rank": 1679,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512837",
@@ -3900,9 +3438,9 @@
       "teamCode": "USC",
       "Opponent": "Ole Miss Rebels",
       "opponentCode": "MISS",
-      "rank": 1876,
+      "rank": 1699,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512408",
@@ -3921,9 +3459,30 @@
       "teamCode": "USC",
       "Opponent": "Ole Miss Rebels",
       "opponentCode": "MISS",
-      "rank": 1878,
+      "rank": 1700,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18512422",
+      "playerId": "258431",
+      "status": "pre_game",
+      "player": "Caleb Odom",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NCAAF",
+      "startTime": "12/31/26 02:45 PM CST",
+      "startTimeCST": "12/31/26 02:45 PM CST",
+      "startDateCST": "2026-12-31",
+      "startTimeIso": "2026-12-31T15:45:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Ole Miss Rebels",
+      "teamCode": "MISS",
+      "Opponent": "USC Trojans",
+      "opponentCode": "USC",
+      "rank": 1730,
+      "gameId": "209823",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18512395",
@@ -3942,9 +3501,9 @@
       "teamCode": "USC",
       "Opponent": "Ole Miss Rebels",
       "opponentCode": "MISS",
-      "rank": 1918,
+      "rank": 1739,
       "gameId": "209823",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18490436",
@@ -3952,7 +3511,7 @@
       "status": "pre_game",
       "player": "Nate Bennett",
       "stat": "Pass Yards",
-      "line": "219.5",
+      "line": "221.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 06:30 PM CST",
       "startTimeCST": "12/31/26 06:30 PM CST",
@@ -3963,9 +3522,9 @@
       "teamCode": "BAY",
       "Opponent": "Missouri Tigers",
       "opponentCode": "MIZZ",
-      "rank": 1978,
+      "rank": 1798,
       "gameId": "209824",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18516690",
@@ -3973,7 +3532,7 @@
       "status": "pre_game",
       "player": "Matt Zollers",
       "stat": "Pass Yards",
-      "line": "184.5",
+      "line": "187.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 06:30 PM CST",
       "startTimeCST": "12/31/26 06:30 PM CST",
@@ -3984,9 +3543,9 @@
       "teamCode": "MIZZ",
       "Opponent": "Baylor Bears",
       "opponentCode": "BAY",
-      "rank": 1982,
+      "rank": 1802,
       "gameId": "209824",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18490424",
@@ -3994,7 +3553,7 @@
       "status": "pre_game",
       "player": "Gavin Freeman",
       "stat": "Receiving Yards",
-      "line": "73.5",
+      "line": "74.5",
       "sport": "NCAAF",
       "startTime": "12/31/26 06:30 PM CST",
       "startTimeCST": "12/31/26 06:30 PM CST",
@@ -4005,9 +3564,93 @@
       "teamCode": "BAY",
       "Opponent": "Missouri Tigers",
       "opponentCode": "MIZZ",
-      "rank": 1993,
+      "rank": 1820,
       "gameId": "209824",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18574571",
+      "playerId": "260061",
+      "status": "pre_game",
+      "player": "Jamal Roberts",
+      "stat": "Rush Yards",
+      "line": "73.5",
+      "sport": "NCAAF",
+      "startTime": "12/31/26 06:30 PM CST",
+      "startTimeCST": "12/31/26 06:30 PM CST",
+      "startDateCST": "2026-12-31",
+      "startTimeIso": "2026-12-31T19:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Missouri Tigers",
+      "teamCode": "MIZZ",
+      "Opponent": "Baylor Bears",
+      "opponentCode": "BAY",
+      "rank": 1821,
+      "gameId": "209824",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18574573",
+      "playerId": "340998",
+      "status": "pre_game",
+      "player": "Cayden Lee",
+      "stat": "Receiving Yards",
+      "line": "61.5",
+      "sport": "NCAAF",
+      "startTime": "12/31/26 06:30 PM CST",
+      "startTimeCST": "12/31/26 06:30 PM CST",
+      "startDateCST": "2026-12-31",
+      "startTimeIso": "2026-12-31T19:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Missouri Tigers",
+      "teamCode": "MIZZ",
+      "Opponent": "Baylor Bears",
+      "opponentCode": "BAY",
+      "rank": 1826,
+      "gameId": "209824",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18574576",
+      "playerId": "260060",
+      "status": "pre_game",
+      "player": "Donovan Olugbode",
+      "stat": "Receiving Yards",
+      "line": "46.5",
+      "sport": "NCAAF",
+      "startTime": "12/31/26 06:30 PM CST",
+      "startTimeCST": "12/31/26 06:30 PM CST",
+      "startDateCST": "2026-12-31",
+      "startTimeIso": "2026-12-31T19:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Missouri Tigers",
+      "teamCode": "MIZZ",
+      "Opponent": "Baylor Bears",
+      "opponentCode": "BAY",
+      "rank": 1832,
+      "gameId": "209824",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18574575",
+      "playerId": "340999",
+      "status": "pre_game",
+      "player": "Naeshaun Montgomery",
+      "stat": "Receiving Yards",
+      "line": "35.5",
+      "sport": "NCAAF",
+      "startTime": "12/31/26 06:30 PM CST",
+      "startTimeCST": "12/31/26 06:30 PM CST",
+      "startDateCST": "2026-12-31",
+      "startTimeIso": "2026-12-31T19:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Missouri Tigers",
+      "teamCode": "MIZZ",
+      "Opponent": "Baylor Bears",
+      "opponentCode": "BAY",
+      "rank": 1842,
+      "gameId": "209824",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18490430",
@@ -4026,9 +3669,9 @@
       "teamCode": "BAY",
       "Opponent": "Missouri Tigers",
       "opponentCode": "MIZZ",
-      "rank": 2005,
+      "rank": 1850,
       "gameId": "209824",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18490435",
@@ -4047,9 +3690,9 @@
       "teamCode": "BAY",
       "Opponent": "Missouri Tigers",
       "opponentCode": "MIZZ",
-      "rank": 2007,
+      "rank": 1851,
       "gameId": "209824",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18490432",
@@ -4068,9 +3711,9 @@
       "teamCode": "BAY",
       "Opponent": "Missouri Tigers",
       "opponentCode": "MIZZ",
-      "rank": 2008,
+      "rank": 1852,
       "gameId": "209824",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18447549",
@@ -4089,9 +3732,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2085,
+      "rank": 1940,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18447547",
@@ -4110,9 +3753,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2087,
+      "rank": 1942,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18401214",
@@ -4131,9 +3774,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2094,
+      "rank": 1950,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420991",
@@ -4152,9 +3795,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2106,
+      "rank": 1961,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420983",
@@ -4173,9 +3816,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2133,
+      "rank": 1987,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18399861",
@@ -4194,9 +3837,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2135,
+      "rank": 1988,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420995",
@@ -4215,9 +3858,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2141,
+      "rank": 1992,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420982",
@@ -4236,9 +3879,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2149,
+      "rank": 2002,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420999",
@@ -4257,9 +3900,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2162,
+      "rank": 2014,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420986",
@@ -4278,9 +3921,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2164,
+      "rank": 2016,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420988",
@@ -4299,9 +3942,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2179,
+      "rank": 2033,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18399895",
@@ -4320,9 +3963,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2180,
+      "rank": 2034,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18480454",
@@ -4341,9 +3984,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2192,
+      "rank": 2049,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420989",
@@ -4362,9 +4005,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2193,
+      "rank": 2050,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422211",
@@ -4383,9 +4026,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2197,
+      "rank": 2055,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420998",
@@ -4404,9 +4047,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2206,
+      "rank": 2063,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18487695",
@@ -4425,9 +4068,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2225,
+      "rank": 2082,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422226",
@@ -4446,9 +4089,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2232,
+      "rank": 2089,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18420992",
@@ -4467,9 +4110,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2241,
+      "rank": 2097,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18507498",
@@ -4488,9 +4131,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2242,
+      "rank": 2098,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422903",
@@ -4509,9 +4152,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2255,
+      "rank": 2108,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18507500",
@@ -4530,9 +4173,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2261,
+      "rank": 2114,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18480010",
@@ -4551,9 +4194,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2267,
+      "rank": 2119,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18421005",
@@ -4572,9 +4215,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2268,
+      "rank": 2120,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18480019",
@@ -4593,9 +4236,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2279,
+      "rank": 2131,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422902",
@@ -4614,9 +4257,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2287,
+      "rank": 2139,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423985",
@@ -4635,9 +4278,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2289,
+      "rank": 2141,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18421006",
@@ -4656,30 +4299,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2292,
+      "rank": 2144,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18479989",
-      "playerId": "259317",
-      "status": "pre_game",
-      "player": "Addison Ostrenga",
-      "stat": "Receiving Yards",
-      "line": "2.5",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 11:00 AM CST",
-      "startTimeCST": "01/01/27 11:00 AM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T12:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Iowa Hawkeyes",
-      "teamCode": "IOWA",
-      "Opponent": "Notre Dame Fighting Irish",
-      "opponentCode": "ND",
-      "rank": 2301,
-      "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18480013",
@@ -4698,9 +4320,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2302,
+      "rank": 2154,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18410402",
@@ -4719,9 +4341,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2303,
+      "rank": 2155,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18451962",
@@ -4740,9 +4362,30 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2315,
+      "rank": 2167,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18479989",
+      "playerId": "259317",
+      "status": "pre_game",
+      "player": "Addison Ostrenga",
+      "stat": "Receiving Yards",
+      "line": "1.5",
+      "sport": "NCAAF",
+      "startTime": "01/01/27 11:00 AM CST",
+      "startTimeCST": "01/01/27 11:00 AM CST",
+      "startDateCST": "2027-01-01",
+      "startTimeIso": "2027-01-01T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Iowa Hawkeyes",
+      "teamCode": "IOWA",
+      "Opponent": "Notre Dame Fighting Irish",
+      "opponentCode": "ND",
+      "rank": 2169,
+      "gameId": "212265",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18507499",
@@ -4761,9 +4404,9 @@
       "teamCode": "IOWA",
       "Opponent": "Notre Dame Fighting Irish",
       "opponentCode": "ND",
-      "rank": 2319,
+      "rank": 2172,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18479979",
@@ -4782,9 +4425,9 @@
       "teamCode": "ND",
       "Opponent": "Iowa Hawkeyes",
       "opponentCode": "IOWA",
-      "rank": 2359,
+      "rank": 2212,
       "gameId": "212265",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18447315",
@@ -4803,9 +4446,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2377,
+      "rank": 2230,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427567",
@@ -4824,9 +4467,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2388,
+      "rank": 2241,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427568",
@@ -4845,9 +4488,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2396,
+      "rank": 2249,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427584",
@@ -4866,9 +4509,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2426,
+      "rank": 2278,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427579",
@@ -4887,9 +4530,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2434,
+      "rank": 2286,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18481933",
@@ -4897,7 +4540,7 @@
       "status": "pre_game",
       "player": "Kyler Kasper",
       "stat": "Receiving Yards",
-      "line": "45.5",
+      "line": "44.5",
       "sport": "NCAAF",
       "startTime": "01/01/27 03:00 PM CST",
       "startTimeCST": "01/01/27 03:00 PM CST",
@@ -4908,9 +4551,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2435,
+      "rank": 2287,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427577",
@@ -4929,9 +4572,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2439,
+      "rank": 2290,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427582",
@@ -4950,30 +4593,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2447,
+      "rank": 2299,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18481929",
-      "playerId": "342550",
-      "status": "pre_game",
-      "player": "Legend Glasker",
-      "stat": "Receiving Yards",
-      "line": "38.5",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 03:00 PM CST",
-      "startTimeCST": "01/01/27 03:00 PM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T16:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "BYU Cougars",
-      "teamCode": "BYU",
-      "Opponent": "Georgia Bulldogs",
-      "opponentCode": "UGA",
-      "rank": 2448,
-      "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18481931",
@@ -4992,9 +4614,30 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2449,
+      "rank": 2300,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18481929",
+      "playerId": "342550",
+      "status": "pre_game",
+      "player": "Legend Glasker",
+      "stat": "Receiving Yards",
+      "line": "37.5",
+      "sport": "NCAAF",
+      "startTime": "01/01/27 03:00 PM CST",
+      "startTimeCST": "01/01/27 03:00 PM CST",
+      "startDateCST": "2027-01-01",
+      "startTimeIso": "2027-01-01T16:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "BYU Cougars",
+      "teamCode": "BYU",
+      "Opponent": "Georgia Bulldogs",
+      "opponentCode": "UGA",
+      "rank": 2302,
+      "gameId": "212151",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427581",
@@ -5013,9 +4656,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2464,
+      "rank": 2317,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18426690",
@@ -5034,9 +4677,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2466,
+      "rank": 2319,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18479238",
@@ -5055,9 +4698,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2475,
+      "rank": 2329,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427578",
@@ -5076,9 +4719,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2478,
+      "rank": 2332,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18481939",
@@ -5097,9 +4740,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2494,
+      "rank": 2347,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18407394",
@@ -5118,9 +4761,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2496,
+      "rank": 2350,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18481936",
@@ -5139,9 +4782,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2499,
+      "rank": 2353,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18481923",
@@ -5160,9 +4803,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2510,
+      "rank": 2364,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18423042",
@@ -5181,9 +4824,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2511,
+      "rank": 2365,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18417912",
@@ -5202,9 +4845,9 @@
       "teamCode": "UGA",
       "Opponent": "BYU Cougars",
       "opponentCode": "BYU",
-      "rank": 2523,
+      "rank": 2374,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18481919",
@@ -5223,9 +4866,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2535,
+      "rank": 2386,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18406614",
@@ -5244,9 +4887,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2543,
+      "rank": 2392,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18417508",
@@ -5265,9 +4908,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2544,
+      "rank": 2393,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18556333",
@@ -5286,9 +4929,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2554,
+      "rank": 2403,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18406601",
@@ -5307,30 +4950,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2555,
+      "rank": 2404,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18451924",
-      "playerId": "340555",
-      "status": "pre_game",
-      "player": "Talyn Taylor",
-      "stat": "Receptions",
-      "line": "3",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 03:00 PM CST",
-      "startTimeCST": "01/01/27 03:00 PM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T16:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Georgia Bulldogs",
-      "teamCode": "UGA",
-      "Opponent": "BYU Cougars",
-      "opponentCode": "BYU",
-      "rank": 2556,
-      "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18451939",
@@ -5349,9 +4971,9 @@
       "teamCode": "BYU",
       "Opponent": "Georgia Bulldogs",
       "opponentCode": "UGA",
-      "rank": 2578,
+      "rank": 2427,
       "gameId": "212151",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18447257",
@@ -5370,9 +4992,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2639,
+      "rank": 2489,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18415137",
@@ -5380,7 +5002,7 @@
       "status": "pre_game",
       "player": "Arch Manning",
       "stat": "Pass Yards",
-      "line": "232.5",
+      "line": "213.5",
       "sport": "NCAAF",
       "startTime": "01/01/27 07:00 PM CST",
       "startTimeCST": "01/01/27 07:00 PM CST",
@@ -5391,9 +5013,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2653,
+      "rank": 2505,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18415138",
@@ -5401,7 +5023,7 @@
       "status": "pre_game",
       "player": "Gio Lopez",
       "stat": "Pass Yards",
-      "line": "219.5",
+      "line": "201.5",
       "sport": "NCAAF",
       "startTime": "01/01/27 07:00 PM CST",
       "startTimeCST": "01/01/27 07:00 PM CST",
@@ -5412,9 +5034,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2656,
+      "rank": 2506,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427573",
@@ -5433,9 +5055,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2678,
+      "rank": 2527,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422172",
@@ -5454,9 +5076,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2685,
+      "rank": 2536,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427572",
@@ -5475,9 +5097,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2694,
+      "rank": 2541,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422159",
@@ -5496,9 +5118,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2700,
+      "rank": 2549,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422157",
@@ -5506,7 +5128,7 @@
       "status": "pre_game",
       "player": "Cam Coleman",
       "stat": "Receiving Yards",
-      "line": "40.5",
+      "line": "36.5",
       "sport": "NCAAF",
       "startTime": "01/01/27 07:00 PM CST",
       "startTimeCST": "01/01/27 07:00 PM CST",
@@ -5517,30 +5139,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2706,
+      "rank": 2558,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18399972",
-      "playerId": "253881",
-      "status": "pre_game",
-      "player": "Arch Manning",
-      "stat": "Pass Attempts",
-      "line": "32.5",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 07:00 PM CST",
-      "startTimeCST": "01/01/27 07:00 PM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T20:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Texas Longhorns",
-      "teamCode": "TEX",
-      "Opponent": "Wake Forest Demon Deacons",
-      "opponentCode": "WAKE",
-      "rank": 2717,
-      "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427574",
@@ -5559,9 +5160,30 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2718,
+      "rank": 2565,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18399972",
+      "playerId": "253881",
+      "status": "pre_game",
+      "player": "Arch Manning",
+      "stat": "Pass Attempts",
+      "line": "31.5",
+      "sport": "NCAAF",
+      "startTime": "01/01/27 07:00 PM CST",
+      "startTimeCST": "01/01/27 07:00 PM CST",
+      "startDateCST": "2027-01-01",
+      "startTimeIso": "2027-01-01T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Texas Longhorns",
+      "teamCode": "TEX",
+      "Opponent": "Wake Forest Demon Deacons",
+      "opponentCode": "WAKE",
+      "rank": 2566,
+      "gameId": "207943",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427575",
@@ -5580,30 +5202,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2730,
+      "rank": 2576,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18488998",
-      "playerId": "337173",
-      "status": "pre_game",
-      "player": "Gio Lopez",
-      "stat": "Pass Attempts",
-      "line": "29",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 07:00 PM CST",
-      "startTimeCST": "01/01/27 07:00 PM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T20:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Wake Forest Demon Deacons",
-      "teamCode": "WAKE",
-      "Opponent": "Texas Longhorns",
-      "opponentCode": "TEX",
-      "rank": 2732,
-      "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18427569",
@@ -5622,9 +5223,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2734,
+      "rank": 2581,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18479175",
@@ -5643,9 +5244,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2745,
+      "rank": 2590,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18415078",
@@ -5664,9 +5265,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2746,
+      "rank": 2591,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422161",
@@ -5685,30 +5286,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2747,
+      "rank": 2592,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18416312",
-      "playerId": "337173",
-      "status": "pre_game",
-      "player": "Gio Lopez",
-      "stat": "Pass Completions",
-      "line": "17.5",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 07:00 PM CST",
-      "startTimeCST": "01/01/27 07:00 PM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T20:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Wake Forest Demon Deacons",
-      "teamCode": "WAKE",
-      "Opponent": "Texas Longhorns",
-      "opponentCode": "TEX",
-      "rank": 2757,
-      "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18426661",
@@ -5727,9 +5307,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2758,
+      "rank": 2605,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18399957",
@@ -5748,30 +5328,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2766,
+      "rank": 2613,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18483654",
-      "playerId": "337400",
-      "status": "pre_game",
-      "player": "Deuce Lawrence",
-      "stat": "Receiving Yards",
-      "line": "13.5",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 07:00 PM CST",
-      "startTimeCST": "01/01/27 07:00 PM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T20:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Wake Forest Demon Deacons",
-      "teamCode": "WAKE",
-      "Opponent": "Texas Longhorns",
-      "opponentCode": "TEX",
-      "rank": 2769,
-      "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18400019",
@@ -5790,9 +5349,30 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2770,
+      "rank": 2617,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18483654",
+      "playerId": "337400",
+      "status": "pre_game",
+      "player": "Deuce Lawrence",
+      "stat": "Receiving Yards",
+      "line": "11.5",
+      "sport": "NCAAF",
+      "startTime": "01/01/27 07:00 PM CST",
+      "startTimeCST": "01/01/27 07:00 PM CST",
+      "startDateCST": "2027-01-01",
+      "startTimeIso": "2027-01-01T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wake Forest Demon Deacons",
+      "teamCode": "WAKE",
+      "Opponent": "Texas Longhorns",
+      "opponentCode": "TEX",
+      "rank": 2619,
+      "gameId": "207943",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18399948",
@@ -5811,9 +5391,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2778,
+      "rank": 2626,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18417629",
@@ -5832,9 +5412,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2793,
+      "rank": 2639,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18418040",
@@ -5853,9 +5433,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2794,
+      "rank": 2640,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18422156",
@@ -5874,9 +5454,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2813,
+      "rank": 2656,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18416155",
@@ -5895,9 +5475,9 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2818,
+      "rank": 2660,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18483687",
@@ -5916,30 +5496,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2822,
+      "rank": 2665,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
-    },
-    {
-      "projectionId": "18410489",
-      "playerId": "253881",
-      "status": "pre_game",
-      "player": "Arch Manning",
-      "stat": "Pass TDs",
-      "line": "1.5",
-      "sport": "NCAAF",
-      "startTime": "01/01/27 07:00 PM CST",
-      "startTimeCST": "01/01/27 07:00 PM CST",
-      "startDateCST": "2027-01-01",
-      "startTimeIso": "2027-01-01T20:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Texas Longhorns",
-      "teamCode": "TEX",
-      "Opponent": "Wake Forest Demon Deacons",
-      "opponentCode": "WAKE",
-      "rank": 2831,
-      "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18483645",
@@ -5958,9 +5517,9 @@
       "teamCode": "TEX",
       "Opponent": "Wake Forest Demon Deacons",
       "opponentCode": "WAKE",
-      "rank": 2868,
+      "rank": 2709,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18483664",
@@ -5979,9 +5538,408 @@
       "teamCode": "WAKE",
       "Opponent": "Texas Longhorns",
       "opponentCode": "TEX",
-      "rank": 2881,
+      "rank": 2722,
       "gameId": "207943",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581572",
+      "playerId": "259731",
+      "status": "pre_game",
+      "player": "John Mateer",
+      "stat": "Pass Yards",
+      "line": "209.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2737,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582604",
+      "playerId": "339671",
+      "status": "pre_game",
+      "player": "Colton Joseph",
+      "stat": "Pass Yards",
+      "line": "146.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2750,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582570",
+      "playerId": "257445",
+      "status": "pre_game",
+      "player": "Darrion Dupree",
+      "stat": "Rush Yards",
+      "line": "67.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2773,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581566",
+      "playerId": "259774",
+      "status": "pre_game",
+      "player": "Isaiah Sategna III",
+      "stat": "Receiving Yards",
+      "line": "52.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2780,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581571",
+      "playerId": "340459",
+      "status": "pre_game",
+      "player": "Rocky Beers",
+      "stat": "Receiving Yards",
+      "line": "47.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2790,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582580",
+      "playerId": "339671",
+      "status": "pre_game",
+      "player": "Colton Joseph",
+      "stat": "Rush Yards",
+      "line": "47.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2791,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581549",
+      "playerId": "339820",
+      "status": "pre_game",
+      "player": "Lloyd Avant",
+      "stat": "Rush Yards",
+      "line": "42.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2792,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581547",
+      "playerId": "259731",
+      "status": "pre_game",
+      "player": "John Mateer",
+      "stat": "Rush Yards",
+      "line": "32.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2805,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581568",
+      "playerId": "336863",
+      "status": "pre_game",
+      "player": "Parker Livingstone",
+      "stat": "Receiving Yards",
+      "line": "30.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2806,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582588",
+      "playerId": "339675",
+      "status": "pre_game",
+      "player": "Jaylon Domingeaux",
+      "stat": "Receiving Yards",
+      "line": "30.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2807,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582603",
+      "playerId": "339674",
+      "status": "pre_game",
+      "player": "Jacob Harris",
+      "stat": "Receiving Yards",
+      "line": "20.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2827,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582601",
+      "playerId": "339672",
+      "status": "pre_game",
+      "player": "Eugene Hilton Jr.",
+      "stat": "Receiving Yards",
+      "line": "19.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2832,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582578",
+      "playerId": "257444",
+      "status": "pre_game",
+      "player": "Chris Brooks Jr.",
+      "stat": "Receiving Yards",
+      "line": "18.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2836,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581563",
+      "playerId": "339820",
+      "status": "pre_game",
+      "player": "Lloyd Avant",
+      "stat": "Receiving Yards",
+      "line": "11.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2851,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582586",
+      "playerId": "257445",
+      "status": "pre_game",
+      "player": "Darrion Dupree",
+      "stat": "Receiving Yards",
+      "line": "8.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2857,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581917",
+      "playerId": "260927",
+      "status": "pre_game",
+      "player": "Tate Sandell",
+      "stat": "Kicking Points",
+      "line": "6.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2861,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18582509",
+      "playerId": "339673",
+      "status": "pre_game",
+      "player": "Gavin Lahm",
+      "stat": "Kicking Points",
+      "line": "5.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Wisconsin Badgers",
+      "teamCode": "WIS",
+      "Opponent": "Oklahoma Sooners",
+      "opponentCode": "OKLA",
+      "rank": 2866,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581560",
+      "playerId": "336863",
+      "status": "pre_game",
+      "player": "Parker Livingstone",
+      "stat": "Receptions",
+      "line": "2.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2884,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
+    },
+    {
+      "projectionId": "18581542",
+      "playerId": "259731",
+      "status": "pre_game",
+      "player": "John Mateer",
+      "stat": "INT",
+      "line": "0.5",
+      "sport": "NCAAF",
+      "startTime": "01/02/27 11:00 AM CST",
+      "startTimeCST": "01/02/27 11:00 AM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T12:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Oklahoma Sooners",
+      "teamCode": "OKLA",
+      "Opponent": "Wisconsin Badgers",
+      "opponentCode": "WIS",
+      "rank": 2934,
+      "gameId": "209825",
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18559839",
@@ -6000,9 +5958,9 @@
       "teamCode": "LSU",
       "Opponent": "Iowa State Cyclones",
       "opponentCode": "ISU",
-      "rank": 2979,
+      "rank": 3012,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18549394",
@@ -6010,7 +5968,7 @@
       "status": "pre_game",
       "player": "Jaylen Raynor",
       "stat": "Pass Yards",
-      "line": "181.5",
+      "line": "182.5",
       "sport": "NCAAF",
       "startTime": "01/02/27 06:30 PM CST",
       "startTimeCST": "01/02/27 06:30 PM CST",
@@ -6021,9 +5979,9 @@
       "teamCode": "ISU",
       "Opponent": "LSU Tigers",
       "opponentCode": "LSU",
-      "rank": 2989,
+      "rank": 3022,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18549408",
@@ -6042,9 +6000,9 @@
       "teamCode": "ISU",
       "Opponent": "LSU Tigers",
       "opponentCode": "LSU",
-      "rank": 3011,
+      "rank": 3044,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18559838",
@@ -6063,9 +6021,9 @@
       "teamCode": "LSU",
       "Opponent": "Iowa State Cyclones",
       "opponentCode": "ISU",
-      "rank": 3013,
+      "rank": 3046,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18559837",
@@ -6084,9 +6042,9 @@
       "teamCode": "LSU",
       "Opponent": "Iowa State Cyclones",
       "opponentCode": "ISU",
-      "rank": 3023,
+      "rank": 3056,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18549407",
@@ -6105,9 +6063,9 @@
       "teamCode": "ISU",
       "Opponent": "LSU Tigers",
       "opponentCode": "LSU",
-      "rank": 3038,
+      "rank": 3071,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18559830",
@@ -6126,9 +6084,9 @@
       "teamCode": "LSU",
       "Opponent": "Iowa State Cyclones",
       "opponentCode": "ISU",
-      "rank": 3039,
+      "rank": 3072,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18559832",
@@ -6147,9 +6105,9 @@
       "teamCode": "LSU",
       "Opponent": "Iowa State Cyclones",
       "opponentCode": "ISU",
-      "rank": 3041,
+      "rank": 3074,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18549405",
@@ -6168,9 +6126,9 @@
       "teamCode": "ISU",
       "Opponent": "LSU Tigers",
       "opponentCode": "LSU",
-      "rank": 3053,
+      "rank": 3086,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18559504",
@@ -6189,9 +6147,9 @@
       "teamCode": "LSU",
       "Opponent": "Iowa State Cyclones",
       "opponentCode": "ISU",
-      "rank": 3058,
+      "rank": 3091,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18549391",
@@ -6210,9 +6168,9 @@
       "teamCode": "ISU",
       "Opponent": "LSU Tigers",
       "opponentCode": "LSU",
-      "rank": 3067,
+      "rank": 3100,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     },
     {
       "projectionId": "18559826",
@@ -6231,9 +6189,9 @@
       "teamCode": "LSU",
       "Opponent": "Iowa State Cyclones",
       "opponentCode": "ISU",
-      "rank": 3077,
+      "rank": 3110,
       "gameId": "208902",
-      "providerFetchedAt": "2026-12-28T12:04:35.694Z"
+      "providerFetchedAt": "2026-12-29T12:04:26.829Z"
     }
   ]
 }
