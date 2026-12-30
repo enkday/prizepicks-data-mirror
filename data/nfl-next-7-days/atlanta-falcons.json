@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-29T12:05:33.396Z",
-  "scrapedDate": "Tuesday, December 29, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-30T12:05:34.280Z",
+  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 420,
-    "sourceCount": 4143,
-    "acceptedCount": 420,
-    "excludedCount": 3723,
+    "count": 861,
+    "sourceCount": 6453,
+    "acceptedCount": 861,
+    "excludedCount": 5592,
     "rejectedCount": 0,
-    "publishedCount": 420,
-    "providerFetchedAt": "2026-12-29T12:04:24.739Z",
+    "publishedCount": 861,
+    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Atlanta Falcons",
-  "totalProps": 9,
+  "totalProps": 13,
   "props": [
     {
       "projectionId": "18588792",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Daniel Jones",
       "stat": "Pass Yards",
-      "line": "224.5",
+      "line": "219.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2948,
+      "rank": 4211,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18588866",
@@ -58,9 +58,9 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2974,
+      "rank": 4251,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18588916",
@@ -68,7 +68,7 @@
       "status": "pre_game",
       "player": "Bijan Robinson",
       "stat": "Rush Yards",
-      "line": "70.5",
+      "line": "71.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -79,9 +79,30 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 2975,
+      "rank": 4252,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18644444",
+      "playerId": "375886",
+      "status": "pre_game",
+      "player": "Daniel Jones",
+      "stat": "Pass Attempts",
+      "line": "32.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 4320,
+      "gameId": "208916",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18588804",
@@ -100,9 +121,9 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3032,
+      "rank": 4321,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18588826",
@@ -121,17 +142,17 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3065,
+      "rank": 4361,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
-      "projectionId": "18588901",
+      "projectionId": "18644436",
       "playerId": "375886",
       "status": "pre_game",
       "player": "Daniel Jones",
-      "stat": "Rush Yards",
-      "line": "7.5",
+      "stat": "Pass Completions",
+      "line": "19.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -142,9 +163,51 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3109,
+      "rank": 4391,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18644548",
+      "playerId": "206319",
+      "status": "pre_game",
+      "player": "Bijan Robinson",
+      "stat": "Rush Attempts",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 4395,
+      "gameId": "208916",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18588901",
+      "playerId": "375886",
+      "status": "pre_game",
+      "player": "Daniel Jones",
+      "stat": "Rush Yards",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 4437,
+      "gameId": "208916",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18606845",
@@ -163,9 +226,9 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3117,
+      "rank": 4447,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18588592",
@@ -184,9 +247,30 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3119,
+      "rank": 4457,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18644685",
+      "playerId": "206319",
+      "status": "pre_game",
+      "player": "Bijan Robinson",
+      "stat": "Receptions",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Atlanta Falcons",
+      "teamCode": "ATL",
+      "Opponent": "New Orleans Saints",
+      "opponentCode": "NO",
+      "rank": 4471,
+      "gameId": "208916",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18589761",
@@ -205,9 +289,9 @@
       "teamCode": "ATL",
       "Opponent": "New Orleans Saints",
       "opponentCode": "NO",
-      "rank": 3153,
+      "rank": 4502,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     }
   ]
 }

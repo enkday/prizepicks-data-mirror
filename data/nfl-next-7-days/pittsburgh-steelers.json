@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-29T12:05:33.396Z",
-  "scrapedDate": "Tuesday, December 29, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-30T12:05:34.280Z",
+  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 420,
-    "sourceCount": 4143,
-    "acceptedCount": 420,
-    "excludedCount": 3723,
+    "count": 861,
+    "sourceCount": 6453,
+    "acceptedCount": 861,
+    "excludedCount": 5592,
     "rejectedCount": 0,
-    "publishedCount": 420,
-    "providerFetchedAt": "2026-12-29T12:04:24.739Z",
+    "publishedCount": 861,
+    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Pittsburgh Steelers",
-  "totalProps": 12,
+  "totalProps": 16,
   "props": [
     {
       "projectionId": "18589858",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Drew Allar",
       "stat": "Pass Yards",
-      "line": "199.5",
+      "line": "195.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2697,
+      "rank": 3559,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18584978",
@@ -58,9 +58,9 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2728,
+      "rank": 3602,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18585112",
@@ -79,9 +79,9 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2743,
+      "rank": 3616,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18589885",
@@ -100,9 +100,9 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2767,
+      "rank": 3640,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18590068",
@@ -121,9 +121,51 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2768,
+      "rank": 3641,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18650633",
+      "playerId": "336344",
+      "status": "pre_game",
+      "player": "Drew Allar",
+      "stat": "Pass Attempts",
+      "line": "30.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 3645,
+      "gameId": "208914",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18650636",
+      "playerId": "336344",
+      "status": "pre_game",
+      "player": "Drew Allar",
+      "stat": "Pass Completions",
+      "line": "18.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 3705,
+      "gameId": "208914",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18589982",
@@ -142,9 +184,9 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2822,
+      "rank": 3714,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18589821",
@@ -163,9 +205,30 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2825,
+      "rank": 3719,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18650718",
+      "playerId": "211933",
+      "status": "pre_game",
+      "player": "Jaylen Warren",
+      "stat": "Rush Attempts",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 3721,
+      "gameId": "208914",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18589999",
@@ -184,17 +247,17 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2830,
+      "rank": 3729,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
-      "projectionId": "18590028",
-      "playerId": "320280",
+      "projectionId": "18650719",
+      "playerId": "320306",
       "status": "pre_game",
-      "player": "Michael Pittman Jr.",
-      "stat": "Receiving Yards",
-      "line": "7.5",
+      "player": "Rico Dowdle",
+      "stat": "Rush Attempts",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -205,9 +268,30 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2834,
+      "rank": 3735,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18590028",
+      "playerId": "320280",
+      "status": "pre_game",
+      "player": "Michael Pittman Jr.",
+      "stat": "Receiving Yards",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Pittsburgh Steelers",
+      "teamCode": "PIT",
+      "Opponent": "Tennessee Titans",
+      "opponentCode": "TEN",
+      "rank": 3743,
+      "gameId": "208914",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18590048",
@@ -226,9 +310,9 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2837,
+      "rank": 3744,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18589936",
@@ -236,7 +320,7 @@
       "status": "pre_game",
       "player": "Max Hurleman",
       "stat": "Receiving Yards",
-      "line": "3.5",
+      "line": "1.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -247,17 +331,17 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2848,
+      "rank": 3790,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
-      "projectionId": "18589945",
-      "playerId": "246568",
+      "projectionId": "18589934",
+      "playerId": "367982",
       "status": "pre_game",
-      "player": "DK Metcalf",
+      "player": "Max Hurleman",
       "stat": "Receptions",
-      "line": "3.5",
+      "line": "0.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -268,9 +352,9 @@
       "teamCode": "PIT",
       "Opponent": "Tennessee Titans",
       "opponentCode": "TEN",
-      "rank": 2849,
+      "rank": 3818,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     }
   ]
 }

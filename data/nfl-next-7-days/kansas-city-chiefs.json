@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-29T12:05:33.396Z",
-  "scrapedDate": "Tuesday, December 29, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-30T12:05:34.280Z",
+  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 420,
-    "sourceCount": 4143,
-    "acceptedCount": 420,
-    "excludedCount": 3723,
+    "count": 861,
+    "sourceCount": 6453,
+    "acceptedCount": 861,
+    "excludedCount": 5592,
     "rejectedCount": 0,
-    "publishedCount": 420,
-    "providerFetchedAt": "2026-12-29T12:04:24.739Z",
+    "publishedCount": 861,
+    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Kansas City Chiefs",
-  "totalProps": 31,
+  "totalProps": 48,
   "props": [
     {
       "projectionId": "18568242",
@@ -37,17 +37,17 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 838,
+      "rank": 973,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
-      "projectionId": "18568386",
-      "playerId": "320186",
+      "projectionId": "18626779",
+      "playerId": "206295",
       "status": "pre_game",
-      "player": "Kenneth Walker III",
-      "stat": "Rush Yards",
-      "line": "82.5",
+      "player": "Patrick Mahomes",
+      "stat": "Passer Rating",
+      "line": "96.5",
       "sport": "NFL",
       "startTime": "01/02/27 07:00 PM CST",
       "startTimeCST": "01/02/27 07:00 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 874,
+      "rank": 1010,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18568386",
+      "playerId": "320186",
+      "status": "pre_game",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Yards",
+      "line": "83.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1016,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568492",
@@ -79,9 +100,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 895,
+      "rank": 1037,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568404",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Travis Kelce",
       "stat": "Receiving Yards",
-      "line": "55.5",
+      "line": "56.5",
       "sport": "NFL",
       "startTime": "01/02/27 07:00 PM CST",
       "startTimeCST": "01/02/27 07:00 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 909,
+      "rank": 1051,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568407",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Rashee Rice",
       "stat": "Receiving Yards",
-      "line": "43.5",
+      "line": "42.5",
       "sport": "NFL",
       "startTime": "01/02/27 07:00 PM CST",
       "startTimeCST": "01/02/27 07:00 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 935,
+      "rank": 1075,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568408",
@@ -142,9 +163,30 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 958,
+      "rank": 1098,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18657530",
+      "playerId": "206295",
+      "status": "pre_game",
+      "player": "Patrick Mahomes",
+      "stat": "Longest Completion",
+      "line": "36.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1099,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568462",
@@ -163,9 +205,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 962,
+      "rank": 1106,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18573001",
@@ -184,9 +226,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1015,
+      "rank": 1160,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18573193",
@@ -205,9 +247,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1017,
+      "rank": 1163,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568477",
@@ -226,9 +268,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1019,
+      "rank": 1165,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18572564",
@@ -247,9 +289,30 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1052,
+      "rank": 1196,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18573003",
+      "playerId": "210206",
+      "status": "pre_game",
+      "player": "Rashee Rice",
+      "stat": "Longest Reception",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1197,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18572998",
@@ -268,30 +331,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1057,
+      "rank": 1203,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
-    },
-    {
-      "projectionId": "18573003",
-      "playerId": "210206",
-      "status": "pre_game",
-      "player": "Rashee Rice",
-      "stat": "Longest Reception",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "01/02/27 07:00 PM CST",
-      "startTimeCST": "01/02/27 07:00 PM CST",
-      "startDateCST": "2027-01-02",
-      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Kansas City Chiefs",
-      "teamCode": "KC",
-      "Opponent": "Los Angeles Chargers",
-      "opponentCode": "LAC",
-      "rank": 1058,
-      "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568385",
@@ -299,7 +341,7 @@
       "status": "pre_game",
       "player": "Emmett Johnson",
       "stat": "Rush Yards",
-      "line": "15.5",
+      "line": "16.5",
       "sport": "NFL",
       "startTime": "01/02/27 07:00 PM CST",
       "startTimeCST": "01/02/27 07:00 PM CST",
@@ -310,9 +352,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1064,
+      "rank": 1207,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568419",
@@ -331,9 +373,30 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1065,
+      "rank": 1211,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18657596",
+      "playerId": "320186",
+      "status": "pre_game",
+      "player": "Kenneth Walker III",
+      "stat": "Longest Rush",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1215,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568421",
@@ -352,9 +415,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1069,
+      "rank": 1216,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568425",
@@ -373,9 +436,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1070,
+      "rank": 1217,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18572995",
@@ -394,9 +457,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1097,
+      "rank": 1253,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568423",
@@ -415,9 +478,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1105,
+      "rank": 1265,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18573000",
@@ -436,9 +499,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1109,
+      "rank": 1268,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568387",
@@ -457,9 +520,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1111,
+      "rank": 1269,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568429",
@@ -478,9 +541,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1112,
+      "rank": 1270,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18572999",
@@ -499,9 +562,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1142,
+      "rank": 1304,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18573016",
@@ -520,9 +583,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1143,
+      "rank": 1305,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18573017",
@@ -541,9 +604,177 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1144,
+      "rank": 1306,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18626836",
+      "playerId": "210206",
+      "status": "pre_game",
+      "player": "Rashee Rice",
+      "stat": "Yards on First Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1307,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18626837",
+      "playerId": "211191",
+      "status": "pre_game",
+      "player": "Travis Kelce",
+      "stat": "Yards on First Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1308,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18657597",
+      "playerId": "206295",
+      "status": "pre_game",
+      "player": "Patrick Mahomes",
+      "stat": "Longest Rush",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1317,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18657714",
+      "playerId": "370111",
+      "status": "pre_game",
+      "player": "Justin Tucker",
+      "stat": "Kicking Points",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1318,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18568485",
+      "playerId": "206295",
+      "status": "pre_game",
+      "player": "Patrick Mahomes",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1321,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18634803",
+      "playerId": "211191",
+      "status": "pre_game",
+      "player": "Travis Kelce",
+      "stat": "Rec Targets",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1330,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18634802",
+      "playerId": "210206",
+      "status": "pre_game",
+      "player": "Rashee Rice",
+      "stat": "Rec Targets",
+      "line": "6",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1335,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18634800",
+      "playerId": "363349",
+      "status": "pre_game",
+      "player": "Josh Downs",
+      "stat": "Rec Targets",
+      "line": "5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1352,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568403",
@@ -562,9 +793,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1176,
+      "rank": 1353,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18572587",
@@ -583,9 +814,30 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1193,
+      "rank": 1368,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18626838",
+      "playerId": "320186",
+      "status": "pre_game",
+      "player": "Kenneth Walker III",
+      "stat": "Yards on First Reception",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1369,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18573187",
@@ -604,9 +856,9 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1194,
+      "rank": 1373,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18584540",
@@ -625,9 +877,30 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1196,
+      "rank": 1375,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18634801",
+      "playerId": "320186",
+      "status": "pre_game",
+      "player": "Kenneth Walker III",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1398,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568426",
@@ -646,9 +919,51 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1218,
+      "rank": 1406,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18634799",
+      "playerId": "336296",
+      "status": "pre_game",
+      "player": "Cyrus Allen",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1421,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18634804",
+      "playerId": "210205",
+      "status": "pre_game",
+      "player": "Xavier Worthy",
+      "stat": "Rec Targets",
+      "line": "2",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1424,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     },
     {
       "projectionId": "18568422",
@@ -667,9 +982,51 @@
       "teamCode": "KC",
       "Opponent": "Los Angeles Chargers",
       "opponentCode": "LAC",
-      "rank": 1240,
+      "rank": 1432,
       "gameId": "212712",
-      "providerFetchedAt": "2026-12-29T12:04:24.739Z"
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18568428",
+      "playerId": "337714",
+      "status": "pre_game",
+      "player": "Emmett Johnson",
+      "stat": "Receptions",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1434,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+    },
+    {
+      "projectionId": "18634215",
+      "playerId": "206295",
+      "status": "pre_game",
+      "player": "Patrick Mahomes",
+      "stat": "INT",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeCST": "01/02/27 07:00 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T20:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Kansas City Chiefs",
+      "teamCode": "KC",
+      "Opponent": "Los Angeles Chargers",
+      "opponentCode": "LAC",
+      "rank": 1476,
+      "gameId": "212712",
+      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
     }
   ]
 }

@@ -1,65 +1,66 @@
 {
   "sourcePath": "/data/prizepicks.json",
-  "sourcePayloadHash": "c7d09e387b9ca69088195911448a0e15401f9e325e43ad3a1e420cd684f1d4f2",
-  "sourceScrapedAt": "2026-12-29T12:05:33.396Z",
-  "sourceScrapedDate": "Tuesday, December 29, 2026 at 06:05 AM CST",
-  "observedDate": "2026-12-29",
+  "sourcePayloadHash": "8eabd539f5b77f62cedc1f6491974684879573d106b30f02b6fbd1a553d4f1eb",
+  "sourceScrapedAt": "2026-12-30T12:05:34.280Z",
+  "sourceScrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
+  "observedDate": "2026-12-30",
   "completeness": "reported",
   "sport": "NCAAF",
   "sportSlug": "ncaaf",
   "dayBranch": "current_day",
   "gameCount": 3,
-  "propCount": 64,
+  "propCount": 77,
   "games": [
     {
-      "gameId": "207873",
+      "gameId": "207696",
       "slate": "Early",
-      "startTime": "12/29/26 01:00 PM CST",
-      "startTimeIso": "2026-12-29T13:00:00-06:00",
+      "startTime": "12/30/26 10:30 AM CST",
+      "startTimeIso": "2026-12-30T10:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "East Carolina Pirates",
-        "South Carolina Gamecocks"
+        "Auburn Tigers",
+        "Louisville Cardinals"
       ],
-      "propCount": 30,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207873.json"
+      "propCount": 25,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207696.json"
     },
     {
-      "gameId": "207874",
-      "slate": "Late",
-      "startTime": "12/29/26 04:30 PM CST",
-      "startTimeIso": "2026-12-29T16:30:00-06:00",
+      "gameId": "207697",
+      "slate": "Early",
+      "startTime": "12/30/26 02:00 PM CST",
+      "startTimeIso": "2026-12-30T14:00:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Clemson Tigers",
-        "Oklahoma State Cowboys"
+        "Kentucky Wildcats",
+        "Penn State Nittany Lions"
       ],
-      "propCount": 11,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207874.json"
+      "propCount": 12,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207697.json"
     },
     {
-      "gameId": "207695",
+      "gameId": "207941",
       "slate": "Late",
-      "startTime": "12/29/26 08:00 PM CST",
-      "startTimeIso": "2026-12-29T20:00:00-06:00",
+      "startTime": "12/30/26 06:30 PM CST",
+      "startTimeIso": "2026-12-30T18:30:00-06:00",
       "eventTimeVerified": true,
       "teams": [
-        "Houston Cougars",
-        "Oregon Ducks"
+        "MIA",
+        "Miami (FL) Hurricanes",
+        "Utah Utes"
       ],
-      "propCount": 23,
-      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207695.json"
+      "propCount": 40,
+      "path": "/data/hierarchy/current_day/ncaaf/props-by-game/207941.json"
     }
   ],
   "slates": [
     {
       "slate": "early",
-      "propCount": 30,
+      "propCount": 37,
       "path": "/data/hierarchy/current_day/ncaaf/props-by-slate/early.json"
     },
     {
       "slate": "late",
-      "propCount": 34,
+      "propCount": 40,
       "path": "/data/hierarchy/current_day/ncaaf/props-by-slate/late.json"
     }
   ]
