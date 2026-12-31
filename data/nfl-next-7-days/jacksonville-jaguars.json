@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-30T12:05:34.280Z",
-  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-31T12:05:35.003Z",
+  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 861,
-    "sourceCount": 6453,
-    "acceptedCount": 861,
-    "excludedCount": 5592,
+    "count": 1140,
+    "sourceCount": 7454,
+    "acceptedCount": 1140,
+    "excludedCount": 6314,
     "rejectedCount": 0,
-    "publishedCount": 861,
-    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
+    "publishedCount": 1140,
+    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Jacksonville Jaguars",
-  "totalProps": 37,
+  "totalProps": 42,
   "props": [
     {
       "projectionId": "18583844",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Trevor Lawrence",
       "stat": "Pass Yards",
-      "line": "232.5",
+      "line": "234.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 568,
+      "rank": 742,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626778",
@@ -58,9 +58,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 594,
+      "rank": 769,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584123",
@@ -79,9 +79,30 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 603,
+      "rank": 777,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18589711",
+      "playerId": "210950",
+      "status": "pre_game",
+      "player": "Trevor Lawrence",
+      "stat": "Completion Percentage",
+      "line": "63.9",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 784,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584088",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Bhayshul Tuten",
       "stat": "Rush Yards",
-      "line": "48.5",
+      "line": "49.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 637,
+      "rank": 812,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584007",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Jakobi Meyers",
       "stat": "Receiving Yards",
-      "line": "45.5",
+      "line": "46.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 638,
+      "rank": 815,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596473",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Trevor Lawrence",
       "stat": "Longest Completion",
-      "line": "37.5",
+      "line": "38.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -142,30 +163,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 661,
+      "rank": 842,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18584099",
-      "playerId": "213935",
-      "status": "pre_game",
-      "player": "Brenton Strange",
-      "stat": "Receiving Yards",
-      "line": "34.5",
-      "sport": "NFL",
-      "startTime": "01/02/27 03:30 PM CST",
-      "startTimeCST": "01/02/27 03:30 PM CST",
-      "startDateCST": "2027-01-02",
-      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Jacksonville Jaguars",
-      "teamCode": "JAC",
-      "Opponent": "Washington Commanders",
-      "opponentCode": "WAS",
-      "rank": 663,
-      "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584020",
@@ -173,7 +173,7 @@
       "status": "pre_game",
       "player": "J.K. Dobbins",
       "stat": "Rush Yards",
-      "line": "33.5",
+      "line": "36.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -184,9 +184,30 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 666,
+      "rank": 843,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18584099",
+      "playerId": "213935",
+      "status": "pre_game",
+      "player": "Brenton Strange",
+      "stat": "Receiving Yards",
+      "line": "36.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 844,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18589702",
@@ -205,9 +226,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 672,
+      "rank": 856,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596487",
@@ -226,9 +247,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 702,
+      "rank": 887,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18589706",
@@ -247,9 +268,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 745,
+      "rank": 931,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596488",
@@ -268,9 +289,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 753,
+      "rank": 939,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590604",
@@ -289,9 +310,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 759,
+      "rank": 947,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596481",
@@ -299,7 +320,7 @@
       "status": "pre_game",
       "player": "Brenton Strange",
       "stat": "Longest Reception",
-      "line": "16.5",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -310,9 +331,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 762,
+      "rank": 949,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18591547",
@@ -331,9 +352,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 784,
+      "rank": 971,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583850",
@@ -352,9 +373,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 797,
+      "rank": 983,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596467",
@@ -373,9 +394,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 802,
+      "rank": 988,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626834",
@@ -394,9 +415,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 803,
+      "rank": 989,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596461",
@@ -415,9 +436,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 809,
+      "rank": 997,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626835",
@@ -436,16 +457,37 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 812,
+      "rank": 1003,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18618511",
-      "playerId": "210950",
+      "projectionId": "18677692",
+      "playerId": "336495",
       "status": "pre_game",
-      "player": "Trevor Lawrence",
-      "stat": "Longest Rush",
+      "player": "Chris Rodriguez Jr.",
+      "stat": "Rush Yards",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1004,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18591591",
+      "playerId": "372352",
+      "status": "pre_game",
+      "player": "J.K. Dobbins",
+      "stat": "Rush Attempts",
       "line": "9.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
@@ -457,17 +499,17 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 829,
+      "rank": 1014,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18591591",
-      "playerId": "372352",
+      "projectionId": "18583755",
+      "playerId": "211198",
       "status": "pre_game",
-      "player": "J.K. Dobbins",
-      "stat": "Rush Attempts",
-      "line": "9",
+      "player": "Cam Little",
+      "stat": "Kicking Points",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -478,9 +520,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 832,
+      "rank": 1025,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583893",
@@ -499,9 +541,30 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 833,
+      "rank": 1026,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18596486",
+      "playerId": "210950",
+      "status": "pre_game",
+      "player": "Trevor Lawrence",
+      "stat": "Longest Rush",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1031,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634798",
@@ -520,9 +583,30 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 841,
+      "rank": 1033,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18687382",
+      "playerId": "338095",
+      "status": "pre_game",
+      "player": "Nate Boerkircher",
+      "stat": "Receiving Yards",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1043,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18589700",
@@ -541,9 +625,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 851,
+      "rank": 1046,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634797",
@@ -562,9 +646,30 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 856,
+      "rank": 1052,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18626798",
+      "playerId": "210950",
+      "status": "pre_game",
+      "player": "Trevor Lawrence",
+      "stat": "Consecutive Pass Completions",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1063,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18588508",
@@ -583,9 +688,30 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 866,
+      "rank": 1065,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18634796",
+      "playerId": "213935",
+      "status": "pre_game",
+      "player": "Brenton Strange",
+      "stat": "Rec Targets",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1077,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584408",
@@ -604,30 +730,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 877,
+      "rank": 1083,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18634796",
-      "playerId": "213935",
-      "status": "pre_game",
-      "player": "Brenton Strange",
-      "stat": "Rec Targets",
-      "line": "4",
-      "sport": "NFL",
-      "startTime": "01/02/27 03:30 PM CST",
-      "startTimeCST": "01/02/27 03:30 PM CST",
-      "startDateCST": "2027-01-02",
-      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Jacksonville Jaguars",
-      "teamCode": "JAC",
-      "Opponent": "Washington Commanders",
-      "opponentCode": "WAS",
-      "rank": 878,
-      "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626860",
@@ -646,9 +751,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 891,
+      "rank": 1096,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626861",
@@ -667,9 +772,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 892,
+      "rank": 1097,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590603",
@@ -688,9 +793,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 894,
+      "rank": 1104,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583877",
@@ -709,9 +814,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 895,
+      "rank": 1106,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583957",
@@ -730,9 +835,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 913,
+      "rank": 1126,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584404",
@@ -751,30 +856,9 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 919,
+      "rank": 1131,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18583820",
-      "playerId": "372352",
-      "status": "pre_game",
-      "player": "J.K. Dobbins",
-      "stat": "Receiving Yards",
-      "line": "0.5",
-      "sport": "NFL",
-      "startTime": "01/02/27 03:30 PM CST",
-      "startTimeCST": "01/02/27 03:30 PM CST",
-      "startDateCST": "2027-01-02",
-      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Jacksonville Jaguars",
-      "teamCode": "JAC",
-      "Opponent": "Washington Commanders",
-      "opponentCode": "WAS",
-      "rank": 950,
-      "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18625505",
@@ -793,9 +877,30 @@
       "teamCode": "JAC",
       "Opponent": "Washington Commanders",
       "opponentCode": "WAS",
-      "rank": 955,
+      "rank": 1175,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18633566",
+      "playerId": "372352",
+      "status": "pre_game",
+      "player": "J.K. Dobbins",
+      "stat": "Receptions",
+      "line": "0.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Jacksonville Jaguars",
+      "teamCode": "JAC",
+      "Opponent": "Washington Commanders",
+      "opponentCode": "WAS",
+      "rank": 1176,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     }
   ]
 }

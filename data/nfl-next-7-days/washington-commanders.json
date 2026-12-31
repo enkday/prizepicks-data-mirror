@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-30T12:05:34.280Z",
-  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-31T12:05:35.003Z",
+  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 861,
-    "sourceCount": 6453,
-    "acceptedCount": 861,
-    "excludedCount": 5592,
+    "count": 1140,
+    "sourceCount": 7454,
+    "acceptedCount": 1140,
+    "excludedCount": 6314,
     "rejectedCount": 0,
-    "publishedCount": 861,
-    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
+    "publishedCount": 1140,
+    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Washington Commanders",
-  "totalProps": 34,
+  "totalProps": 38,
   "props": [
     {
       "projectionId": "18584098",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Jayden Daniels",
       "stat": "Pass Yards",
-      "line": "209.5",
+      "line": "206.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 573,
+      "rank": 749,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626777",
@@ -58,17 +58,17 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 598,
+      "rank": 775,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18584049",
-      "playerId": "252771",
+      "projectionId": "18590114",
+      "playerId": "210778",
       "status": "pre_game",
-      "player": "Jacory Croskey-Merritt",
-      "stat": "Rush Yards",
-      "line": "53.5",
+      "player": "Jayden Daniels",
+      "stat": "Completion Percentage",
+      "line": "63.9",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -79,9 +79,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 620,
+      "rank": 785,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584115",
@@ -89,7 +89,7 @@
       "status": "pre_game",
       "player": "Antonio Williams",
       "stat": "Receiving Yards",
-      "line": "49.5",
+      "line": "50.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -100,9 +100,30 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 636,
+      "rank": 799,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18584049",
+      "playerId": "252771",
+      "status": "pre_game",
+      "player": "Jacory Croskey-Merritt",
+      "stat": "Rush Yards",
+      "line": "46.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Jacksonville Jaguars",
+      "opponentCode": "JAC",
+      "rank": 816,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583951",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Stefon Diggs",
       "stat": "Receiving Yards",
-      "line": "40.5",
+      "line": "44.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -121,30 +142,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 641,
+      "rank": 820,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18583959",
-      "playerId": "320278",
-      "status": "pre_game",
-      "player": "Chig Okonkwo",
-      "stat": "Receiving Yards",
-      "line": "31.5",
-      "sport": "NFL",
-      "startTime": "01/02/27 03:30 PM CST",
-      "startTimeCST": "01/02/27 03:30 PM CST",
-      "startDateCST": "2027-01-02",
-      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Washington Commanders",
-      "teamCode": "WAS",
-      "Opponent": "Jacksonville Jaguars",
-      "opponentCode": "JAC",
-      "rank": 667,
-      "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596468",
@@ -163,9 +163,30 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 670,
+      "rank": 852,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18583959",
+      "playerId": "320278",
+      "status": "pre_game",
+      "player": "Chig Okonkwo",
+      "stat": "Receiving Yards",
+      "line": "30.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Jacksonville Jaguars",
+      "opponentCode": "JAC",
+      "rank": 855,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590113",
@@ -184,9 +205,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 673,
+      "rank": 857,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583790",
@@ -194,7 +215,7 @@
       "status": "pre_game",
       "player": "Jayden Daniels",
       "stat": "Rush Yards",
-      "line": "27.5",
+      "line": "29.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -205,9 +226,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 700,
+      "rank": 861,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590112",
@@ -226,9 +247,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 746,
+      "rank": 932,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596466",
@@ -247,30 +268,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 750,
+      "rank": 936,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18591576",
-      "playerId": "252771",
-      "status": "pre_game",
-      "player": "Jacory Croskey-Merritt",
-      "stat": "Rush Yards in First 5 Attempts",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "01/02/27 03:30 PM CST",
-      "startTimeCST": "01/02/27 03:30 PM CST",
-      "startDateCST": "2027-01-02",
-      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Washington Commanders",
-      "teamCode": "WAS",
-      "Opponent": "Jacksonville Jaguars",
-      "opponentCode": "JAC",
-      "rank": 756,
-      "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596470",
@@ -289,9 +289,30 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 760,
+      "rank": 948,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18591576",
+      "playerId": "252771",
+      "status": "pre_game",
+      "player": "Jacory Croskey-Merritt",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Jacksonville Jaguars",
+      "opponentCode": "JAC",
+      "rank": 957,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583825",
@@ -310,9 +331,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 773,
+      "rank": 961,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18591575",
@@ -331,9 +352,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 785,
+      "rank": 972,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596474",
@@ -352,30 +373,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 789,
+      "rank": 976,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18596483",
-      "playerId": "252771",
-      "status": "pre_game",
-      "player": "Jacory Croskey-Merritt",
-      "stat": "Longest Rush",
-      "line": "13.5",
-      "sport": "NFL",
-      "startTime": "01/02/27 03:30 PM CST",
-      "startTimeCST": "01/02/27 03:30 PM CST",
-      "startDateCST": "2027-01-02",
-      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Washington Commanders",
-      "teamCode": "WAS",
-      "Opponent": "Jacksonville Jaguars",
-      "opponentCode": "JAC",
-      "rank": 795,
-      "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18596462",
@@ -394,16 +394,37 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 801,
+      "rank": 987,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18626831",
-      "playerId": "336578",
+      "projectionId": "18665733",
+      "playerId": "252771",
       "status": "pre_game",
-      "player": "Stefon Diggs",
-      "stat": "Yards on First Reception",
+      "player": "Jacory Croskey-Merritt",
+      "stat": "Longest Rush",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Jacksonville Jaguars",
+      "opponentCode": "JAC",
+      "rank": 990,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18584082",
+      "playerId": "211074",
+      "status": "pre_game",
+      "player": "Austin Ekeler",
+      "stat": "Receiving Yards",
       "line": "9.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
@@ -415,9 +436,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 830,
+      "rank": 1009,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626832",
@@ -436,16 +457,16 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 831,
+      "rank": 1020,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18584082",
-      "playerId": "211074",
+      "projectionId": "18626831",
+      "playerId": "336578",
       "status": "pre_game",
-      "player": "Austin Ekeler",
-      "stat": "Receiving Yards",
+      "player": "Stefon Diggs",
+      "stat": "Yards on First Reception",
       "line": "8.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
@@ -457,9 +478,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 835,
+      "rank": 1032,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626833",
@@ -478,9 +499,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 847,
+      "rank": 1040,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590115",
@@ -499,9 +520,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 852,
+      "rank": 1047,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634793",
@@ -520,9 +541,30 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 854,
+      "rank": 1049,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18681987",
+      "playerId": "375916",
+      "status": "pre_game",
+      "player": "Riley Patterson",
+      "stat": "Kicking Points",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Jacksonville Jaguars",
+      "opponentCode": "JAC",
+      "rank": 1050,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634795",
@@ -541,9 +583,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 855,
+      "rank": 1051,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584047",
@@ -562,9 +604,30 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 862,
+      "rank": 1059,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18626797",
+      "playerId": "210778",
+      "status": "pre_game",
+      "player": "Jayden Daniels",
+      "stat": "Consecutive Pass Completions",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Jacksonville Jaguars",
+      "opponentCode": "JAC",
+      "rank": 1062,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634794",
@@ -583,9 +646,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 867,
+      "rank": 1066,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583902",
@@ -604,9 +667,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 868,
+      "rank": 1067,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18589495",
@@ -625,9 +688,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 872,
+      "rank": 1071,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626863",
@@ -646,17 +709,17 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 876,
+      "rank": 1076,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18591574",
-      "playerId": "252771",
+      "projectionId": "18583863",
+      "playerId": "336578",
       "status": "pre_game",
-      "player": "Jacory Croskey-Merritt",
-      "stat": "Rush Yards Per Carry",
-      "line": "3.6",
+      "player": "Stefon Diggs",
+      "stat": "Receptions",
+      "line": "4",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
       "startTimeCST": "01/02/27 03:30 PM CST",
@@ -667,9 +730,30 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 879,
+      "rank": 1082,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18591574",
+      "playerId": "252771",
+      "status": "pre_game",
+      "player": "Jacory Croskey-Merritt",
+      "stat": "Rush Yards Per Carry",
+      "line": "3.1",
+      "sport": "NFL",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeCST": "01/02/27 03:30 PM CST",
+      "startDateCST": "2027-01-02",
+      "startTimeIso": "2027-01-02T16:30:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Washington Commanders",
+      "teamCode": "WAS",
+      "Opponent": "Jacksonville Jaguars",
+      "opponentCode": "JAC",
+      "rank": 1105,
+      "gameId": "212711",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626787",
@@ -688,16 +772,16 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 896,
+      "rank": 1107,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18583965",
-      "playerId": "211074",
+      "projectionId": "18668024",
+      "playerId": "375916",
       "status": "pre_game",
-      "player": "Austin Ekeler",
-      "stat": "Receptions",
+      "player": "Riley Patterson",
+      "stat": "FG Made",
       "line": "1.5",
       "sport": "NFL",
       "startTime": "01/02/27 03:30 PM CST",
@@ -709,9 +793,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 914,
+      "rank": 1135,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18636405",
@@ -730,9 +814,9 @@
       "teamCode": "WAS",
       "Opponent": "Jacksonville Jaguars",
       "opponentCode": "JAC",
-      "rank": 922,
+      "rank": 1144,
       "gameId": "212711",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     }
   ]
 }

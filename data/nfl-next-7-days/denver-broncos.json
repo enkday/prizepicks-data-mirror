@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-30T12:05:34.280Z",
-  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-31T12:05:35.003Z",
+  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 861,
-    "sourceCount": 6453,
-    "acceptedCount": 861,
-    "excludedCount": 5592,
+    "count": 1140,
+    "sourceCount": 7454,
+    "acceptedCount": 1140,
+    "excludedCount": 6314,
     "rejectedCount": 0,
-    "publishedCount": 861,
-    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
+    "publishedCount": 1140,
+    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Denver Broncos",
-  "totalProps": 34,
+  "totalProps": 39,
   "props": [
     {
       "projectionId": "18580371",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Bo Nix",
       "stat": "Pass Yards",
-      "line": "228.5",
+      "line": "233.5",
       "sport": "NFL",
       "startTime": "01/03/27 07:20 PM CST",
       "startTimeCST": "01/03/27 07:20 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5535,
+      "rank": 6506,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626781",
@@ -58,9 +58,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5574,
+      "rank": 6544,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583687",
@@ -68,7 +68,7 @@
       "status": "pre_game",
       "player": "Pat Bryant",
       "stat": "Receiving Yards",
-      "line": "63.5",
+      "line": "64.5",
       "sport": "NFL",
       "startTime": "01/03/27 07:20 PM CST",
       "startTimeCST": "01/03/27 07:20 PM CST",
@@ -79,9 +79,30 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5594,
+      "rank": 6562,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18581387",
+      "playerId": "211036",
+      "status": "pre_game",
+      "player": "Bo Nix",
+      "stat": "Completion Percentage",
+      "line": "63.9",
+      "sport": "NFL",
+      "startTime": "01/03/27 07:20 PM CST",
+      "startTimeCST": "01/03/27 07:20 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 6564,
+      "gameId": "212714",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583528",
@@ -100,9 +121,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5628,
+      "rank": 6600,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583701",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Jaylen Waddle",
       "stat": "Receiving Yards",
-      "line": "39.5",
+      "line": "38.5",
       "sport": "NFL",
       "startTime": "01/03/27 07:20 PM CST",
       "startTimeCST": "01/03/27 07:20 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5647,
+      "rank": 6627,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18581393",
@@ -142,9 +163,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5655,
+      "rank": 6629,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583654",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "RJ Harvey",
       "stat": "Receiving Yards",
-      "line": "31.5",
+      "line": "34.5",
       "sport": "NFL",
       "startTime": "01/03/27 07:20 PM CST",
       "startTimeCST": "01/03/27 07:20 PM CST",
@@ -163,9 +184,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5661,
+      "rank": 6631,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18581388",
@@ -184,9 +205,30 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5712,
+      "rank": 6685,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18583551",
+      "playerId": "246567",
+      "status": "pre_game",
+      "player": "RJ Harvey",
+      "stat": "Rush Yards",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 07:20 PM CST",
+      "startTimeCST": "01/03/27 07:20 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 6686,
+      "gameId": "212714",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18621043",
@@ -205,30 +247,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5713,
+      "rank": 6687,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18583551",
-      "playerId": "246567",
-      "status": "pre_game",
-      "player": "RJ Harvey",
-      "stat": "Rush Yards",
-      "line": "20.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 07:20 PM CST",
-      "startTimeCST": "01/03/27 07:20 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 5719,
-      "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18603209",
@@ -247,9 +268,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5764,
+      "rank": 6738,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18621055",
@@ -268,9 +289,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5765,
+      "rank": 6740,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583594",
@@ -289,9 +310,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5771,
+      "rank": 6747,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18603215",
@@ -310,9 +331,30 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5805,
+      "rank": 6780,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18621067",
+      "playerId": "246567",
+      "status": "pre_game",
+      "player": "RJ Harvey",
+      "stat": "Longest Reception",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 07:20 PM CST",
+      "startTimeCST": "01/03/27 07:20 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 6781,
+      "gameId": "212714",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18621044",
@@ -331,30 +373,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5811,
+      "rank": 6786,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18621067",
-      "playerId": "246567",
-      "status": "pre_game",
-      "player": "RJ Harvey",
-      "stat": "Longest Reception",
-      "line": "12.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 07:20 PM CST",
-      "startTimeCST": "01/03/27 07:20 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Denver Broncos",
-      "teamCode": "DEN",
-      "Opponent": "New England Patriots",
-      "opponentCode": "NE",
-      "rank": 5812,
-      "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583640",
@@ -373,9 +394,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5814,
+      "rank": 6790,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583669",
@@ -394,9 +415,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5815,
+      "rank": 6791,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18621066",
@@ -415,9 +436,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5823,
+      "rank": 6801,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18621052",
@@ -436,9 +457,51 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5854,
+      "rank": 6832,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18679648",
+      "playerId": "320281",
+      "status": "pre_game",
+      "player": "Jaylen Waddle",
+      "stat": "Yards on First Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 07:20 PM CST",
+      "startTimeCST": "01/03/27 07:20 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 6834,
+      "gameId": "212714",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18679650",
+      "playerId": "246566",
+      "status": "pre_game",
+      "player": "Pat Bryant",
+      "stat": "Yards on First Reception",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 07:20 PM CST",
+      "startTimeCST": "01/03/27 07:20 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 6835,
+      "gameId": "212714",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583578",
@@ -457,9 +520,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5859,
+      "rank": 6841,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626116",
@@ -478,9 +541,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5861,
+      "rank": 6843,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583532",
@@ -499,9 +562,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5862,
+      "rank": 6845,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18623153",
@@ -520,9 +583,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5871,
+      "rank": 6854,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634824",
@@ -541,9 +604,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5872,
+      "rank": 6855,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18581386",
@@ -562,12 +625,12 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5875,
+      "rank": 6859,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18603092",
+      "projectionId": "18618417",
       "playerId": "246567",
       "status": "pre_game",
       "player": "RJ Harvey",
@@ -583,9 +646,30 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5879,
+      "rank": 6865,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18626801",
+      "playerId": "211036",
+      "status": "pre_game",
+      "player": "Bo Nix",
+      "stat": "Consecutive Pass Completions",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 07:20 PM CST",
+      "startTimeCST": "01/03/27 07:20 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 6880,
+      "gameId": "212714",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634823",
@@ -604,9 +688,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5896,
+      "rank": 6881,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634825",
@@ -625,9 +709,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5897,
+      "rank": 6882,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18620868",
@@ -646,9 +730,30 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5900,
+      "rank": 6885,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18679649",
+      "playerId": "246567",
+      "status": "pre_game",
+      "player": "RJ Harvey",
+      "stat": "Yards on First Reception",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 07:20 PM CST",
+      "startTimeCST": "01/03/27 07:20 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T20:20:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Denver Broncos",
+      "teamCode": "DEN",
+      "Opponent": "New England Patriots",
+      "opponentCode": "NE",
+      "rank": 6904,
+      "gameId": "212714",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583619",
@@ -667,9 +772,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5930,
+      "rank": 6918,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18603142",
@@ -688,9 +793,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5940,
+      "rank": 6928,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626791",
@@ -709,9 +814,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 5978,
+      "rank": 6964,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18583562",
@@ -730,9 +835,9 @@
       "teamCode": "DEN",
       "Opponent": "New England Patriots",
       "opponentCode": "NE",
-      "rank": 6006,
+      "rank": 6994,
       "gameId": "212714",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-30T12:05:34.280Z",
-  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-31T12:05:35.003Z",
+  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 861,
-    "sourceCount": 6453,
-    "acceptedCount": 861,
-    "excludedCount": 5592,
+    "count": 1140,
+    "sourceCount": 7454,
+    "acceptedCount": 1140,
+    "excludedCount": 6314,
     "rejectedCount": 0,
-    "publishedCount": 861,
-    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
+    "publishedCount": 1140,
+    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Chicago Bears",
-  "totalProps": 32,
+  "totalProps": 39,
   "props": [
     {
       "projectionId": "18584937",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Caleb Williams",
       "stat": "Pass Yards",
-      "line": "249.5",
+      "line": "254.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 4876,
+      "rank": 5755,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584982",
@@ -58,9 +58,30 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 4931,
+      "rank": 5816,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18620217",
+      "playerId": "210552",
+      "status": "pre_game",
+      "player": "Caleb Williams",
+      "stat": "Completion Percentage",
+      "line": "62.3",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 5829,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18585122",
@@ -79,9 +100,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 4959,
+      "rank": 5844,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18585120",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Luther Burden III",
       "stat": "Receiving Yards",
-      "line": "50.5",
+      "line": "48.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 4960,
+      "rank": 5859,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18585121",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Colston Loveland",
       "stat": "Receiving Yards",
-      "line": "42.5",
+      "line": "47.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 4976,
+      "rank": 5860,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18629563",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Caleb Williams",
       "stat": "Longest Completion",
-      "line": "37.5",
+      "line": "38.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 4996,
+      "rank": 5884,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619526",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Caleb Williams",
       "stat": "Pass Attempts",
-      "line": "32.5",
+      "line": "34.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -163,9 +184,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5002,
+      "rank": 5889,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619598",
@@ -173,7 +194,7 @@
       "status": "pre_game",
       "player": "Kalif Raymond",
       "stat": "Receiving Yards",
-      "line": "26.5",
+      "line": "27.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -184,9 +205,30 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5041,
+      "rank": 5927,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18619599",
+      "playerId": "210665",
+      "status": "pre_game",
+      "player": "D'Andre Swift",
+      "stat": "Receiving Yards",
+      "line": "22.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 5943,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18620489",
@@ -205,9 +247,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5055,
+      "rank": 5944,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584924",
@@ -226,16 +268,16 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5058,
+      "rank": 5948,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18620484",
-      "playerId": "246526",
+      "projectionId": "18673688",
+      "playerId": "210552",
       "status": "pre_game",
-      "player": "Luther Burden III",
-      "stat": "Longest Reception",
+      "player": "Caleb Williams",
+      "stat": "Pass Completions",
       "line": "21.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
@@ -247,30 +289,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5062,
+      "rank": 5951,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18619549",
-      "playerId": "210552",
-      "status": "pre_game",
-      "player": "Caleb Williams",
-      "stat": "Pass Completions",
-      "line": "20.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:25 PM CST",
-      "startTimeCST": "01/03/27 03:25 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 5063,
-      "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619848",
@@ -289,16 +310,37 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5064,
+      "rank": 5953,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18619599",
-      "playerId": "210665",
+      "projectionId": "18620484",
+      "playerId": "246526",
       "status": "pre_game",
-      "player": "D'Andre Swift",
-      "stat": "Receiving Yards",
+      "player": "Luther Burden III",
+      "stat": "Longest Reception",
+      "line": "20.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 5954,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18620485",
+      "playerId": "246522",
+      "status": "pre_game",
+      "player": "Colston Loveland",
+      "stat": "Longest Reception",
       "line": "19.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
@@ -310,9 +352,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5072,
+      "rank": 5979,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619153",
@@ -331,30 +373,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5093,
+      "rank": 5986,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18620485",
-      "playerId": "246522",
-      "status": "pre_game",
-      "player": "Colston Loveland",
-      "stat": "Longest Reception",
-      "line": "17.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:25 PM CST",
-      "startTimeCST": "01/03/27 03:25 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Chicago Bears",
-      "teamCode": "CHI",
-      "Opponent": "Detroit Lions",
-      "opponentCode": "DET",
-      "rank": 5101,
-      "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18621301",
@@ -373,9 +394,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5102,
+      "rank": 5994,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18620487",
@@ -394,9 +415,30 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5129,
+      "rank": 6018,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18679641",
+      "playerId": "211241",
+      "status": "pre_game",
+      "player": "Rome Odunze",
+      "stat": "Yards on First Reception",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 6031,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619600",
@@ -404,7 +446,7 @@
       "status": "pre_game",
       "player": "Sam Roush",
       "stat": "Receiving Yards",
-      "line": "11.5",
+      "line": "10.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -415,9 +457,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5138,
+      "rank": 6034,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18620479",
@@ -425,7 +467,7 @@
       "status": "pre_game",
       "player": "D'Andre Swift",
       "stat": "Longest Reception",
-      "line": "11.5",
+      "line": "10.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -436,16 +478,16 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5140,
+      "rank": 6035,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18620480",
-      "playerId": "336722",
+      "projectionId": "18679642",
+      "playerId": "246526",
       "status": "pre_game",
-      "player": "Sam Roush",
-      "stat": "Longest Reception",
+      "player": "Luther Burden III",
+      "stat": "Yards on First Reception",
       "line": "9.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
@@ -457,17 +499,17 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5158,
+      "rank": 6054,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18634156",
-      "playerId": "336724",
+      "projectionId": "18620480",
+      "playerId": "336722",
       "status": "pre_game",
-      "player": "Zavion Thomas",
-      "stat": "Receiving Yards",
-      "line": "7.5",
+      "player": "Sam Roush",
+      "stat": "Longest Reception",
+      "line": "8.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -478,9 +520,30 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5173,
+      "rank": 6062,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18679640",
+      "playerId": "246522",
+      "status": "pre_game",
+      "player": "Colston Loveland",
+      "stat": "Yards on First Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 6064,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18620218",
@@ -499,9 +562,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5180,
+      "rank": 6076,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634818",
@@ -520,9 +583,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5184,
+      "rank": 6080,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634821",
@@ -541,9 +604,30 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5188,
+      "rank": 6083,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18634156",
+      "playerId": "336724",
+      "status": "pre_game",
+      "player": "Zavion Thomas",
+      "stat": "Receiving Yards",
+      "line": "5.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 6095,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634820",
@@ -562,9 +646,51 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5198,
+      "rank": 6096,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18673722",
+      "playerId": "246522",
+      "status": "pre_game",
+      "player": "Colston Loveland",
+      "stat": "Receptions",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 6112,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18679639",
+      "playerId": "210665",
+      "status": "pre_game",
+      "player": "D'Andre Swift",
+      "stat": "Yards on First Reception",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 6114,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619847",
@@ -583,9 +709,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5216,
+      "rank": 6115,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619830",
@@ -604,9 +730,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5218,
+      "rank": 6117,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619832",
@@ -625,9 +751,30 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5219,
+      "rank": 6118,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18634819",
+      "playerId": "210665",
+      "status": "pre_game",
+      "player": "D'Andre Swift",
+      "stat": "Rec Targets",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Chicago Bears",
+      "teamCode": "CHI",
+      "Opponent": "Detroit Lions",
+      "opponentCode": "DET",
+      "rank": 6119,
+      "gameId": "208918",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18619611",
@@ -646,16 +793,16 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5226,
+      "rank": 6127,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18634819",
-      "playerId": "210665",
+      "projectionId": "18667569",
+      "playerId": "350280",
       "status": "pre_game",
-      "player": "D'Andre Swift",
-      "stat": "Rec Targets",
+      "player": "Salvon Ahmed",
+      "stat": "Receiving Yards",
       "line": "3.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
@@ -667,9 +814,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5234,
+      "rank": 6135,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634149",
@@ -688,9 +835,9 @@
       "teamCode": "CHI",
       "Opponent": "Detroit Lions",
       "opponentCode": "DET",
-      "rank": 5296,
+      "rank": 6202,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     }
   ]
 }

@@ -1,46 +1,25 @@
 {
-  "scrapedAt": "2026-12-30T12:05:34.280Z",
-  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-31T12:05:35.003Z",
+  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 861,
-    "sourceCount": 6453,
-    "acceptedCount": 861,
-    "excludedCount": 5592,
+    "count": 1140,
+    "sourceCount": 7454,
+    "acceptedCount": 1140,
+    "excludedCount": 6314,
     "rejectedCount": 0,
-    "publishedCount": 861,
-    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
+    "publishedCount": 1140,
+    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Los Angeles Rams",
-  "totalProps": 29,
+  "totalProps": 32,
   "props": [
-    {
-      "projectionId": "18585708",
-      "playerId": "246579",
-      "status": "pre_game",
-      "player": "Blake Corum",
-      "stat": "Anytime TDs",
-      "line": "0.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Rams",
-      "teamCode": "LA",
-      "Opponent": "Tampa Bay Buccaneers",
-      "opponentCode": "TB",
-      "rank": 1480,
-      "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
     {
       "projectionId": "18584932",
       "playerId": "250314",
@@ -58,9 +37,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3073,
+      "rank": 3565,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584976",
@@ -68,7 +47,7 @@
       "status": "pre_game",
       "player": "Blake Corum",
       "stat": "Rush Yards",
-      "line": "82.5",
+      "line": "81.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -79,9 +58,30 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3113,
+      "rank": 3609,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18635706",
+      "playerId": "250314",
+      "status": "pre_game",
+      "player": "Matthew Stafford",
+      "stat": "Completion Percentage",
+      "line": "66.2",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Tampa Bay Buccaneers",
+      "opponentCode": "TB",
+      "rank": 3625,
+      "gameId": "212713",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590494",
@@ -100,9 +100,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3141,
+      "rank": 3641,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18661249",
@@ -121,30 +121,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3184,
+      "rank": 3683,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18635712",
-      "playerId": "250314",
-      "status": "pre_game",
-      "player": "Matthew Stafford",
-      "stat": "Pass Attempts",
-      "line": "33.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Rams",
-      "teamCode": "LA",
-      "Opponent": "Tampa Bay Buccaneers",
-      "opponentCode": "TB",
-      "rank": 3187,
-      "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590420",
@@ -163,9 +142,30 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3188,
+      "rank": 3685,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18635712",
+      "playerId": "250314",
+      "status": "pre_game",
+      "player": "Matthew Stafford",
+      "stat": "Pass Attempts",
+      "line": "32.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Tampa Bay Buccaneers",
+      "opponentCode": "TB",
+      "rank": 3686,
+      "gameId": "212713",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590390",
@@ -173,7 +173,7 @@
       "status": "pre_game",
       "player": "Tyler Higbee",
       "stat": "Receiving Yards",
-      "line": "26.5",
+      "line": "27.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -184,30 +184,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3231,
+      "rank": 3725,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18623530",
-      "playerId": "246551",
-      "status": "pre_game",
-      "player": "Kyren Williams",
-      "stat": "Receiving Yards",
-      "line": "25.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Rams",
-      "teamCode": "LA",
-      "Opponent": "Tampa Bay Buccaneers",
-      "opponentCode": "TB",
-      "rank": 3232,
-      "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18625556",
@@ -215,6 +194,27 @@
       "status": "pre_game",
       "player": "Blake Corum",
       "stat": "Rush Yards in First 5 Attempts",
+      "line": "24.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Tampa Bay Buccaneers",
+      "opponentCode": "TB",
+      "rank": 3736,
+      "gameId": "212713",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18623530",
+      "playerId": "246551",
+      "status": "pre_game",
+      "player": "Kyren Williams",
+      "stat": "Receiving Yards",
       "line": "23.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
@@ -226,9 +226,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3246,
+      "rank": 3744,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18635710",
@@ -247,9 +247,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3252,
+      "rank": 3751,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18623538",
@@ -268,9 +268,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3253,
+      "rank": 3752,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18639271",
@@ -289,9 +289,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3281,
+      "rank": 3783,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18625554",
@@ -310,9 +310,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3290,
+      "rank": 3790,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18661263",
@@ -331,9 +331,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3297,
+      "rank": 3798,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18639262",
@@ -352,9 +352,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3324,
+      "rank": 3828,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18639263",
@@ -373,9 +373,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3325,
+      "rank": 3829,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18623507",
@@ -383,7 +383,7 @@
       "status": "pre_game",
       "player": "Tutu Atwell",
       "stat": "Receiving Yards",
-      "line": "12.5",
+      "line": "13.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -394,9 +394,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3337,
+      "rank": 3838,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18648224",
@@ -404,7 +404,7 @@
       "status": "pre_game",
       "player": "Kyren Williams",
       "stat": "Longest Reception",
-      "line": "11.5",
+      "line": "10.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -415,9 +415,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3345,
+      "rank": 3857,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18648242",
@@ -436,9 +436,51 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3352,
+      "rank": 3858,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18679614",
+      "playerId": "336251",
+      "status": "pre_game",
+      "player": "Konata Mumpfield",
+      "stat": "Yards on First Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Tampa Bay Buccaneers",
+      "opponentCode": "TB",
+      "rank": 3860,
+      "gameId": "212713",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18671319",
+      "playerId": "246551",
+      "status": "pre_game",
+      "player": "Kyren Williams",
+      "stat": "Longest Rush",
+      "line": "9.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Tampa Bay Buccaneers",
+      "opponentCode": "TB",
+      "rank": 3892,
+      "gameId": "212713",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18585109",
@@ -457,9 +499,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3387,
+      "rank": 3895,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18661942",
@@ -478,9 +520,30 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3400,
+      "rank": 3908,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18635704",
+      "playerId": "250314",
+      "status": "pre_game",
+      "player": "Matthew Stafford",
+      "stat": "Completions in First 10 Pass Attempts",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Tampa Bay Buccaneers",
+      "opponentCode": "TB",
+      "rank": 3918,
+      "gameId": "212713",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18648226",
@@ -499,9 +562,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3408,
+      "rank": 3919,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18625551",
@@ -520,9 +583,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3426,
+      "rank": 3938,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18625546",
@@ -530,7 +593,7 @@
       "status": "pre_game",
       "player": "Blake Corum",
       "stat": "Rush Yards Per Carry",
-      "line": "4.7",
+      "line": "4.8",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -541,9 +604,30 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3433,
+      "rank": 3945,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18678291",
+      "playerId": "246581",
+      "status": "pre_game",
+      "player": "Colby Parkinson",
+      "stat": "Rec Targets",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Los Angeles Rams",
+      "teamCode": "LA",
+      "Opponent": "Tampa Bay Buccaneers",
+      "opponentCode": "TB",
+      "rank": 3961,
+      "gameId": "212713",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18623508",
@@ -562,30 +646,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3461,
+      "rank": 3974,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18623511",
-      "playerId": "246551",
-      "status": "pre_game",
-      "player": "Kyren Williams",
-      "stat": "Receptions",
-      "line": "3.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Los Angeles Rams",
-      "teamCode": "LA",
-      "Opponent": "Tampa Bay Buccaneers",
-      "opponentCode": "TB",
-      "rank": 3462,
-      "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18590511",
@@ -604,17 +667,17 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3478,
+      "rank": 3993,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18590536",
-      "playerId": "250314",
+      "projectionId": "18678290",
+      "playerId": "246579",
       "status": "pre_game",
-      "player": "Matthew Stafford",
-      "stat": "INT",
-      "line": "0.5",
+      "player": "Blake Corum",
+      "stat": "Rec Targets",
+      "line": "2",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -625,9 +688,9 @@
       "teamCode": "LA",
       "Opponent": "Tampa Bay Buccaneers",
       "opponentCode": "TB",
-      "rank": 3532,
+      "rank": 4006,
       "gameId": "212713",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-30T12:05:34.280Z",
-  "scrapedDate": "Wednesday, December 30, 2026 at 06:05 AM CST",
+  "scrapedAt": "2026-12-31T12:05:35.003Z",
+  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 861,
-    "sourceCount": 6453,
-    "acceptedCount": 861,
-    "excludedCount": 5592,
+    "count": 1140,
+    "sourceCount": 7454,
+    "acceptedCount": 1140,
+    "excludedCount": 6314,
     "rejectedCount": 0,
-    "publishedCount": 861,
-    "providerFetchedAt": "2026-12-30T12:04:24.770Z",
+    "publishedCount": 1140,
+    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "New York Jets",
-  "totalProps": 27,
+  "totalProps": 34,
   "props": [
     {
       "projectionId": "18584972",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Braelon Allen",
       "stat": "Rush Yards",
-      "line": "54.5",
+      "line": "53.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -37,9 +37,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 1914,
+      "rank": 2197,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18585099",
@@ -58,9 +58,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 1916,
+      "rank": 2198,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18584971",
@@ -68,7 +68,7 @@
       "status": "pre_game",
       "player": "Breece Hall",
       "stat": "Rush Yards",
-      "line": "36.5",
+      "line": "40.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -79,9 +79,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 1961,
+      "rank": 2220,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18585100",
@@ -100,9 +100,30 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 1994,
+      "rank": 2275,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18628187",
+      "playerId": "212432",
+      "status": "pre_game",
+      "player": "Braelon Allen",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "21.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2293,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18587975",
@@ -121,9 +142,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2015,
+      "rank": 2296,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18628911",
@@ -142,9 +163,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2041,
+      "rank": 2320,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18587960",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Adonai Mitchell",
       "stat": "Receiving Yards",
-      "line": "18.5",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -163,9 +184,30 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2046,
+      "rank": 2329,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18628186",
+      "playerId": "206316",
+      "status": "pre_game",
+      "player": "Breece Hall",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "17.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2332,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18587981",
@@ -184,9 +226,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2051,
+      "rank": 2334,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18628909",
@@ -205,9 +247,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2054,
+      "rank": 2338,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18587957",
@@ -226,9 +268,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2055,
+      "rank": 2339,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18628193",
@@ -236,7 +278,7 @@
       "status": "pre_game",
       "player": "Braelon Allen",
       "stat": "Rush Attempts",
-      "line": "12.5",
+      "line": "13",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -247,9 +289,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2084,
+      "rank": 2364,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18628906",
@@ -268,9 +310,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2085,
+      "rank": 2369,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18660931",
@@ -289,9 +331,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2087,
+      "rank": 2370,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18628910",
@@ -310,17 +352,17 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2095,
+      "rank": 2382,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18628194",
+      "projectionId": "18660923",
       "playerId": "206316",
       "status": "pre_game",
       "player": "Breece Hall",
-      "stat": "Rush Attempts",
-      "line": "10.5",
+      "stat": "Longest Rush",
+      "line": "11.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -331,9 +373,30 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2099,
+      "rank": 2383,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18628194",
+      "playerId": "206316",
+      "status": "pre_game",
+      "player": "Breece Hall",
+      "stat": "Rush Attempts",
+      "line": "11",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2386,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18640419",
@@ -352,30 +415,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2102,
+      "rank": 2389,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18660923",
-      "playerId": "206316",
-      "status": "pre_game",
-      "player": "Breece Hall",
-      "stat": "Longest Rush",
-      "line": "10.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Jets",
-      "teamCode": "NYJ",
-      "Opponent": "Minnesota Vikings",
-      "opponentCode": "MIN",
-      "rank": 2104,
-      "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18628905",
@@ -394,9 +436,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2129,
+      "rank": 2415,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18634839",
@@ -415,9 +457,30 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2152,
+      "rank": 2440,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18587968",
+      "playerId": "212432",
+      "status": "pre_game",
+      "player": "Braelon Allen",
+      "stat": "Receiving Yards",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2442,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18660995",
@@ -436,30 +499,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2161,
+      "rank": 2450,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
-    },
-    {
-      "projectionId": "18587968",
-      "playerId": "212432",
-      "status": "pre_game",
-      "player": "Braelon Allen",
-      "stat": "Receiving Yards",
-      "line": "5.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New York Jets",
-      "teamCode": "NYJ",
-      "Opponent": "Minnesota Vikings",
-      "opponentCode": "MIN",
-      "rank": 2164,
-      "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18589714",
@@ -478,16 +520,58 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2178,
+      "rank": 2466,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
-      "projectionId": "18587956",
-      "playerId": "279595",
+      "projectionId": "18679603",
+      "playerId": "206316",
       "status": "pre_game",
-      "player": "Isaiah Williams",
-      "stat": "Receiving Yards",
+      "player": "Breece Hall",
+      "stat": "Yards on First Reception",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2477,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18628189",
+      "playerId": "212432",
+      "status": "pre_game",
+      "player": "Braelon Allen",
+      "stat": "Rush Yards Per Carry",
+      "line": "4.4",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2478,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18628190",
+      "playerId": "206316",
+      "status": "pre_game",
+      "player": "Breece Hall",
+      "stat": "Rush Yards Per Carry",
       "line": "3.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
@@ -499,9 +583,51 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2190,
+      "rank": 2495,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18678298",
+      "playerId": "336567",
+      "status": "pre_game",
+      "player": "Kenyon Sadiq",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2498,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18678299",
+      "playerId": "206316",
+      "status": "pre_game",
+      "player": "Breece Hall",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2513,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18587972",
@@ -520,9 +646,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2219,
+      "rank": 2514,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18625790",
@@ -541,9 +667,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2220,
+      "rank": 2515,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18587955",
@@ -562,9 +688,30 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2225,
+      "rank": 2520,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+    },
+    {
+      "projectionId": "18587956",
+      "playerId": "279595",
+      "status": "pre_game",
+      "player": "Isaiah Williams",
+      "stat": "Receiving Yards",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New York Jets",
+      "teamCode": "NYJ",
+      "Opponent": "Minnesota Vikings",
+      "opponentCode": "MIN",
+      "rank": 2521,
+      "gameId": "208911",
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     },
     {
       "projectionId": "18626013",
@@ -583,9 +730,9 @@
       "teamCode": "NYJ",
       "Opponent": "Minnesota Vikings",
       "opponentCode": "MIN",
-      "rank": 2238,
+      "rank": 2534,
       "gameId": "208911",
-      "providerFetchedAt": "2026-12-30T12:04:24.770Z"
+      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
     }
   ]
 }
