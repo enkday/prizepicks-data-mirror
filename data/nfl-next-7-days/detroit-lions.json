@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-31T12:05:35.003Z",
-  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
+  "scrapedAt": "2027-01-01T12:06:30.753Z",
+  "scrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1140,
-    "sourceCount": 7454,
-    "acceptedCount": 1140,
-    "excludedCount": 6314,
+    "count": 1181,
+    "sourceCount": 7302,
+    "acceptedCount": 1181,
+    "excludedCount": 6121,
     "rejectedCount": 0,
-    "publishedCount": 1140,
-    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
+    "publishedCount": 1181,
+    "providerFetchedAt": "2027-01-01T12:04:20.407Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Detroit Lions",
-  "totalProps": 35,
+  "totalProps": 41,
   "props": [
     {
       "projectionId": "18618623",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Jared Goff",
       "stat": "Pass Yards",
-      "line": "249.5",
+      "line": "246.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5756,
+      "rank": 5457,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18710603",
+      "playerId": "206305",
+      "status": "pre_game",
+      "player": "Jared Goff",
+      "stat": "Passer Rating",
+      "line": "91.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5498,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619340",
@@ -47,7 +68,7 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Rush Yards",
-      "line": "90.5",
+      "line": "89.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -58,9 +79,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5798,
+      "rank": 5500,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619419",
@@ -79,9 +100,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5814,
+      "rank": 5515,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619414",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Jameson Williams",
       "stat": "Receiving Yards",
-      "line": "66.5",
+      "line": "65.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5828,
+      "rank": 5530,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620223",
@@ -110,7 +131,7 @@
       "status": "pre_game",
       "player": "Jared Goff",
       "stat": "Completion Percentage",
-      "line": "62.3",
+      "line": "64.2",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -121,9 +142,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5830,
+      "rank": 5531,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619423",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Sam LaPorta",
       "stat": "Receiving Yards",
-      "line": "36.5",
+      "line": "35.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5885,
+      "rank": 5585,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18629564",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Jared Goff",
       "stat": "Longest Completion",
-      "line": "36.5",
+      "line": "35.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -163,9 +184,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5886,
+      "rank": 5588,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619545",
@@ -173,7 +194,7 @@
       "status": "pre_game",
       "player": "Jared Goff",
       "stat": "Pass Attempts",
-      "line": "34.5",
+      "line": "33.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -184,9 +205,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5890,
+      "rank": 5594,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619421",
@@ -194,27 +215,6 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Receiving Yards",
-      "line": "30.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:25 PM CST",
-      "startTimeCST": "01/03/27 03:25 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Chicago Bears",
-      "opponentCode": "CHI",
-      "rank": 5898,
-      "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18620493",
-      "playerId": "210887",
-      "status": "pre_game",
-      "player": "Jameson Williams",
-      "stat": "Longest Reception",
       "line": "29.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
@@ -226,17 +226,17 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5915,
+      "rank": 5601,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18620220",
-      "playerId": "206307",
+      "projectionId": "18620493",
+      "playerId": "210887",
       "status": "pre_game",
-      "player": "Jahmyr Gibbs",
-      "stat": "Rush Yards in First 5 Attempts",
-      "line": "23.5",
+      "player": "Jameson Williams",
+      "stat": "Longest Reception",
+      "line": "28.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -247,9 +247,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5940,
+      "rank": 5629,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620497",
@@ -257,6 +257,27 @@
       "status": "pre_game",
       "player": "Amon-Ra St. Brown",
       "stat": "Longest Reception",
+      "line": "25.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5633,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18620220",
+      "playerId": "206307",
+      "status": "pre_game",
+      "player": "Jahmyr Gibbs",
+      "stat": "Rush Yards in First 5 Attempts",
       "line": "22.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
@@ -268,9 +289,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5945,
+      "rank": 5650,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620216",
@@ -289,9 +310,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5950,
+      "rank": 5656,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619947",
@@ -310,9 +331,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5978,
+      "rank": 5684,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18629565",
@@ -320,7 +341,7 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Longest Rush",
-      "line": "19.5",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -331,9 +352,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 5980,
+      "rank": 5697,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620492",
@@ -352,9 +373,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6000,
+      "rank": 5712,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620500",
@@ -362,7 +383,7 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Longest Reception",
-      "line": "12.5",
+      "line": "13.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -373,9 +394,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6026,
+      "rank": 5739,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679638",
@@ -394,9 +415,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6030,
+      "rank": 5748,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619418",
@@ -415,9 +436,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6033,
+      "rank": 5752,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620494",
@@ -436,9 +457,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6049,
+      "rank": 5768,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679635",
@@ -457,9 +478,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6053,
+      "rank": 5771,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18634826",
@@ -478,9 +499,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6057,
+      "rank": 5776,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679637",
@@ -499,30 +520,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6063,
+      "rank": 5781,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18634828",
-      "playerId": "210887",
-      "status": "pre_game",
-      "player": "Jameson Williams",
-      "stat": "Rec Targets",
-      "line": "7",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:25 PM CST",
-      "startTimeCST": "01/03/27 03:25 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Detroit Lions",
-      "teamCode": "DET",
-      "Opponent": "Chicago Bears",
-      "opponentCode": "CHI",
-      "rank": 6073,
-      "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619420",
@@ -541,9 +541,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6074,
+      "rank": 5795,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620222",
@@ -562,9 +562,51 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6077,
+      "rank": 5799,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18634828",
+      "playerId": "210887",
+      "status": "pre_game",
+      "player": "Jameson Williams",
+      "stat": "Rec Targets",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5802,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18700419",
+      "playerId": "211281",
+      "status": "pre_game",
+      "player": "Jake Bates",
+      "stat": "Kicking Points",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5803,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18634829",
@@ -583,9 +625,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6097,
+      "rank": 5817,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18634827",
@@ -604,9 +646,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6098,
+      "rank": 5820,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18620219",
@@ -614,7 +656,7 @@
       "status": "pre_game",
       "player": "Jahmyr Gibbs",
       "stat": "Rush Yards Per Carry",
-      "line": "4.6",
+      "line": "4.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
       "startTimeCST": "01/03/27 03:25 PM CST",
@@ -625,9 +667,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6099,
+      "rank": 5834,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679636",
@@ -646,9 +688,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6113,
+      "rank": 5837,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678351",
@@ -667,9 +709,72 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6120,
+      "rank": 5843,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18711241",
+      "playerId": "214541",
+      "status": "pre_game",
+      "player": "Jack Fox",
+      "stat": "Punts",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5861,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18710623",
+      "playerId": "206305",
+      "status": "pre_game",
+      "player": "Jared Goff",
+      "stat": "Sacks Taken",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5881,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707824",
+      "playerId": "246575",
+      "status": "pre_game",
+      "player": "Isaac TeSlaa",
+      "stat": "Rec Targets",
+      "line": "2",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5883,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18619154",
@@ -688,16 +793,16 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6160,
+      "rank": 5891,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18620502",
-      "playerId": "206305",
+      "projectionId": "18700418",
+      "playerId": "211281",
       "status": "pre_game",
-      "player": "Jared Goff",
-      "stat": "Pass TDs",
+      "player": "Jake Bates",
+      "stat": "FG Made",
       "line": "1.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:25 PM CST",
@@ -709,9 +814,30 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6167,
+      "rank": 5903,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18711252",
+      "playerId": "214541",
+      "status": "pre_game",
+      "player": "Jack Fox",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:25 PM CST",
+      "startTimeCST": "01/03/27 03:25 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:25:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Detroit Lions",
+      "teamCode": "DET",
+      "Opponent": "Chicago Bears",
+      "opponentCode": "CHI",
+      "rank": 5905,
+      "gameId": "208918",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18680009",
@@ -730,9 +856,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6175,
+      "rank": 5906,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18634123",
@@ -751,9 +877,9 @@
       "teamCode": "DET",
       "Opponent": "Chicago Bears",
       "opponentCode": "CHI",
-      "rank": 6201,
+      "rank": 5930,
       "gameId": "208918",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     }
   ]
 }

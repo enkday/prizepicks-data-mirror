@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-31T12:05:35.003Z",
-  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
+  "scrapedAt": "2027-01-01T12:06:30.753Z",
+  "scrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1140,
-    "sourceCount": 7454,
-    "acceptedCount": 1140,
-    "excludedCount": 6314,
+    "count": 1181,
+    "sourceCount": 7302,
+    "acceptedCount": 1181,
+    "excludedCount": 6121,
     "rejectedCount": 0,
-    "publishedCount": 1140,
-    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
+    "publishedCount": 1181,
+    "providerFetchedAt": "2027-01-01T12:04:20.407Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Indianapolis Colts",
-  "totalProps": 36,
+  "totalProps": 39,
   "props": [
     {
       "projectionId": "18585703",
@@ -37,9 +37,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 1742,
+      "rank": 1149,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18584930",
@@ -58,9 +58,30 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3075,
+      "rank": 2561,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18710591",
+      "playerId": "210836",
+      "status": "pre_game",
+      "player": "Anthony Richardson Sr.",
+      "stat": "Passer Rating",
+      "line": "70.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2595,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643204",
@@ -79,9 +100,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3138,
+      "rank": 2625,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18584974",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Jonathan Taylor",
       "stat": "Rush Yards",
-      "line": "53.5",
+      "line": "52.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3140,
+      "rank": 2627,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585105",
@@ -121,9 +142,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3158,
+      "rank": 2646,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18584918",
@@ -142,30 +163,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3159,
+      "rank": 2647,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18663910",
-      "playerId": "210836",
-      "status": "pre_game",
-      "player": "Anthony Richardson Sr.",
-      "stat": "Longest Completion",
-      "line": "32.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Cleveland Browns",
-      "opponentCode": "CLE",
-      "rank": 3192,
-      "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18587161",
@@ -184,9 +184,30 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3194,
+      "rank": 2683,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18663910",
+      "playerId": "210836",
+      "status": "pre_game",
+      "player": "Anthony Richardson Sr.",
+      "stat": "Longest Completion",
+      "line": "31.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2685,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643169",
@@ -205,9 +226,30 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3227,
+      "rank": 2713,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18587055",
+      "playerId": "247909",
+      "status": "pre_game",
+      "player": "Laquon Treadwell",
+      "stat": "Receiving Yards",
+      "line": "21.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2744,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18586999",
@@ -226,17 +268,17 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3258,
+      "rank": 2749,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18587055",
-      "playerId": "247909",
+      "projectionId": "18643178",
+      "playerId": "206321",
       "status": "pre_game",
-      "player": "Laquon Treadwell",
-      "stat": "Receiving Yards",
-      "line": "20.5",
+      "player": "Jonathan Taylor",
+      "stat": "Rush Yards in First 5 Attempts",
+      "line": "19.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -247,9 +289,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3259,
+      "rank": 2770,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18663919",
@@ -257,7 +299,7 @@
       "status": "pre_game",
       "player": "Anthony Gould",
       "stat": "Longest Reception",
-      "line": "20.5",
+      "line": "19.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -268,9 +310,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3262,
+      "rank": 2778,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585104",
@@ -289,30 +331,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3291,
+      "rank": 2785,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18643178",
-      "playerId": "206321",
-      "status": "pre_game",
-      "player": "Jonathan Taylor",
-      "stat": "Rush Yards in First 5 Attempts",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Cleveland Browns",
-      "opponentCode": "CLE",
-      "rank": 3292,
-      "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18663925",
@@ -320,7 +341,7 @@
       "status": "pre_game",
       "player": "Tyler Warren",
       "stat": "Longest Reception",
-      "line": "18.5",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -331,9 +352,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3295,
+      "rank": 2791,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643177",
@@ -352,9 +373,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3301,
+      "rank": 2792,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18587227",
@@ -373,30 +394,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3306,
+      "rank": 2796,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18643164",
-      "playerId": "206321",
-      "status": "pre_game",
-      "player": "Jonathan Taylor",
-      "stat": "Rush Attempts",
-      "line": "14.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Cleveland Browns",
-      "opponentCode": "CLE",
-      "rank": 3312,
-      "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18663903",
@@ -404,7 +404,7 @@
       "status": "pre_game",
       "player": "Laquon Treadwell",
       "stat": "Longest Reception",
-      "line": "14.5",
+      "line": "15.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -415,9 +415,30 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3331,
+      "rank": 2799,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18643164",
+      "playerId": "206321",
+      "status": "pre_game",
+      "player": "Jonathan Taylor",
+      "stat": "Rush Attempts",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2824,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18663905",
@@ -436,30 +457,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3342,
+      "rank": 2833,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18673587",
-      "playerId": "206321",
-      "status": "pre_game",
-      "player": "Jonathan Taylor",
-      "stat": "Longest Rush",
-      "line": "12.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Cleveland Browns",
-      "opponentCode": "CLE",
-      "rank": 3347,
-      "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18663916",
@@ -467,7 +467,7 @@
       "status": "pre_game",
       "player": "Jonathan Taylor",
       "stat": "Longest Reception",
-      "line": "9.5",
+      "line": "10.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -478,9 +478,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3389,
+      "rank": 2852,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679608",
@@ -499,9 +499,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3397,
+      "rank": 2887,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678287",
@@ -520,9 +520,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3410,
+      "rank": 2903,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18586791",
@@ -541,9 +541,30 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3411,
+      "rank": 2906,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18663886",
+      "playerId": "336463",
+      "status": "pre_game",
+      "player": "Seth McGowan",
+      "stat": "Rush Attempts",
+      "line": "6",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2919,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643231",
@@ -562,30 +583,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3432,
+      "rank": 2926,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18663886",
-      "playerId": "336463",
-      "status": "pre_game",
-      "player": "Seth McGowan",
-      "stat": "Rush Attempts",
-      "line": "5.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Cleveland Browns",
-      "opponentCode": "CLE",
-      "rank": 3434,
-      "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18606850",
@@ -604,9 +604,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3437,
+      "rank": 2934,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679610",
@@ -625,9 +625,51 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3452,
+      "rank": 2952,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18711230",
+      "playerId": "213277",
+      "status": "pre_game",
+      "player": "Rigoberto Sanchez",
+      "stat": "Punts",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2953,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18643174",
+      "playerId": "206321",
+      "status": "pre_game",
+      "player": "Jonathan Taylor",
+      "stat": "Rush Yards Per Carry",
+      "line": "4",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2955,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678285",
@@ -646,30 +688,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3455,
+      "rank": 2957,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18643174",
-      "playerId": "206321",
-      "status": "pre_game",
-      "player": "Jonathan Taylor",
-      "stat": "Rush Yards Per Carry",
-      "line": "3.7",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Indianapolis Colts",
-      "teamCode": "IND",
-      "Opponent": "Cleveland Browns",
-      "opponentCode": "CLE",
-      "rank": 3456,
-      "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678286",
@@ -688,9 +709,51 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3472,
+      "rank": 2974,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707831",
+      "playerId": "247909",
+      "status": "pre_game",
+      "player": "Laquon Treadwell",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2978,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707830",
+      "playerId": "216959",
+      "status": "pre_game",
+      "player": "Ashton Dulin",
+      "stat": "Rec Targets",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Indianapolis Colts",
+      "teamCode": "IND",
+      "Opponent": "Cleveland Browns",
+      "opponentCode": "CLE",
+      "rank": 2981,
+      "gameId": "208913",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18590628",
@@ -709,9 +772,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3479,
+      "rank": 2986,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643162",
@@ -730,9 +793,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3489,
+      "rank": 2999,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18586892",
@@ -751,9 +814,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3499,
+      "rank": 3008,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18662797",
@@ -772,9 +835,9 @@
       "teamCode": "IND",
       "Opponent": "Cleveland Browns",
       "opponentCode": "CLE",
-      "rank": 3514,
+      "rank": 3023,
       "gameId": "208913",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     }
   ]
 }

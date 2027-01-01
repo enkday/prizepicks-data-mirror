@@ -1,0 +1,48 @@
+{
+  "sourcePath": "/data/prizepicks.json",
+  "sourcePayloadHash": "4ba8d5e10a0f6675680048c210fb98545e513cbed5e343ad7c47f524f277ffe8",
+  "sourceScrapedAt": "2027-01-01T12:06:30.753Z",
+  "sourceScrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
+  "observedDate": "2027-01-02",
+  "completeness": "reported",
+  "sport": "NFL",
+  "sportSlug": "nfl",
+  "dayBranch": "tomorrow",
+  "gameCount": 2,
+  "propCount": 183,
+  "games": [
+    {
+      "gameId": "212711",
+      "slate": "Late",
+      "startTime": "01/02/27 03:30 PM CST",
+      "startTimeIso": "2027-01-02T15:30:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Jacksonville Jaguars",
+        "Washington Commanders"
+      ],
+      "propCount": 91,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/212711.json"
+    },
+    {
+      "gameId": "212712",
+      "slate": "Late",
+      "startTime": "01/02/27 07:00 PM CST",
+      "startTimeIso": "2027-01-02T19:00:00-06:00",
+      "eventTimeVerified": true,
+      "teams": [
+        "Kansas City Chiefs",
+        "Los Angeles Chargers"
+      ],
+      "propCount": 92,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-game/212712.json"
+    }
+  ],
+  "slates": [
+    {
+      "slate": "late",
+      "propCount": 183,
+      "path": "/data/hierarchy/tomorrow/nfl/props-by-slate/late.json"
+    }
+  ]
+}

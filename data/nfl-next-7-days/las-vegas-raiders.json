@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-31T12:05:35.003Z",
-  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
+  "scrapedAt": "2027-01-01T12:06:30.753Z",
+  "scrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1140,
-    "sourceCount": 7454,
-    "acceptedCount": 1140,
-    "excludedCount": 6314,
+    "count": 1181,
+    "sourceCount": 7302,
+    "acceptedCount": 1181,
+    "excludedCount": 6121,
     "rejectedCount": 0,
-    "publishedCount": 1140,
-    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
+    "publishedCount": 1181,
+    "providerFetchedAt": "2027-01-01T12:04:20.407Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Las Vegas Raiders",
-  "totalProps": 19,
+  "totalProps": 26,
   "props": [
     {
       "projectionId": "18671866",
@@ -37,9 +37,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5358,
+      "rank": 5001,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18584936",
@@ -58,17 +58,17 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5373,
+      "rank": 5016,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18585116",
-      "playerId": "210636",
+      "projectionId": "18710601",
+      "playerId": "320282",
       "status": "pre_game",
-      "player": "Brock Bowers",
-      "stat": "Receiving Yards",
-      "line": "86.5",
+      "player": "Fernando Mendoza",
+      "stat": "Passer Rating",
+      "line": "100.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -79,9 +79,30 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5407,
+      "rank": 5043,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18585116",
+      "playerId": "210636",
+      "status": "pre_game",
+      "player": "Brock Bowers",
+      "stat": "Receiving Yards",
+      "line": "85.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5054,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18645394",
@@ -100,9 +121,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5422,
+      "rank": 5068,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585117",
@@ -121,9 +142,30 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5477,
+      "rank": 5125,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18701042",
+      "playerId": "320282",
+      "status": "pre_game",
+      "player": "Fernando Mendoza",
+      "stat": "Longest Completion",
+      "line": "36.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5128,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18645384",
@@ -142,9 +184,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5486,
+      "rank": 5139,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18604386",
@@ -163,9 +205,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5516,
+      "rank": 5167,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18648296",
@@ -184,16 +226,16 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5526,
+      "rank": 5177,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18678237",
-      "playerId": "246541",
+      "projectionId": "18645481",
+      "playerId": "320282",
       "status": "pre_game",
-      "player": "Jack Bech",
-      "stat": "Receiving Yards",
+      "player": "Fernando Mendoza",
+      "stat": "Pass Completions",
       "line": "20.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
@@ -205,9 +247,30 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5535,
+      "rank": 5189,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18678237",
+      "playerId": "246541",
+      "status": "pre_game",
+      "player": "Jack Bech",
+      "stat": "Receiving Yards",
+      "line": "19.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5216,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18584923",
@@ -226,36 +289,15 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5565,
+      "rank": 5223,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18648309",
       "playerId": "246538",
       "status": "pre_game",
       "player": "Ashton Jeanty",
-      "stat": "Longest Reception",
-      "line": "17.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:05 PM CST",
-      "startTimeCST": "01/03/27 03:05 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Las Vegas Raiders",
-      "teamCode": "LV",
-      "Opponent": "Arizona Cardinals",
-      "opponentCode": "ARI",
-      "rank": 5568,
-      "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18648297",
-      "playerId": "211965",
-      "status": "pre_game",
-      "player": "Tre Tucker",
       "stat": "Longest Reception",
       "line": "16.5",
       "sport": "NFL",
@@ -268,9 +310,30 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5570,
+      "rank": 5226,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18648297",
+      "playerId": "211965",
+      "status": "pre_game",
+      "player": "Tre Tucker",
+      "stat": "Longest Reception",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5232,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18604336",
@@ -278,6 +341,27 @@
       "status": "pre_game",
       "player": "Jalen Nailor",
       "stat": "Receiving Yards",
+      "line": "13.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5253,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18716036",
+      "playerId": "246541",
+      "status": "pre_game",
+      "player": "Jack Bech",
+      "stat": "Longest Reception",
       "line": "12.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
@@ -289,9 +373,30 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5590,
+      "rank": 5263,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18705386",
+      "playerId": "336592",
+      "status": "pre_game",
+      "player": "Jalen Nailor",
+      "stat": "Longest Reception",
+      "line": "10.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5272,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678289",
@@ -310,9 +415,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5602,
+      "rank": 5274,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679631",
@@ -331,9 +436,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5616,
+      "rank": 5288,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643885",
@@ -341,7 +446,7 @@
       "status": "pre_game",
       "player": "Brock Bowers",
       "stat": "Receptions",
-      "line": "7.5",
+      "line": "7",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -352,9 +457,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5627,
+      "rank": 5311,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18645395",
@@ -373,9 +478,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5638,
+      "rank": 5318,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678288",
@@ -394,9 +499,9 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5653,
+      "rank": 5336,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679632",
@@ -415,9 +520,51 @@
       "teamCode": "LV",
       "Opponent": "Arizona Cardinals",
       "opponentCode": "ARI",
-      "rank": 5659,
+      "rank": 5342,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707832",
+      "playerId": "211965",
+      "status": "pre_game",
+      "player": "Tre Tucker",
+      "stat": "Rec Targets",
+      "line": "4.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5345,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18604318",
+      "playerId": "320282",
+      "status": "pre_game",
+      "player": "Fernando Mendoza",
+      "stat": "Pass TDs",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Las Vegas Raiders",
+      "teamCode": "LV",
+      "Opponent": "Arizona Cardinals",
+      "opponentCode": "ARI",
+      "rank": 5388,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     }
   ]
 }

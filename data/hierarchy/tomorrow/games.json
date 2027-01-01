@@ -1,22 +1,70 @@
 [
   {
-    "gameId": "212265",
-    "sport": "NCAAF",
-    "startTime": "01/01/27 11:00 AM CST",
-    "startTimeIso": "2027-01-01T11:00:00-06:00",
+    "gameId": "212711",
+    "sport": "NFL",
+    "startTime": "01/02/27 03:30 PM CST",
+    "startTimeIso": "2027-01-02T15:30:00-06:00",
     "teams": [
-      "Iowa Hawkeyes",
-      "Notre Dame Fighting Irish"
+      "Jacksonville Jaguars",
+      "Washington Commanders"
+    ],
+    "slate": "Late",
+    "dayBranch": "tomorrow",
+    "startTimeObservations": [
+      "2027-01-02T15:30:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Jacksonville Jaguars",
+        "Washington Commanders"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "212712",
+    "sport": "NFL",
+    "startTime": "01/02/27 07:00 PM CST",
+    "startTimeIso": "2027-01-02T19:00:00-06:00",
+    "teams": [
+      "Kansas City Chiefs",
+      "Los Angeles Chargers"
+    ],
+    "slate": "Late",
+    "dayBranch": "tomorrow",
+    "startTimeObservations": [
+      "2027-01-02T19:00:00-06:00"
+    ],
+    "teamPairObservations": [
+      [
+        "Kansas City Chiefs",
+        "Los Angeles Chargers"
+      ]
+    ],
+    "sourceEventConflict": false,
+    "eventTimeVerified": true,
+    "startTimeSelectionRule": "linked-provider-game"
+  },
+  {
+    "gameId": "209825",
+    "sport": "NCAAF",
+    "startTime": "01/02/27 11:00 AM CST",
+    "startTimeIso": "2027-01-02T11:00:00-06:00",
+    "teams": [
+      "Oklahoma Sooners",
+      "Wisconsin Badgers"
     ],
     "slate": "Early",
     "dayBranch": "tomorrow",
     "startTimeObservations": [
-      "2027-01-01T11:00:00-06:00"
+      "2027-01-02T11:00:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Iowa Hawkeyes",
-        "Notre Dame Fighting Irish"
+        "Oklahoma Sooners",
+        "Wisconsin Badgers"
       ]
     ],
     "sourceEventConflict": false,
@@ -24,23 +72,23 @@
     "startTimeSelectionRule": "linked-provider-game"
   },
   {
-    "gameId": "212151",
+    "gameId": "208436",
     "sport": "NCAAF",
-    "startTime": "01/01/27 03:00 PM CST",
-    "startTimeIso": "2027-01-01T15:00:00-06:00",
+    "startTime": "01/02/27 03:30 PM CST",
+    "startTimeIso": "2027-01-02T15:30:00-06:00",
     "teams": [
-      "BYU Cougars",
-      "Georgia Bulldogs"
+      "North Dakota State Bison",
+      "Ohio Bobcats"
     ],
     "slate": "Late",
     "dayBranch": "tomorrow",
     "startTimeObservations": [
-      "2027-01-01T15:00:00-06:00"
+      "2027-01-02T15:30:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "BYU Cougars",
-        "Georgia Bulldogs"
+        "North Dakota State Bison",
+        "Ohio Bobcats"
       ]
     ],
     "sourceEventConflict": false,
@@ -48,23 +96,23 @@
     "startTimeSelectionRule": "linked-provider-game"
   },
   {
-    "gameId": "207943",
+    "gameId": "208902",
     "sport": "NCAAF",
-    "startTime": "01/01/27 07:00 PM CST",
-    "startTimeIso": "2027-01-01T19:00:00-06:00",
+    "startTime": "01/02/27 06:30 PM CST",
+    "startTimeIso": "2027-01-02T18:30:00-06:00",
     "teams": [
-      "Texas Longhorns",
-      "Wake Forest Demon Deacons"
+      "Iowa State Cyclones",
+      "LSU Tigers"
     ],
     "slate": "Late",
     "dayBranch": "tomorrow",
     "startTimeObservations": [
-      "2027-01-01T19:00:00-06:00"
+      "2027-01-02T18:30:00-06:00"
     ],
     "teamPairObservations": [
       [
-        "Texas Longhorns",
-        "Wake Forest Demon Deacons"
+        "Iowa State Cyclones",
+        "LSU Tigers"
       ]
     ],
     "sourceEventConflict": false,

@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-31T12:05:35.003Z",
-  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
+  "scrapedAt": "2027-01-01T12:06:30.753Z",
+  "scrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1140,
-    "sourceCount": 7454,
-    "acceptedCount": 1140,
-    "excludedCount": 6314,
+    "count": 1181,
+    "sourceCount": 7302,
+    "acceptedCount": 1181,
+    "excludedCount": 6121,
     "rejectedCount": 0,
-    "publishedCount": 1140,
-    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
+    "publishedCount": 1181,
+    "providerFetchedAt": "2027-01-01T12:04:20.407Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Tennessee Titans",
-  "totalProps": 21,
+  "totalProps": 24,
   "props": [
     {
       "projectionId": "18584934",
@@ -37,17 +37,17 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4072,
+      "rank": 3603,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18584979",
-      "playerId": "210676",
+      "projectionId": "18710596",
+      "playerId": "246529",
       "status": "pre_game",
-      "player": "Tony Pollard",
-      "stat": "Rush Yards",
-      "line": "73.5",
+      "player": "Cam Ward",
+      "stat": "Passer Rating",
+      "line": "84.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4117,
+      "rank": 3639,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18584979",
+      "playerId": "210676",
+      "status": "pre_game",
+      "player": "Tony Pollard",
+      "stat": "Rush Yards",
+      "line": "72.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 3649,
+      "gameId": "208914",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18650438",
@@ -79,9 +100,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4124,
+      "rank": 3657,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18590085",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Carnell Tate",
       "stat": "Receiving Yards",
-      "line": "62.5",
+      "line": "61.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -100,9 +121,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4125,
+      "rank": 3658,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18650434",
@@ -121,17 +142,17 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4178,
+      "rank": 3711,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18650430",
+      "projectionId": "18702946",
       "playerId": "246529",
       "status": "pre_game",
       "player": "Cam Ward",
-      "stat": "Pass Completions",
-      "line": "22.5",
+      "stat": "Longest Completion",
+      "line": "30.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -142,9 +163,30 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4220,
+      "rank": 3722,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18650430",
+      "playerId": "246529",
+      "status": "pre_game",
+      "player": "Cam Ward",
+      "stat": "Pass Completions",
+      "line": "21.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 3765,
+      "gameId": "208914",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585113",
@@ -163,16 +205,16 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4229,
+      "rank": 3773,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18650470",
+      "projectionId": "18650474",
       "playerId": "210676",
       "status": "pre_game",
       "player": "Tony Pollard",
-      "stat": "Rush Yards in First 5 Attempts",
+      "stat": "Rush Attempts",
       "line": "19.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
@@ -184,16 +226,16 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4250,
+      "rank": 3795,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18650474",
+      "projectionId": "18650470",
       "playerId": "210676",
       "status": "pre_game",
       "player": "Tony Pollard",
-      "stat": "Rush Attempts",
+      "stat": "Rush Yards in First 5 Attempts",
       "line": "18.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
@@ -205,9 +247,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4255,
+      "rank": 3801,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18584921",
@@ -226,9 +268,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4270,
+      "rank": 3815,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18666985",
@@ -247,9 +289,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4280,
+      "rank": 3829,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679616",
@@ -268,9 +310,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4313,
+      "rank": 3866,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678310",
@@ -289,9 +331,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4319,
+      "rank": 3877,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679617",
@@ -310,9 +352,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4328,
+      "rank": 3886,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18671848",
@@ -331,9 +373,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4330,
+      "rank": 3889,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18650428",
@@ -352,9 +394,30 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4334,
+      "rank": 3893,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18711233",
+      "playerId": "364385",
+      "status": "pre_game",
+      "player": "Thomas Morstead",
+      "stat": "Punts",
+      "line": "5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Tennessee Titans",
+      "teamCode": "TEN",
+      "Opponent": "Pittsburgh Steelers",
+      "opponentCode": "PIT",
+      "rank": 3912,
+      "gameId": "208914",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678311",
@@ -373,9 +436,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4356,
+      "rank": 3921,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679618",
@@ -394,9 +457,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4357,
+      "rank": 3922,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18650468",
@@ -404,7 +467,7 @@
       "status": "pre_game",
       "player": "Tony Pollard",
       "stat": "Rush Yards Per Carry",
-      "line": "4",
+      "line": "3.7",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -415,9 +478,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4361,
+      "rank": 3927,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18589895",
@@ -436,9 +499,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4364,
+      "rank": 3930,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18575709",
@@ -457,9 +520,9 @@
       "teamCode": "TEN",
       "Opponent": "Pittsburgh Steelers",
       "opponentCode": "PIT",
-      "rank": 4420,
+      "rank": 3995,
       "gameId": "208914",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     }
   ]
 }

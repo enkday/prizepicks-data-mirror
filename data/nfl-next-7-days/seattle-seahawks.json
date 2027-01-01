@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-31T12:05:35.003Z",
-  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
+  "scrapedAt": "2027-01-01T12:06:30.753Z",
+  "scrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1140,
-    "sourceCount": 7454,
-    "acceptedCount": 1140,
-    "excludedCount": 6314,
+    "count": 1181,
+    "sourceCount": 7302,
+    "acceptedCount": 1181,
+    "excludedCount": 6121,
     "rejectedCount": 0,
-    "publishedCount": 1140,
-    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
+    "publishedCount": 1181,
+    "providerFetchedAt": "2027-01-01T12:04:20.407Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Seattle Seahawks",
-  "totalProps": 31,
+  "totalProps": 41,
   "props": [
     {
       "projectionId": "18575165",
@@ -37,9 +37,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1766,
+      "rank": 1172,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577660",
@@ -47,7 +47,7 @@
       "status": "pre_game",
       "player": "Jaxon Smith-Njigba",
       "stat": "Receiving Yards",
-      "line": "110.5",
+      "line": "107.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -58,9 +58,30 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1791,
+      "rank": 1200,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18710587",
+      "playerId": "246597",
+      "status": "pre_game",
+      "player": "Sam Darnold",
+      "stat": "Passer Rating",
+      "line": "94.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1207,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577789",
@@ -79,9 +100,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1821,
+      "rank": 1229,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18578128",
@@ -89,7 +110,7 @@
       "status": "pre_game",
       "player": "Sam Darnold",
       "stat": "Completion Percentage",
-      "line": "65.6",
+      "line": "66",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -100,9 +121,51 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1822,
+      "rank": 1230,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18700278",
+      "playerId": "246597",
+      "status": "pre_game",
+      "player": "Sam Darnold",
+      "stat": "Longest Completion",
+      "line": "35.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1276,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18704275",
+      "playerId": "336243",
+      "status": "pre_game",
+      "player": "Emanuel Wilson",
+      "stat": "Rush Yards",
+      "line": "33.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1280,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18579097",
@@ -121,9 +184,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1867,
+      "rank": 1285,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18610887",
@@ -131,7 +194,7 @@
       "status": "pre_game",
       "player": "Sam Darnold",
       "stat": "Pass Attempts",
-      "line": "28.5",
+      "line": "29",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -142,9 +205,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1888,
+      "rank": 1310,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577646",
@@ -163,9 +226,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1899,
+      "rank": 1327,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18578062",
@@ -184,9 +247,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1907,
+      "rank": 1335,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18578130",
@@ -205,9 +268,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1927,
+      "rank": 1354,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577645",
@@ -215,7 +278,7 @@
       "status": "pre_game",
       "player": "Rashid Shaheed",
       "stat": "Receiving Yards",
-      "line": "16.5",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -226,9 +289,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1942,
+      "rank": 1367,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577661",
@@ -236,7 +299,7 @@
       "status": "pre_game",
       "player": "Cooper Kupp",
       "stat": "Receiving Yards",
-      "line": "16.5",
+      "line": "17.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -247,9 +310,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1943,
+      "rank": 1368,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18578057",
@@ -257,7 +320,7 @@
       "status": "pre_game",
       "player": "Zach Charbonnet",
       "stat": "Rush Attempts",
-      "line": "16.5",
+      "line": "16",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -268,9 +331,72 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1945,
+      "rank": 1376,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18700297",
+      "playerId": "211958",
+      "status": "pre_game",
+      "player": "Zach Charbonnet",
+      "stat": "Longest Rush",
+      "line": "15.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1380,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18577656",
+      "playerId": "211958",
+      "status": "pre_game",
+      "player": "Zach Charbonnet",
+      "stat": "Receiving Yards",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1411,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18579091",
+      "playerId": "277137",
+      "status": "pre_game",
+      "player": "Rashid Shaheed",
+      "stat": "Longest Reception",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1413,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18579092",
@@ -289,36 +415,15 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1976,
+      "rank": 1414,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18577656",
-      "playerId": "211958",
+      "projectionId": "18579093",
+      "playerId": "246593",
       "status": "pre_game",
-      "player": "Zach Charbonnet",
-      "stat": "Receiving Yards",
-      "line": "11.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Seattle Seahawks",
-      "teamCode": "SEA",
-      "Opponent": "Carolina Panthers",
-      "opponentCode": "CAR",
-      "rank": 1978,
-      "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18579091",
-      "playerId": "277137",
-      "status": "pre_game",
-      "player": "Rashid Shaheed",
+      "player": "Cooper Kupp",
       "stat": "Longest Reception",
       "line": "11.5",
       "sport": "NFL",
@@ -331,9 +436,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1980,
+      "rank": 1420,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679598",
@@ -352,17 +457,17 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1982,
+      "rank": 1422,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18579093",
-      "playerId": "246593",
+      "projectionId": "18704931",
+      "playerId": "336243",
       "status": "pre_game",
-      "player": "Cooper Kupp",
-      "stat": "Longest Reception",
-      "line": "10.5",
+      "player": "Emanuel Wilson",
+      "stat": "Longest Rush",
+      "line": "11.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -373,9 +478,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1985,
+      "rank": 1423,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18634842",
@@ -394,9 +499,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 1987,
+      "rank": 1427,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18579110",
@@ -415,9 +520,30 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2011,
+      "rank": 1455,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18700338",
+      "playerId": "211959",
+      "status": "pre_game",
+      "player": "Jason Myers",
+      "stat": "Kicking Points",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1456,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577652",
@@ -436,9 +562,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2012,
+      "rank": 1458,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18578131",
@@ -457,9 +583,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2022,
+      "rank": 1473,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577814",
@@ -478,9 +604,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2027,
+      "rank": 1479,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18578061",
@@ -499,9 +625,30 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2045,
+      "rank": 1501,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707855",
+      "playerId": "215430",
+      "status": "pre_game",
+      "player": "AJ Barner",
+      "stat": "Rec Targets",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1518,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18634840",
@@ -520,9 +667,30 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2060,
+      "rank": 1522,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707857",
+      "playerId": "277137",
+      "status": "pre_game",
+      "player": "Rashid Shaheed",
+      "stat": "Rec Targets",
+      "line": "3",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1523,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577651",
@@ -541,9 +709,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2063,
+      "rank": 1526,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18634841",
@@ -562,9 +730,30 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2071,
+      "rank": 1534,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707856",
+      "playerId": "211958",
+      "status": "pre_game",
+      "player": "Zach Charbonnet",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1538,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577654",
@@ -583,9 +772,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2075,
+      "rank": 1541,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18577792",
@@ -604,9 +793,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2076,
+      "rank": 1542,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18575164",
@@ -625,9 +814,30 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2086,
+      "rank": 1551,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18711247",
+      "playerId": "214540",
+      "status": "pre_game",
+      "player": "Michael Dickson",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Seattle Seahawks",
+      "teamCode": "SEA",
+      "Opponent": "Carolina Panthers",
+      "opponentCode": "CAR",
+      "rank": 1563,
+      "gameId": "208910",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18578010",
@@ -646,9 +856,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2120,
+      "rank": 1586,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18579922",
@@ -667,9 +877,9 @@
       "teamCode": "SEA",
       "Opponent": "Carolina Panthers",
       "opponentCode": "CAR",
-      "rank": 2122,
+      "rank": 1588,
       "gameId": "208910",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     }
   ]
 }

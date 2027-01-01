@@ -1,25 +1,46 @@
 {
-  "scrapedAt": "2026-12-31T12:05:35.003Z",
-  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
+  "scrapedAt": "2027-01-01T12:06:30.753Z",
+  "scrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1140,
-    "sourceCount": 7454,
-    "acceptedCount": 1140,
-    "excludedCount": 6314,
+    "count": 1181,
+    "sourceCount": 7302,
+    "acceptedCount": 1181,
+    "excludedCount": 6121,
     "rejectedCount": 0,
-    "publishedCount": 1140,
-    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
+    "publishedCount": 1181,
+    "providerFetchedAt": "2027-01-01T12:04:20.407Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "Arizona Cardinals",
-  "totalProps": 32,
+  "totalProps": 40,
   "props": [
+    {
+      "projectionId": "18711267",
+      "playerId": "260610",
+      "status": "pre_game",
+      "player": "Blake Gillikin",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5000,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
     {
       "projectionId": "18628175",
       "playerId": "363000",
@@ -37,17 +58,17 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5380,
+      "rank": 5023,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18646495",
+      "projectionId": "18710602",
       "playerId": "363000",
       "status": "pre_game",
       "player": "Carson Beck",
-      "stat": "Completion Percentage",
-      "line": "61.2",
+      "stat": "Passer Rating",
+      "line": "83.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -58,9 +79,30 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5423,
+      "rank": 5055,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18646495",
+      "playerId": "363000",
+      "status": "pre_game",
+      "player": "Carson Beck",
+      "stat": "Completion Percentage",
+      "line": "63.1",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5069,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585118",
@@ -79,9 +121,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5424,
+      "rank": 5070,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18628337",
@@ -89,7 +131,7 @@
       "status": "pre_game",
       "player": "Jeremiyah Love",
       "stat": "Rush Yards",
-      "line": "58.5",
+      "line": "59.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -100,9 +142,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5436,
+      "rank": 5081,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585119",
@@ -110,7 +152,7 @@
       "status": "pre_game",
       "player": "Harrison Wallace III",
       "stat": "Receiving Yards",
-      "line": "50.5",
+      "line": "52.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -121,9 +163,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5437,
+      "rank": 5087,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18628352",
@@ -131,7 +173,7 @@
       "status": "pre_game",
       "player": "Tyler Allgeier",
       "stat": "Rush Yards",
-      "line": "36.5",
+      "line": "35.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -142,9 +184,30 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5478,
+      "rank": 5129,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18628611",
+      "playerId": "338234",
+      "status": "pre_game",
+      "player": "Reggie Virgil",
+      "stat": "Receiving Yards",
+      "line": "33.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5132,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18680085",
@@ -163,30 +226,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5481,
+      "rank": 5134,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18628611",
-      "playerId": "338234",
-      "status": "pre_game",
-      "player": "Reggie Virgil",
-      "stat": "Receiving Yards",
-      "line": "31.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:05 PM CST",
-      "startTimeCST": "01/03/27 03:05 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Cardinals",
-      "teamCode": "ARI",
-      "Opponent": "Las Vegas Raiders",
-      "opponentCode": "LV",
-      "rank": 5482,
-      "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18646661",
@@ -205,9 +247,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5530,
+      "rank": 5187,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18646522",
@@ -226,9 +268,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5533,
+      "rank": 5190,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18648263",
@@ -247,9 +289,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5534,
+      "rank": 5191,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18648260",
@@ -268,30 +310,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5557,
+      "rank": 5213,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18628353",
-      "playerId": "250044",
-      "status": "pre_game",
-      "player": "Simi Fehoko",
-      "stat": "Receiving Yards",
-      "line": "18.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:05 PM CST",
-      "startTimeCST": "01/03/27 03:05 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Cardinals",
-      "teamCode": "ARI",
-      "Opponent": "Las Vegas Raiders",
-      "opponentCode": "LV",
-      "rank": 5563,
-      "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18648264",
@@ -299,7 +320,7 @@
       "status": "pre_game",
       "player": "Reggie Virgil",
       "stat": "Longest Reception",
-      "line": "16.5",
+      "line": "15.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -310,16 +331,58 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5569,
+      "rank": 5231,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18646665",
+      "projectionId": "18701061",
+      "playerId": "320302",
+      "status": "pre_game",
+      "player": "Jeremiyah Love",
+      "stat": "Longest Rush",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5244,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18713213",
       "playerId": "320302",
       "status": "pre_game",
       "player": "Jeremiyah Love",
       "stat": "Rush Attempts",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5246,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18628353",
+      "playerId": "250044",
+      "status": "pre_game",
+      "player": "Simi Fehoko",
+      "stat": "Receiving Yards",
       "line": "13.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
@@ -331,9 +394,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5589,
+      "rank": 5254,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18628289",
@@ -341,7 +404,7 @@
       "status": "pre_game",
       "player": "Jeremiyah Love",
       "stat": "Receiving Yards",
-      "line": "10.5",
+      "line": "12.5",
       "sport": "NFL",
       "startTime": "01/03/27 03:05 PM CST",
       "startTimeCST": "01/03/27 03:05 PM CST",
@@ -352,9 +415,51 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5599,
+      "rank": 5257,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18716014",
+      "playerId": "250044",
+      "status": "pre_game",
+      "player": "Simi Fehoko",
+      "stat": "Longest Reception",
+      "line": "12.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5262,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18715938",
+      "playerId": "336277",
+      "status": "pre_game",
+      "player": "Tyler Allgeier",
+      "stat": "Longest Rush",
+      "line": "11.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5269,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679634",
@@ -373,9 +478,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5617,
+      "rank": 5289,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678273",
@@ -394,9 +499,30 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5618,
+      "rank": 5299,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18648265",
+      "playerId": "320302",
+      "status": "pre_game",
+      "player": "Jeremiyah Love",
+      "stat": "Longest Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5300,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18666222",
@@ -415,30 +541,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5621,
+      "rank": 5301,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18648265",
-      "playerId": "320302",
-      "status": "pre_game",
-      "player": "Jeremiyah Love",
-      "stat": "Longest Reception",
-      "line": "7.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:05 PM CST",
-      "startTimeCST": "01/03/27 03:05 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Cardinals",
-      "teamCode": "ARI",
-      "Opponent": "Las Vegas Raiders",
-      "opponentCode": "LV",
-      "rank": 5629,
-      "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679633",
@@ -457,9 +562,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5630,
+      "rank": 5308,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678271",
@@ -478,9 +583,30 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5633,
+      "rank": 5314,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18701070",
+      "playerId": "215459",
+      "status": "pre_game",
+      "player": "Chad Ryland",
+      "stat": "Kicking Points",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5320,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18628644",
@@ -499,9 +625,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5640,
+      "rank": 5321,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18646488",
@@ -520,9 +646,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5641,
+      "rank": 5322,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18628161",
@@ -541,15 +667,15 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5644,
+      "rank": 5326,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18628351",
-      "playerId": "336277",
+      "projectionId": "18628641",
+      "playerId": "214710",
       "status": "pre_game",
-      "player": "Tyler Allgeier",
+      "player": "Elijah Higgins",
       "stat": "Receiving Yards",
       "line": "5.5",
       "sport": "NFL",
@@ -562,9 +688,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5646,
+      "rank": 5328,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18628354",
@@ -583,30 +709,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5655,
+      "rank": 5338,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18628641",
-      "playerId": "214710",
-      "status": "pre_game",
-      "player": "Elijah Higgins",
-      "stat": "Receiving Yards",
-      "line": "4.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 03:05 PM CST",
-      "startTimeCST": "01/03/27 03:05 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "Arizona Cardinals",
-      "teamCode": "ARI",
-      "Opponent": "Las Vegas Raiders",
-      "opponentCode": "LV",
-      "rank": 5656,
-      "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18646663",
@@ -625,9 +730,30 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5661,
+      "rank": 5346,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18628351",
+      "playerId": "336277",
+      "status": "pre_game",
+      "player": "Tyler Allgeier",
+      "stat": "Receiving Yards",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5357,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18644014",
@@ -646,9 +772,9 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5676,
+      "rank": 5367,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678272",
@@ -667,9 +793,30 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5689,
+      "rank": 5381,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18710622",
+      "playerId": "363000",
+      "status": "pre_game",
+      "player": "Carson Beck",
+      "stat": "Sacks Taken",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5383,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18628247",
@@ -688,9 +835,30 @@
       "teamCode": "ARI",
       "Opponent": "Las Vegas Raiders",
       "opponentCode": "LV",
-      "rank": 5690,
+      "rank": 5386,
       "gameId": "208917",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18604350",
+      "playerId": "215459",
+      "status": "pre_game",
+      "player": "Chad Ryland",
+      "stat": "FG Made",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 03:05 PM CST",
+      "startTimeCST": "01/03/27 03:05 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T16:05:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "Arizona Cardinals",
+      "teamCode": "ARI",
+      "Opponent": "Las Vegas Raiders",
+      "opponentCode": "LV",
+      "rank": 5389,
+      "gameId": "208917",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     }
   ]
 }

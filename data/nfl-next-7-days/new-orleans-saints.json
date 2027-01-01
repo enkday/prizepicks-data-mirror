@@ -1,24 +1,24 @@
 {
-  "scrapedAt": "2026-12-31T12:05:35.003Z",
-  "scrapedDate": "Thursday, December 31, 2026 at 06:05 AM CST",
+  "scrapedAt": "2027-01-01T12:06:30.753Z",
+  "scrapedDate": "Friday, January 1, 2027 at 06:06 AM CST",
   "source": "PrizePicks API",
   "collectionStatus": {
     "leagueName": "NFL",
     "ok": true,
     "status": 200,
-    "count": 1140,
-    "sourceCount": 7454,
-    "acceptedCount": 1140,
-    "excludedCount": 6314,
+    "count": 1181,
+    "sourceCount": 7302,
+    "acceptedCount": 1181,
+    "excludedCount": 6121,
     "rejectedCount": 0,
-    "publishedCount": 1140,
-    "providerFetchedAt": "2026-12-31T12:04:24.781Z",
+    "publishedCount": 1181,
+    "providerFetchedAt": "2027-01-01T12:04:20.407Z",
     "endpoint": "https://partner-api.prizepicks.com/projections"
   },
   "sport": "NFL",
   "day": "next-7-days",
   "team": "New Orleans Saints",
-  "totalProps": 45,
+  "totalProps": 51,
   "props": [
     {
       "projectionId": "18588933",
@@ -26,7 +26,7 @@
       "status": "pre_game",
       "player": "Spencer Rattler",
       "stat": "Pass Yards",
-      "line": "241.5",
+      "line": "238.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -37,9 +37,30 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 4864,
+      "rank": 4471,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18710599",
+      "playerId": "215834",
+      "status": "pre_game",
+      "player": "Spencer Rattler",
+      "stat": "Passer Rating",
+      "line": "94.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4509,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585114",
@@ -58,9 +79,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 4918,
+      "rank": 4524,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643597",
@@ -79,9 +100,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 4927,
+      "rank": 4535,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18584981",
@@ -100,9 +121,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 4968,
+      "rank": 4574,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18585115",
@@ -121,9 +142,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 4969,
+      "rank": 4575,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588756",
@@ -131,7 +152,7 @@
       "status": "pre_game",
       "player": "Audric Estime",
       "stat": "Rush Yards",
-      "line": "40.5",
+      "line": "38.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -142,9 +163,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 4970,
+      "rank": 4602,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676561",
@@ -152,7 +173,7 @@
       "status": "pre_game",
       "player": "Spencer Rattler",
       "stat": "Longest Completion",
-      "line": "35.5",
+      "line": "36.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -163,17 +184,17 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 4997,
+      "rank": 4605,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18643601",
+      "projectionId": "18644309",
       "playerId": "215834",
       "status": "pre_game",
       "player": "Spencer Rattler",
       "stat": "Pass Attempts",
-      "line": "32.5",
+      "line": "33",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -184,9 +205,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5004,
+      "rank": 4608,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588811",
@@ -205,9 +226,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5008,
+      "rank": 4613,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676578",
@@ -215,7 +236,7 @@
       "status": "pre_game",
       "player": "Chris Olave",
       "stat": "Longest Reception",
-      "line": "27.5",
+      "line": "26.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -226,9 +247,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5047,
+      "rank": 4653,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588686",
@@ -247,9 +268,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5051,
+      "rank": 4657,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643607",
@@ -268,9 +289,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5064,
+      "rank": 4673,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643738",
@@ -278,7 +299,7 @@
       "status": "pre_game",
       "player": "Travis Etienne Jr.",
       "stat": "Rush Yards in First 5 Attempts",
-      "line": "19.5",
+      "line": "18.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -289,9 +310,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5094,
+      "rank": 4717,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676571",
@@ -310,30 +331,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5110,
+      "rank": 4719,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18588864",
-      "playerId": "215834",
-      "status": "pre_game",
-      "player": "Spencer Rattler",
-      "stat": "Rush Yards",
-      "line": "16.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Atlanta Falcons",
-      "opponentCode": "ATL",
-      "rank": 5117,
-      "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676592",
@@ -352,9 +352,30 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5121,
+      "rank": 4730,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18588864",
+      "playerId": "215834",
+      "status": "pre_game",
+      "player": "Spencer Rattler",
+      "stat": "Rush Yards",
+      "line": "14.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4733,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678356",
@@ -373,9 +394,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5149,
+      "rank": 4764,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588754",
@@ -394,9 +415,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5152,
+      "rank": 4767,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676563",
@@ -415,9 +436,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5153,
+      "rank": 4768,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676564",
@@ -436,9 +457,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5160,
+      "rank": 4777,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679627",
@@ -457,9 +478,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5162,
+      "rank": 4778,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18644189",
@@ -467,7 +488,7 @@
       "status": "pre_game",
       "player": "Travis Etienne Jr.",
       "stat": "Rush Attempts",
-      "line": "10.5",
+      "line": "11",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -478,9 +499,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5169,
+      "rank": 4781,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643739",
@@ -499,9 +520,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5176,
+      "rank": 4794,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676565",
@@ -520,9 +541,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5190,
+      "rank": 4808,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679625",
@@ -541,9 +562,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5191,
+      "rank": 4809,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18679626",
@@ -562,9 +583,30 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5192,
+      "rank": 4810,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18676576",
+      "playerId": "320305",
+      "status": "pre_game",
+      "player": "Travis Etienne Jr.",
+      "stat": "Longest Reception",
+      "line": "8.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4825,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678294",
@@ -583,30 +625,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5200,
+      "rank": 4826,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18588722",
-      "playerId": "278051",
-      "status": "pre_game",
-      "player": "Audric Estime",
-      "stat": "Receiving Yards",
-      "line": "7.5",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Atlanta Falcons",
-      "opponentCode": "ATL",
-      "rank": 5205,
-      "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588852",
@@ -625,9 +646,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5207,
+      "rank": 4832,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18589753",
@@ -646,9 +667,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5208,
+      "rank": 4833,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18676572",
@@ -667,9 +688,51 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5214,
+      "rank": 4839,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18715210",
+      "playerId": "338784",
+      "status": "pre_game",
+      "player": "Noah Fant",
+      "stat": "Longest Reception",
+      "line": "7.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4844,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18588722",
+      "playerId": "278051",
+      "status": "pre_game",
+      "player": "Audric Estime",
+      "stat": "Receiving Yards",
+      "line": "6.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4846,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643599",
@@ -688,9 +751,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5218,
+      "rank": 4849,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678296",
@@ -698,7 +761,7 @@
       "status": "pre_game",
       "player": "Jordyn Tyson",
       "stat": "Rec Targets",
-      "line": "6.5",
+      "line": "6",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -709,9 +772,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5225,
+      "rank": 4859,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588733",
@@ -730,9 +793,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5235,
+      "rank": 4864,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588834",
@@ -740,7 +803,7 @@
       "status": "pre_game",
       "player": "Alvin Kamara",
       "stat": "Receiving Yards",
-      "line": "4.5",
+      "line": "5.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
       "startTimeCST": "01/03/27 12:00 PM CST",
@@ -751,30 +814,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5247,
+      "rank": 4865,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
-    },
-    {
-      "projectionId": "18643741",
-      "playerId": "320305",
-      "status": "pre_game",
-      "player": "Travis Etienne Jr.",
-      "stat": "Rush Yards Per Carry",
-      "line": "4",
-      "sport": "NFL",
-      "startTime": "01/03/27 12:00 PM CST",
-      "startTimeCST": "01/03/27 12:00 PM CST",
-      "startDateCST": "2027-01-03",
-      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
-      "oddsType": "standard",
-      "Team": "New Orleans Saints",
-      "teamCode": "NO",
-      "Opponent": "Atlanta Falcons",
-      "opponentCode": "ATL",
-      "rank": 5259,
-      "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643934",
@@ -793,9 +835,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5260,
+      "rank": 4895,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678297",
@@ -814,9 +856,30 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5261,
+      "rank": 4896,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18643741",
+      "playerId": "320305",
+      "status": "pre_game",
+      "player": "Travis Etienne Jr.",
+      "stat": "Rush Yards Per Carry",
+      "line": "3.8",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4897,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588782",
@@ -835,9 +898,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5271,
+      "rank": 4908,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18678295",
@@ -856,9 +919,30 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5283,
+      "rank": 4917,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18711238",
+      "playerId": "343569",
+      "status": "pre_game",
+      "player": "Ryan Wright",
+      "stat": "Punts",
+      "line": "3.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4922,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18643928",
@@ -877,9 +961,30 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5286,
+      "rank": 4923,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18707845",
+      "playerId": "320305",
+      "status": "pre_game",
+      "player": "Travis Etienne Jr.",
+      "stat": "Rec Targets",
+      "line": "2.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4942,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588661",
@@ -898,9 +1003,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5306,
+      "rank": 4946,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588683",
@@ -919,16 +1024,16 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5314,
+      "rank": 4954,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
-      "projectionId": "18588767",
-      "playerId": "278051",
+      "projectionId": "18707844",
+      "playerId": "338784",
       "status": "pre_game",
-      "player": "Audric Estime",
-      "stat": "Receptions",
+      "player": "Noah Fant",
+      "stat": "Rec Targets",
       "line": "1.5",
       "sport": "NFL",
       "startTime": "01/03/27 12:00 PM CST",
@@ -940,9 +1045,30 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5316,
+      "rank": 4969,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
+    },
+    {
+      "projectionId": "18711251",
+      "playerId": "343569",
+      "status": "pre_game",
+      "player": "Ryan Wright",
+      "stat": "Punts Inside 20",
+      "line": "1.5",
+      "sport": "NFL",
+      "startTime": "01/03/27 12:00 PM CST",
+      "startTimeCST": "01/03/27 12:00 PM CST",
+      "startDateCST": "2027-01-03",
+      "startTimeIso": "2027-01-03T13:00:00.000-05:00",
+      "oddsType": "standard",
+      "Team": "New Orleans Saints",
+      "teamCode": "NO",
+      "Opponent": "Atlanta Falcons",
+      "opponentCode": "ATL",
+      "rank": 4971,
+      "gameId": "208916",
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     },
     {
       "projectionId": "18588651",
@@ -961,9 +1087,9 @@
       "teamCode": "NO",
       "Opponent": "Atlanta Falcons",
       "opponentCode": "ATL",
-      "rank": 5353,
+      "rank": 4993,
       "gameId": "208916",
-      "providerFetchedAt": "2026-12-31T12:04:24.781Z"
+      "providerFetchedAt": "2027-01-01T12:04:20.407Z"
     }
   ]
 }
